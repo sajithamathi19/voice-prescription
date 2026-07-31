@@ -181,8 +181,6 @@ pytest tests/test_extract.py -v
 **Sajitha Mathi**
 MS Computer Engineering — NYU
 
-GitHub: https://github.com/sajisanchu1913-source
-
 ---
 
 ## ⭐ Why This Project Stands Out
