@@ -19,7 +19,7 @@ TEST_CASES = [
     {"id": "t-correction-freq", "text": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
      "meds": [m("cetirizine", "10 mg", "once daily", "14 days")], "allergies": [], "conflict": False},
     {"id": "t-conflict-aspirin", "text": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
-     "meds": [m("ibuprofen", "400 mg", "every 8 hours")], "allergies": ["aspirin"], "conflict": False},
+     "meds": [m("ibuprofen", "400 mg", "every 8 hours")], "allergies": ["aspirin"], "conflict": True},  # NSAID cross-sensitivity
     {"id": "t-conflict-ibuprofen-nsaid", "text": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
      "meds": [m("diclofenac", "", "three times daily", "7 days")], "allergies": ["nsaid"], "conflict": True},
     {"id": "t-no-meds-advice", "text": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",

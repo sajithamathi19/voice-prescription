@@ -1,0 +1,484 @@
+{
+ "summary": {
+  "variant": "new",
+  "model": "qwen/qwen3.8-27b",
+  "split": "test",
+  "cases": 24,
+  "errors": 0,
+  "medicine_precision": 100.0,
+  "medicine_recall": 100.0,
+  "medicine_f1": 100.0,
+  "dose_accuracy": 100.0,
+  "frequency_accuracy": 96.4,
+  "duration_accuracy": 91.7,
+  "allergy_warning_recall": 80.0,
+  "allergy_false_alarms": 0,
+  "fully_correct_cases": "21/24",
+  "fully_correct_pct": 87.5,
+  "schema_retries": 0,
+  "latency_p50_ms": 3479,
+  "latency_p95_ms": 13030
+ },
+ "cases": [
+  {
+   "id": "t-cough-syrup",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "dextromethorphan",
+      "dextromethorphan"
+     ],
+     "dose": "10 ml",
+     "frequency": "at bedtime",
+     "duration": "5 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 5331
+  },
+  {
+   "id": "t-bp-two",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "lisinopril",
+      "lisinopril"
+     ],
+     "dose": "20 mg",
+     "frequency": "once daily",
+     "duration": ""
+    },
+    {
+     "cands": [
+      "hydrochlorothiazide",
+      "hydrochlorothiazide"
+     ],
+     "dose": "12.5 mg",
+     "frequency": "every morning",
+     "duration": ""
+    }
+   ],
+   "warnings": [],
+   "ms": 3461
+  },
+  {
+   "id": "t-conflict-amox-brand",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "amoxil",
+      "amoxil"
+     ],
+     "dose": "500 mg",
+     "frequency": "three times a day",
+     "duration": "7 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3497
+  },
+  {
+   "id": "t-safe-sulfa",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "doxycycline",
+      "doxycycline"
+     ],
+     "dose": "100 mg",
+     "frequency": "once daily",
+     "duration": "6 weeks"
+    }
+   ],
+   "warnings": [],
+   "ms": 3113
+  },
+  {
+   "id": "t-abbrev-qid",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "penicillin v",
+      "penicillin v"
+     ],
+     "dose": "500 mg",
+     "frequency": "QID",
+     "duration": "10 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 2876
+  },
+  {
+   "id": "t-stopped-and-started",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "rosuvastatin",
+      "rosuvastatin"
+     ],
+     "dose": "10 mg",
+     "frequency": "at night",
+     "duration": ""
+    }
+   ],
+   "warnings": [],
+   "ms": 2840
+  },
+  {
+   "id": "t-correction-freq",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "cetirizine",
+      "cetirizine"
+     ],
+     "dose": "10 mg",
+     "frequency": "once daily",
+     "duration": "2 weeks"
+    }
+   ],
+   "warnings": [],
+   "ms": 2836
+  },
+  {
+   "id": "t-conflict-aspirin",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "ibuprofen",
+      "ibuprofen"
+     ],
+     "dose": "400 mg",
+     "frequency": "every 8 hours as needed",
+     "duration": ""
+    }
+   ],
+   "warnings": [
+    "Ibuprofen may conflict with the stated allergy: aspirin"
+   ],
+   "ms": 2993
+  },
+  {
+   "id": "t-conflict-ibuprofen-nsaid",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "diclofenac topical gel",
+      "diclofenac gel"
+     ],
+     "dose": "",
+     "frequency": "three times daily",
+     "duration": "a week"
+    }
+   ],
+   "warnings": [
+    "Diclofenac Topical Gel may conflict with the stated allergy: NSAID intolerance"
+   ],
+   "ms": 2696
+  },
+  {
+   "id": "t-no-meds-advice",
+   "ok": true,
+   "pred": [],
+   "warnings": [],
+   "ms": 456
+  },
+  {
+   "id": "t-iron",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "ferrous sulfate",
+      "ferrous sulfate"
+     ],
+     "dose": "325 mg",
+     "frequency": "once daily",
+     "duration": "3 months"
+    }
+   ],
+   "warnings": [],
+   "ms": 2801
+  },
+  {
+   "id": "t-vitd",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "cholecalciferol",
+      "cholecalciferol"
+     ],
+     "dose": "1000 units",
+     "frequency": "daily",
+     "duration": ""
+    }
+   ],
+   "warnings": [],
+   "ms": 4836
+  },
+  {
+   "id": "t-nebulizer",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "ipratropium",
+      "ipratropium"
+     ],
+     "dose": "",
+     "frequency": "every 6 hours",
+     "duration": ""
+    },
+    {
+     "cands": [
+      "prednisone",
+      "prednisone"
+     ],
+     "dose": "40 mg",
+     "frequency": "daily",
+     "duration": "5 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3248
+  },
+  {
+   "id": "t-conflict-cefuroxime",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "cefuroxime",
+      "cefuroxime"
+     ],
+     "dose": "250 mg",
+     "frequency": "twice daily",
+     "duration": "10 days"
+    }
+   ],
+   "warnings": [
+    "Cefuroxime may conflict with the stated allergy: cephalosporins"
+   ],
+   "ms": 13035
+  },
+  {
+   "id": "t-asr-spelling",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "losartan",
+      "losartan"
+     ],
+     "dose": "50 mg",
+     "frequency": "once daily",
+     "duration": ""
+    }
+   ],
+   "warnings": [],
+   "ms": 5891
+  },
+  {
+   "id": "t-four-drugs",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "furosemide",
+      "furosemide"
+     ],
+     "dose": "40 mg",
+     "frequency": "every morning",
+     "duration": ""
+    },
+    {
+     "cands": [
+      "carvedilol",
+      "carvedilol"
+     ],
+     "dose": "6.25 mg",
+     "frequency": "twice daily",
+     "duration": ""
+    },
+    {
+     "cands": [
+      "spironolactone",
+      "spironolactone"
+     ],
+     "dose": "25 mg",
+     "frequency": "once daily",
+     "duration": ""
+    },
+    {
+     "cands": [
+      "potassium chloride",
+      "potassium chloride"
+     ],
+     "dose": "20 mEq",
+     "frequency": "once daily",
+     "duration": ""
+    }
+   ],
+   "warnings": [],
+   "ms": 7555
+  },
+  {
+   "id": "t-antifungal",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "fluconazole",
+      "fluconazole"
+     ],
+     "dose": "150 mg",
+     "frequency": "single dose",
+     "duration": ""
+    }
+   ],
+   "warnings": [],
+   "ms": 8935
+  },
+  {
+   "id": "t-conflict-morphine-opioid",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "morphine",
+      "morphine"
+     ],
+     "dose": "5 mg",
+     "frequency": "every 4 hours as needed",
+     "duration": ""
+    }
+   ],
+   "warnings": [
+    "Morphine may conflict with the stated allergy: opioid"
+   ],
+   "ms": 13030
+  },
+  {
+   "id": "t-eye-glaucoma",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "latanoprost",
+      "latanoprost"
+     ],
+     "dose": "one drop",
+     "frequency": "at night",
+     "duration": ""
+    }
+   ],
+   "warnings": [],
+   "ms": 2704
+  },
+  {
+   "id": "t-smoking",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "nicotine patch",
+      "nicotine patch"
+     ],
+     "dose": "21 mg",
+     "frequency": "every 24 hours",
+     "duration": "6 weeks"
+    }
+   ],
+   "warnings": [],
+   "ms": 4841
+  },
+  {
+   "id": "t-thyroid-increase",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "levothyroxine",
+      "levothyroxine"
+     ],
+     "dose": "100 mcg",
+     "frequency": "every morning",
+     "duration": ""
+    }
+   ],
+   "warnings": [],
+   "ms": 31088
+  },
+  {
+   "id": "t-safe-cipro-other",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "ciprofloxacin",
+      "ciprofloxacin"
+     ],
+     "dose": "500 mg",
+     "frequency": "twice daily",
+     "duration": "3 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3512
+  },
+  {
+   "id": "t-dictation-filler",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "loratadine",
+      "loratadine"
+     ],
+     "dose": "10 mg",
+     "frequency": "once a day",
+     "duration": "10 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 6085
+  },
+  {
+   "id": "t-pregnancy",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "folic acid",
+      "folic acid"
+     ],
+     "dose": "400 micrograms",
+     "frequency": "daily",
+     "duration": ""
+    },
+    {
+     "cands": [
+      "prenatal vitamins",
+      "prenatal vitamins"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": ""
+    }
+   ],
+   "warnings": [],
+   "ms": 2978
+  }
+ ]
+}

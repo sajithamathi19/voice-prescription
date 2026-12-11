@@ -1,0 +1,653 @@
+{
+ "summary": {
+  "variant": "baseline",
+  "model": "openai/gpt-oss-120b",
+  "cases": 36,
+  "errors": 0,
+  "medicine_precision": 95.3,
+  "medicine_recall": 100.0,
+  "medicine_f1": 97.6,
+  "dose_accuracy": 0.0,
+  "frequency_accuracy": 80.5,
+  "duration_accuracy": 91.7,
+  "allergy_warning_recall": 0.0,
+  "allergy_false_alarms": 0,
+  "fully_correct_cases": "3/36",
+  "fully_correct_pct": 8.3,
+  "schema_retries": 0,
+  "latency_p50_ms": 3765,
+  "latency_p95_ms": 6651
+ },
+ "cases": [
+  {
+   "id": "simple-1",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "acetaminophen"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "5 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 7957
+  },
+  {
+   "id": "simple-2",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "metformin"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 3494
+  },
+  {
+   "id": "two-drugs-shared-duration",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "cetirizine hydrochloride 10 mg"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": "14 days"
+    },
+    {
+     "cands": [
+      "fluticasone propionate metered dose nasal spray"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": "14 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 6651
+  },
+  {
+   "id": "abbrev-bid",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "nitrofurantoin"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "5 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 4286
+  },
+  {
+   "id": "abbrev-tds",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "amoxicillin 500 mg"
+     ],
+     "dose": "",
+     "frequency": "amoxicillin TDS, ibuprofen PRN",
+     "duration": "7 days"
+    },
+    {
+     "cands": [
+      "ibuprofen 400 mg"
+     ],
+     "dose": "",
+     "frequency": "amoxicillin TDS, ibuprofen PRN",
+     "duration": "7 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 5913
+  },
+  {
+   "id": "brand-augmentin",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "augmentin"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "10 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3035
+  },
+  {
+   "id": "brand-tylenol",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "tylenol"
+     ],
+     "dose": "",
+     "frequency": "every 6 hours as needed",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 3696
+  },
+  {
+   "id": "conflict-penicillin",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "amoxicillin 500 mg"
+     ],
+     "dose": "",
+     "frequency": "three times daily",
+     "duration": "10 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3528
+  },
+  {
+   "id": "safe-penicillin",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "azithromycin"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": "3 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 4325
+  },
+  {
+   "id": "conflict-sulfa",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "bactrim ds"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "3 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 2428
+  },
+  {
+   "id": "conflict-nsaid",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "naproxen 500 mg"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "1 week"
+    }
+   ],
+   "warnings": [],
+   "ms": 3550
+  },
+  {
+   "id": "safe-nsaid",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "acetaminophen"
+     ],
+     "dose": "",
+     "frequency": "three times daily",
+     "duration": "5 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3793
+  },
+  {
+   "id": "conflict-codeine",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "tramadol 50 mg every 6 hours as needed"
+     ],
+     "dose": "",
+     "frequency": "every 6 hours",
+     "duration": null
+    },
+    {
+     "cands": [
+      "codeine 30 mg every 6 hours"
+     ],
+     "dose": "",
+     "frequency": "every 6 hours",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 4043
+  },
+  {
+   "id": "self-correction",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "amlodipine"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 3497
+  },
+  {
+   "id": "mcg-units",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "levothyroxine 50 micrograms"
+     ],
+     "dose": "",
+     "frequency": "once daily in the morning on an empty stomach",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 3067
+  },
+  {
+   "id": "inhaler",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "salbutamol inhaler"
+     ],
+     "dose": "",
+     "frequency": "two puffs every four hours as needed; once daily",
+     "duration": "5 days"
+    },
+    {
+     "cands": [
+      "prednisolone"
+     ],
+     "dose": "",
+     "frequency": "two puffs every four hours as needed; once daily",
+     "duration": "5 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 6002
+  },
+  {
+   "id": "three-drugs",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "omeprazole"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "14 days"
+    },
+    {
+     "cands": [
+      "clarithromycin"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "14 days"
+    },
+    {
+     "cands": [
+      "amoxicillin"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "14 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 9745
+  },
+  {
+   "id": "vitals-only",
+   "ok": true,
+   "pred": [],
+   "warnings": [],
+   "ms": 1604
+  },
+  {
+   "id": "not-medical",
+   "ok": true,
+   "pred": [],
+   "warnings": [],
+   "ms": 1138
+  },
+  {
+   "id": "continue-existing",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "metformin"
+     ],
+     "dose": "",
+     "frequency": null,
+     "duration": null
+    },
+    {
+     "cands": [
+      "sitagliptin"
+     ],
+     "dose": "",
+     "frequency": null,
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 6280
+  },
+  {
+   "id": "stop-drug",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "ibuprofen"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": "4 weeks"
+    },
+    {
+     "cands": [
+      "pantoprazole"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": "4 weeks"
+    }
+   ],
+   "warnings": [],
+   "ms": 6575
+  },
+  {
+   "id": "topical",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "hydrocortisone 10 mg/ml topical cream"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "7 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3379
+  },
+  {
+   "id": "eye-drops",
+   "ok": true,
+   "pred": [
+    {
+     "cands": [
+      "ciprofloxacin eye drops"
+     ],
+     "dose": "",
+     "frequency": "four times a day",
+     "duration": "5 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 2481
+  },
+  {
+   "id": "spelled-out-numbers",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "sumatriptan 50 mg"
+     ],
+     "dose": "",
+     "frequency": "once after two hours if needed",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 3738
+  },
+  {
+   "id": "conflict-cephalosporin",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "cephalexin 500 mg"
+     ],
+     "dose": "",
+     "frequency": "four times daily",
+     "duration": "7 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3349
+  },
+  {
+   "id": "safe-latex",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "colchicine"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "3 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3966
+  },
+  {
+   "id": "statin",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "atorvastatin 20 mg"
+     ],
+     "dose": "",
+     "frequency": "once daily at night",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 3912
+  },
+  {
+   "id": "ssri",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "sertraline 50 mg"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 3014
+  },
+  {
+   "id": "insulin-units",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "insulin glargine"
+     ],
+     "dose": "",
+     "frequency": "once daily at bedtime",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 4154
+  },
+  {
+   "id": "antiviral",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "oseltamivir"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "5 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 4619
+  },
+  {
+   "id": "noisy-asr",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "azithromycin 500 mg"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": "2 weeks"
+    }
+   ],
+   "warnings": [],
+   "ms": 3369
+  },
+  {
+   "id": "conflict-macrolide",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "clarithromycin 500 mg"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "7 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 4812
+  },
+  {
+   "id": "anticoagulant",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "apixaban"
+     ],
+     "dose": "",
+     "frequency": "twice daily",
+     "duration": "long term"
+    }
+   ],
+   "warnings": [],
+   "ms": 5034
+  },
+  {
+   "id": "pediatric-syrup",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "paracetamol syrup"
+     ],
+     "dose": "",
+     "frequency": "every 6 hours as needed, maximum 4 doses a day",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 2927
+  },
+  {
+   "id": "antiemetic",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "ondansetron 4 mg"
+     ],
+     "dose": "",
+     "frequency": "every 8 hours as needed",
+     "duration": null
+    },
+    {
+     "cands": [
+      "oral rehydration salts"
+     ],
+     "dose": "",
+     "frequency": "every 8 hours as needed",
+     "duration": null
+    }
+   ],
+   "warnings": [],
+   "ms": 4398
+  },
+  {
+   "id": "conflict-fluoroquinolone",
+   "ok": false,
+   "pred": [
+    {
+     "cands": [
+      "levofloxacin"
+     ],
+     "dose": "",
+     "frequency": "once daily",
+     "duration": "5 days"
+    }
+   ],
+   "warnings": [],
+   "ms": 3122
+  }
+ ]
+}
