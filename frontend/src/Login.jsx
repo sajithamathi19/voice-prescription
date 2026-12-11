@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { API } from './api';
 
 function Login({ onLogin }) {
   const [isRegister, setIsRegister] = useState(false);
@@ -14,7 +15,7 @@ function Login({ onLogin }) {
       setStatus('Loading...');
       if (isRegister) {
         // Register new user
-        const res = await fetch('http://13.232.88.58:3000/auth/register', {
+        const res = await fetch(`${API}/auth/register`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ name, email, password, role, accessCode }),
@@ -28,7 +29,7 @@ function Login({ onLogin }) {
         }
       } else {
         // Login existing user
-        const res = await fetch('http://13.232.88.58:3000/auth/login', {
+        const res = await fetch(`${API}/auth/login`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email, password }),
@@ -44,7 +45,7 @@ function Login({ onLogin }) {
           setStatus(data.message);
         }
       }
-    } catch (e) {
+    } catch {
       setStatus('Error connecting to server!');
     }
   };

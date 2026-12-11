@@ -2,12 +2,17 @@ import { useState, useRef, useEffect } from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, LineChart, Line, PieChart, Pie, Cell } from 'recharts';
 import './App.css';
 import Login from './Login';
+import { API, downloadPdf, pickAudioMime } from './api';
+
+// A 100 ms window counts as voice above this RMS level; at least MIN_VOICED_MS of voice is needed to send.
+const VOICE_RMS = 0.015;
+const MIN_VOICED_MS = 500;
 
 function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [userRole, setUserRole] = useState('');
   const [userName, setUserName] = useState('');
-  const [userId, setUserId] = useState(null);
+  const [, setUserId] = useState(null);
   const [activeTab, setActiveTab] = useState('dashboard');
 
   // Doctor states
@@ -15,8 +20,8 @@ function App() {
   const [transcription, setTranscription] = useState('');
   const [status, setStatus] = useState('Ready');
   const [prescription, setPrescription] = useState({
-    symptoms: [], medicine: '', duration: '', frequency: '',
-    diagnosis: '', allergies: [], doctor_notes: '', follow_up: '', vitals: {}
+    symptoms: [], medicines: [], medicine: '', dosage: '', duration: '', frequency: '',
+    diagnosis: '', allergies: [], doctor_notes: '', follow_up: '', vitals: {}, warnings: []
   });
   const [patientSearch, setPatientSearch] = useState('');
   const [patientResults, setPatientResults] = useState([]);
@@ -36,8 +41,17 @@ function App() {
   const [loadingHistory, setLoadingHistory] = useState(false);
 
   const recognitionRef = useRef(null);
+  const mediaRecorderRef = useRef(null);
+  const chunksRef = useRef([]);
+  const meterRef = useRef(null);
+  const voicedMsRef = useRef(0);
+  const [level, setLevel] = useState(0);
+  const timerRef = useRef(null);
+  const [recordSeconds, setRecordSeconds] = useState(0);
+  const [isBusy, setIsBusy] = useState(false);
+  const [confirmed, setConfirmed] = useState(false);
+  const [lastSavedId, setLastSavedId] = useState(null);
 
-  const API = 'http://localhost:3000';
 
   useEffect(() => {
     const token = localStorage.getItem('token');
@@ -67,7 +81,7 @@ function App() {
       const data = await res.json();
       setAnalytics(data);
       setShowAnalytics(true);
-    } catch (e) { console.error('Analytics failed'); }
+    } catch { console.error('Analytics failed'); }
   };
 
   const handleLogout = () => {
@@ -97,7 +111,7 @@ function App() {
       setPatientHistory(Array.isArray(presData) ? presData : []);
       setPatientVitals(Array.isArray(vitalsData) ? vitalsData : []);
       setPatientMessages(Array.isArray(msgData) ? msgData : []);
-    } catch (e) { console.error('Could not load patient data'); }
+    } catch { console.error('Could not load patient data'); }
     finally { setLoadingHistory(false); }
   };
 
@@ -110,7 +124,7 @@ function App() {
         headers: { 'Authorization': 'Bearer ' + token }
       });
       setPatientResults(await res.json());
-    } catch (e) { console.error('Search failed'); }
+    } catch { console.error('Search failed'); }
   };
 
   const selectPatient = (patient) => {
@@ -136,7 +150,7 @@ function App() {
         setNewPatientForm({ name: '', email: '', age: '', gender: 'Male', blood_type: 'O+', phone: '' });
         setStatus(`Patient added! Temp password: ${data.tempPassword}`);
       } else { setStatus('Error: ' + data.message); }
-    } catch (e) { setStatus('Error adding patient!'); }
+    } catch { setStatus('Error adding patient!'); }
   };
 
   const saveVitals = async () => {
@@ -154,90 +168,175 @@ function App() {
         setShowVitals(false);
         setVitalsForm({ blood_pressure: '', temperature: '', heart_rate: '', weight: '', height: '', notes: '' });
       }
-    } catch (e) { setStatus('Error saving vitals!'); }
+    } catch { setStatus('Error saving vitals!'); }
   };
 
-  const startRecording = () => {
+  const EMPTY_RX = { symptoms: [], medicines: [], medicine: '', dosage: '', duration: '', frequency: '', diagnosis: '', allergies: [], doctor_notes: '', follow_up: '', vitals: {}, warnings: [] };
+
+  // Doctor talks -> audio is recorded in the browser -> Groq Whisper turns it into text.
+  // Browsers without MediaRecorder fall back to the built-in Web Speech API.
+  const startRecording = async () => {
+    const mime = pickAudioMime();
+    if (mime === null || !navigator.mediaDevices?.getUserMedia) return startBrowserSpeech();
     try {
-      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-      const recognition = new SpeechRecognition();
-      recognitionRef.current = recognition;
-      recognition.continuous = true;
-      recognition.interimResults = false;
-      recognition.lang = 'en-US';
-      recognition.onresult = (event) => {
-        let finalTranscript = '';
-        for (let i = event.resultIndex; i < event.results.length; i++) {
-          if (event.results[i].isFinal) finalTranscript += event.results[i][0].transcript;
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+      const recorder = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
+      chunksRef.current = [];
+
+      // Voice meter: Whisper invents text for silent audio, so a recording with no voice is never sent.
+      const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      await audioCtx.resume().catch(() => {});
+      const analyser = audioCtx.createAnalyser();
+      analyser.fftSize = 2048;
+      audioCtx.createMediaStreamSource(stream).connect(analyser);
+      const samples = new Float32Array(analyser.fftSize);
+      voicedMsRef.current = 0;
+      meterRef.current = setInterval(() => {
+        analyser.getFloatTimeDomainData(samples);
+        let sum = 0;
+        for (let i = 0; i < samples.length; i++) sum += samples[i] * samples[i];
+        const rms = Math.sqrt(sum / samples.length);
+        if (rms > VOICE_RMS) voicedMsRef.current += 100;
+        setLevel(Math.min(1, rms * 8));
+      }, 100);
+
+      recorder.ondataavailable = (e) => { if (e.data.size > 0) chunksRef.current.push(e.data); };
+      recorder.onstop = () => {
+        clearInterval(meterRef.current);
+        setLevel(0);
+        const meterWorked = audioCtx.state === 'running';
+        audioCtx.close();
+        stream.getTracks().forEach((t) => t.stop());
+        // Only block when the meter really ran; a suspended meter reads zeros even while the doctor speaks.
+        if (meterWorked && voicedMsRef.current < MIN_VOICED_MS) {
+          setStatus('No speech detected. Check that the right microphone is selected and speak closer to it.');
+          return;
         }
-        if (finalTranscript) setTranscription(prev => prev + ' ' + finalTranscript);
+        const blob = new Blob(chunksRef.current, { type: recorder.mimeType || 'audio/webm' });
+        transcribeAudio(blob);
       };
-      recognition.onerror = (event) => setStatus('Error: ' + event.error);
-      recognition.start();
+      recorder.start();
+      mediaRecorderRef.current = recorder;
       setIsRecording(true);
-      setStatus('Recording... 🎤');
-    } catch (error) { setStatus('Speech recognition not supported!'); }
+      setRecordSeconds(0);
+      timerRef.current = setInterval(() => setRecordSeconds((n) => {
+        if (n + 1 >= 300) stopRecording(); // 5 minute cap keeps uploads under the size limit
+        return n + 1;
+      }), 1000);
+      setStatus('Listening... speak the prescription, then press Stop 🎤');
+    } catch {
+      setStatus('Microphone permission was denied. Allow the microphone and try again.');
+    }
   };
 
-  const handleStopAndExtract = () => {
-    if (recognitionRef.current) recognitionRef.current.stop();
+  const startBrowserSpeech = () => {
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) { setStatus('This browser cannot record audio. You can type the dictation instead.'); return; }
+    const recognition = new SpeechRecognition();
+    recognitionRef.current = recognition;
+    recognition.continuous = true;
+    recognition.interimResults = false;
+    recognition.lang = 'en-US';
+    recognition.onresult = (event) => {
+      let finalTranscript = '';
+      for (let i = event.resultIndex; i < event.results.length; i++) {
+        if (event.results[i].isFinal) finalTranscript += event.results[i][0].transcript;
+      }
+      if (finalTranscript) setTranscription((prev) => (prev + ' ' + finalTranscript).trim());
+    };
+    recognition.onerror = (event) => setStatus('Speech error: ' + event.error);
+    recognition.start();
+    setIsRecording(true);
+    setStatus('Listening (browser speech)... 🎤');
+  };
+
+  const stopRecording = () => {
+    clearInterval(timerRef.current);
     setIsRecording(false);
-    setStatus('Processing...');
-    setTimeout(() => sendToExtract(transcription), 500);
+    if (mediaRecorderRef.current && mediaRecorderRef.current.state !== 'inactive') {
+      mediaRecorderRef.current.stop();
+      mediaRecorderRef.current = null;
+    } else if (recognitionRef.current) {
+      recognitionRef.current.stop();
+      recognitionRef.current = null;
+      setStatus('Done. Check the text, then press Extract.');
+    }
+  };
+
+  const transcribeAudio = async (blob) => {
+    const headers = getAuthHeaders();
+    if (!headers) return;
+    setIsBusy(true);
+    setStatus('Turning speech into text...');
+    try {
+      const ext = blob.type.includes('mp4') ? 'mp4' : blob.type.includes('ogg') ? 'ogg' : 'webm';
+      const form = new FormData();
+      form.append('audio', blob, `dictation.${ext}`);
+      const res = await fetch(`${API}/transcribe`, { method: 'POST', headers: { Authorization: headers.Authorization }, body: form });
+      const data = await res.json();
+      if (!res.ok) { setStatus('Transcription failed: ' + data.message); return; }
+      if (data.no_speech || !data.text) { setStatus('No clear speech was found in the recording. Please try again.'); return; }
+      setTranscription((prev) => (prev ? prev + ' ' : '') + data.text);
+      setStatus(data.low_confidence
+        ? '⚠️ Transcribed, but parts were unclear. Read the text carefully and correct it before pressing Extract.'
+        : `Transcribed in ${(data.latency_ms / 1000).toFixed(1)} s. Check the text, then press Extract.`);
+    } catch {
+      setStatus('Could not reach the server for transcription.');
+    } finally { setIsBusy(false); }
   };
 
   const sendToExtract = async (text) => {
+    if (!text.trim()) { setStatus('Record or type the dictation first.'); return; }
+    const headers = getAuthHeaders();
+    if (!headers) return;
+    setIsBusy(true);
+    setConfirmed(false);
+    setStatus('Extracting medical info...');
     try {
-      setStatus('Extracting medical info...');
-      const res = await fetch(`${API}/extract`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text }),
-      });
+      const res = await fetch(`${API}/extract`, { method: 'POST', headers, body: JSON.stringify({ text }) });
       const data = await res.json();
-      if (data.symptoms || data.medicine || data.duration) {
-        setPrescription({
-          symptoms: data.symptoms || [],
-          medicine: data.medicine || '',
-          duration: data.duration || '',
-          frequency: data.frequency || '',
-          diagnosis: data.diagnosis || '',
-          allergies: data.allergies || [],
-          doctor_notes: data.doctor_notes || '',
-          follow_up: data.follow_up || '',
-          vitals: data.vitals || {},
-        });
-      }
-      setStatus('Done! ✅');
-    } catch (error) { setStatus('Error connecting to server!'); }
+      if (!res.ok) { setStatus('Extraction failed: ' + data.message); return; }
+      setPrescription({ ...EMPTY_RX, ...data, symptoms: data.symptoms || [], medicines: data.medicines || [], warnings: data.warnings || [] });
+      setStatus(data.warnings?.length ? '⚠️ Draft ready, with allergy warnings. Review before saving.' : 'Draft ready. Review it, then confirm and save.');
+    } catch {
+      setStatus('Error connecting to server!');
+    } finally { setIsBusy(false); }
   };
 
   const handleSave = async () => {
     if (!selectedPatient) { setStatus('Please select a patient first!'); return; }
+    if (!confirmed) { setStatus('Tick "I reviewed this draft" before saving.'); return; }
+    const headers = getAuthHeaders();
+    if (!headers) return;
+    setStatus('Saving...');
     try {
-      setStatus('Saving...');
-      const headers = getAuthHeaders();
-      if (!headers) return;
       const res = await fetch(`${API}/prescription`, {
         method: 'POST', headers,
         body: JSON.stringify({
-          patientName: selectedPatient.name,
           patientId: selectedPatient.id,
-          doctorName: userName,
           symptoms: prescription.symptoms.join(', '),
           medicine: prescription.medicine,
+          medicines: prescription.medicines,
+          dosage: prescription.dosage,
           duration: prescription.duration,
           frequency: prescription.frequency,
+          diagnosis: prescription.diagnosis,
+          allergies: (prescription.allergies || []).join(', '),
+          doctorNotes: prescription.doctor_notes,
+          followUp: prescription.follow_up,
           originalText: transcription,
+          confirmed: true,
         }),
       });
       const data = await res.json();
       if (data.id) {
         setStatus('Saved! Prescription ID: #' + data.id + ' ✅');
+        setLastSavedId(data.id);
         setTranscription('');
-        setPrescription({ symptoms: [], medicine: '', duration: '', frequency: '', diagnosis: '', allergies: [], doctor_notes: '', follow_up: '', vitals: {} });
+        setConfirmed(false);
+        setPrescription(EMPTY_RX);
       } else { setStatus('Save failed: ' + data.message); }
-    } catch (e) { setStatus('Error saving prescription!'); }
+    } catch { setStatus('Error saving prescription!'); }
   };
 
   if (!isLoggedIn) {
@@ -322,7 +421,11 @@ function App() {
                   <div key={i} style={{ background: '#111', border: '1px solid #222', borderRadius: '12px', padding: '20px', marginBottom: '12px' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '12px' }}>
                       <h3 style={{ color: '#4caf50', margin: 0 }}>{rx.medicine}</h3>
-                      <span style={{ color: '#888', fontSize: '12px' }}>{new Date(rx.createdAt || rx.created_at).toLocaleDateString()}</span>
+                      <span style={{ color: '#888', fontSize: '12px' }}>
+                        {new Date(rx.createdAt || rx.created_at).toLocaleDateString()}
+                        <button onClick={() => downloadPdf(rx.id).catch(e => alert(e.message))}
+                          style={{ marginLeft: '8px', padding: '2px 8px', background: '#333', color: 'white', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>PDF</button>
+                      </span>
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '8px' }}>
                       <div><span style={{ color: '#888', fontSize: '12px' }}>Symptoms</span><p style={{ color: '#fff', margin: '2px 0' }}>{rx.symptoms}</p></div>
@@ -406,6 +509,11 @@ function App() {
               <div style={{ background: '#111', border: '1px solid #222', borderRadius: '12px', padding: '24px', maxWidth: '400px' }}>
                 <h3 style={{ color: '#fff', marginBottom: '16px' }}>Change Password</h3>
                 <div style={{ marginBottom: '12px' }}>
+                  <label style={{ color: '#888', fontSize: '12px' }}>Current Password</label>
+                  <input type='password' id='currentPassword' placeholder='Your current password'
+                    style={{ width: '100%', padding: '8px', background: '#1a1a1a', color: 'white', border: '1px solid #333', borderRadius: '4px', marginTop: '4px' }} />
+                </div>
+                <div style={{ marginBottom: '12px' }}>
                   <label style={{ color: '#888', fontSize: '12px' }}>New Password</label>
                   <input type='password' id='newPassword' placeholder='Enter new password'
                     style={{ width: '100%', padding: '8px', background: '#1a1a1a', color: 'white', border: '1px solid #333', borderRadius: '4px', marginTop: '4px' }} />
@@ -419,12 +527,12 @@ function App() {
                   const newPass = document.getElementById('newPassword').value;
                   const confirmPass = document.getElementById('confirmPassword').value;
                   if (newPass !== confirmPass) { alert('Passwords do not match!'); return; }
-                  if (newPass.length < 6) { alert('Password must be at least 6 characters!'); return; }
+                  if (newPass.length < 8) { alert('Password must be at least 8 characters!'); return; }
                   const token = localStorage.getItem('token');
                   const res = await fetch(`${API}/auth/change-password`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
-                    body: JSON.stringify({ newPassword: newPass })
+                    body: JSON.stringify({ currentPassword: document.getElementById('currentPassword').value, newPassword: newPass })
                   });
                   const data = await res.json();
                   alert(data.message === 'Password updated!' ? 'Password changed successfully!' : 'Error: ' + data.message);
@@ -658,18 +766,36 @@ function App() {
         {/* CARD 2 — Voice Recording */}
         <div className='card'>
           <h2>Voice Recording 🎤</h2>
-          <button className={isRecording ? 'btn-stop' : 'btn-record'}
-            onClick={isRecording ? handleStopAndExtract : startRecording}>
-            {isRecording ? '⏹ Stop Recording' : '🎤 Start Recording'}
+          <button className={isRecording ? 'btn-stop' : 'btn-record'} disabled={isBusy && !isRecording}
+            onClick={isRecording ? stopRecording : startRecording}>
+            {isRecording ? `⏹ Stop (${Math.floor(recordSeconds / 60)}:${String(recordSeconds % 60).padStart(2, '0')})` : '🎤 Start Recording'}
           </button>
-          <div className='transcription-box'>
-            {transcription || 'Transcription will appear here...'}
-          </div>
+          {isRecording && (
+            <div title='Microphone level' style={{ height: '6px', background: '#222', borderRadius: '3px', marginTop: '8px', overflow: 'hidden' }}>
+              <div style={{ width: `${Math.round(level * 100)}%`, height: '100%', background: level > 0.12 ? '#4caf50' : '#666', transition: 'width 90ms linear' }} />
+            </div>
+          )}
+          <label style={{ color: '#888', fontSize: '12px', display: 'block', marginTop: '12px' }}>
+            Dictation (you can edit or type here)
+          </label>
+          <textarea className='transcription-box' rows={7} value={transcription}
+            placeholder='Press Start Recording and speak, e.g. "Patient has fever for 3 days. Prescribe paracetamol 500 mg twice daily for 5 days."'
+            onChange={e => setTranscription(e.target.value)}
+            style={{ width: '100%', resize: 'vertical', fontFamily: 'inherit' }} />
+          <button className='btn-record' style={{ marginTop: '8px' }} disabled={isBusy || isRecording || !transcription.trim()}
+            onClick={() => sendToExtract(transcription)}>
+            {isBusy ? 'Working...' : '✨ Extract Prescription'}
+          </button>
         </div>
 
-        {/* CARD 3 — Generated Prescription */}
+        {/* CARD 3 — Generated Prescription (AI draft, doctor reviews) */}
         <div className='card'>
-          <h2>Generated Prescription 💊</h2>
+          <h2>Prescription Draft 💊</h2>
+          {prescription.warnings?.length > 0 && (
+            <div style={{ background: '#4a1c1c', border: '1px solid #e57373', borderRadius: '6px', padding: '8px', marginBottom: '10px' }}>
+              {prescription.warnings.map((w, i) => <div key={i} style={{ color: '#ffcdd2', fontSize: '13px' }}>⚠️ {w}</div>)}
+            </div>
+          )}
           <div className='field'><label>Symptoms</label>
             <div className='field-value'>
               {prescription.symptoms.length > 0
@@ -677,19 +803,46 @@ function App() {
                 : 'No symptoms yet'}
             </div>
           </div>
-          {prescription.diagnosis && (
-            <div className='field'><label>Diagnosis</label><div className='field-value'>{prescription.diagnosis}</div></div>
+          {prescription.medicines?.length > 0 && (
+            <div className='field'><label>Medicines</label>
+              <table style={{ width: '100%', fontSize: '13px', color: '#ddd', borderCollapse: 'collapse' }}>
+                <thead><tr style={{ color: '#888', textAlign: 'left' }}><th>Drug</th><th>Dose</th><th>How often</th><th>For</th></tr></thead>
+                <tbody>
+                  {prescription.medicines.map((m, i) => (
+                    <tr key={i} style={{ borderTop: '1px solid #222' }}>
+                      <td title={m.rxcui ? 'RxNorm ' + m.rxcui : 'Not found in RxNorm'}>{m.standard_name}{m.rxcui ? '' : ' ❔'}</td>
+                      <td>{m.dose || '-'}</td><td>{m.frequency || '-'}</td><td>{m.duration || '-'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           )}
-          <div className='field'><label>Medicine</label><div className='field-value'>{prescription.medicine || 'No medicine yet'}</div></div>
-          <div className='field'><label>Duration</label><div className='field-value'>{prescription.duration || 'No duration yet'}</div></div>
-          <div className='field'><label>Frequency</label><div className='field-value'>{prescription.frequency || 'No frequency yet'}</div></div>
-          {prescription.follow_up && (
-            <div className='field'><label>Follow Up</label><div className='field-value'>{prescription.follow_up}</div></div>
+          {[
+            ['Diagnosis', 'diagnosis'], ['Medicine (as saved)', 'medicine'], ['Duration', 'duration'],
+            ['Frequency', 'frequency'], ['Follow Up', 'follow_up'], ['Doctor Notes', 'doctor_notes'],
+          ].map(([label, key]) => (
+            <div className='field' key={key}><label>{label}</label>
+              <input type='text' value={prescription[key] || ''} placeholder={'No ' + label.toLowerCase() + ' yet'}
+                onChange={e => { setPrescription({ ...prescription, [key]: e.target.value }); setConfirmed(false); }}
+                style={{ width: '100%', padding: '6px', background: '#1a1a1a', color: 'white', border: '1px solid #333', borderRadius: '4px' }} />
+            </div>
+          ))}
+          {prescription.allergies?.length > 0 && (
+            <div className='field'><label>Allergies</label><div className='field-value'>{prescription.allergies.join(', ')}</div></div>
           )}
-          {prescription.doctor_notes && (
-            <div className='field'><label>Doctor Notes</label><div className='field-value'>{prescription.doctor_notes}</div></div>
+          <label style={{ display: 'flex', gap: '8px', alignItems: 'center', color: '#ccc', fontSize: '13px', margin: '10px 0' }}>
+            <input type='checkbox' checked={confirmed} disabled={!prescription.medicine}
+              onChange={e => setConfirmed(e.target.checked)} />
+            I reviewed this AI draft and it is correct
+          </label>
+          <button className='btn-save' onClick={handleSave} disabled={!confirmed || !selectedPatient}>💾 Save Prescription</button>
+          {lastSavedId && (
+            <button onClick={() => downloadPdf(lastSavedId).catch(e => setStatus(e.message))}
+              style={{ width: '100%', marginTop: '8px', padding: '8px', background: '#333', color: 'white', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>
+              📄 Download PDF for #{lastSavedId}
+            </button>
           )}
-          <button className='btn-save' onClick={handleSave}>💾 Save Prescription</button>
         </div>
 
         {/* CARD 4 — Message Patient */}
