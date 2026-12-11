@@ -1,4 +1,4 @@
-// Backend base URL. Set VITE_API_URL at build time (Vercel env var); local dev uses the gateway on :3000.
+// Backend base URL. Set VITE_API_URL at build time (Render static site env var); local dev uses the gateway on :3000.
 export const API = (import.meta.env.VITE_API_URL || 'http://localhost:3000').replace(/\/$/, '');
 
 export async function downloadPdf(id) {

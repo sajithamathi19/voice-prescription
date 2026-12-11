@@ -3,7 +3,8 @@
 //
 //   npm i puppeteer-core   (in any folder outside the repo)
 //   APP_URL=http://localhost:5173 DOCTOR_EMAIL=... DOCTOR_PASSWORD=... PATIENT_NAME="Smoke Patient" \
-//   AUDIO_WAV=/path/dictation.wav node scripts/browser-test.js
+//   AUDIO_WAV=/path/dictation.wav RECORD_SECONDS=<audio length or less> node scripts/browser-test.js
+// (Chrome's fake microphone loops the file, so recording longer than the audio repeats the dictation.)
 //
 // Make a test dictation on macOS:  say -o d.aiff "Prescribe amoxicillin 500 mg ..." && afconvert -f WAVE -d LEI16@48000 -c 2 d.aiff d.wav
 const puppeteer = require('puppeteer-core');
@@ -50,7 +51,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   await sleep(Number(RECORD_SECONDS) * 1000);
   await clickText('Stop');
   await page.waitForFunction(() => document.querySelector('textarea.transcription-box').value.length > 20, { timeout: 90000 });
-  console.log('ok   voice to text:', (await page.$eval('textarea.transcription-box', (e) => e.value)).slice(0, 120) + '...');
+  console.log('ok   voice to text:', await page.$eval('textarea.transcription-box', (e) => e.value));
 
   await clickText('Extract Prescription');
   await page.waitForFunction(() => document.querySelector('.status-bar').innerText.includes('Draft ready'), { timeout: 90000 });

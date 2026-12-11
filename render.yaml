@@ -1,5 +1,5 @@
-# Render Blueprint: the three backend services on the free plan.
-# Postgres lives on Neon (free) and the frontend on Vercel (free).
+# Render Blueprint: the frontend and the three backend services on the free plan.
+# Postgres lives on Neon (free).
 # Values marked sync: false are entered once in the Render dashboard when the Blueprint is created.
 envVarGroups:
   - name: scriptmd-shared
@@ -56,3 +56,17 @@ services:
         sync: false
       - key: SPRING_DATASOURCE_PASSWORD
         sync: false
+
+  - type: web
+    name: scriptmd
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        value: https://scriptmd-api.onrender.com

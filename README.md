@@ -5,7 +5,7 @@ dose, frequency and duration, drug names standardized against the NIH RxNorm dat
 conflicts with an allergy the doctor mentioned. The doctor reviews and confirms the draft before it is saved, and
 the patient can view it and download a PDF.
 
-**Live demo:** _link added after deploy_ (see [DEPLOY.md](DEPLOY.md); free hosting, so the first load can take up to a minute)
+**Live demo:** https://scriptmd.onrender.com (free hosting: the first request after a quiet period takes about a minute while the services wake up; see [DEPLOY.md](DEPLOY.md))
 
 ## How it works
 
@@ -144,7 +144,7 @@ seasonal patterns. `database/queries.sql` has the analytics queries (CTEs and wi
 ## Tech
 
 React, Vite, Recharts · Node.js, Express · Python, FastAPI, Pydantic · Java 17, Spring Boot, JPA, iText ·
-PostgreSQL · Groq (Whisper, gpt-oss-120b) · NIH RxNorm API · Docker · GitHub Actions · Render, Neon, Vercel
+PostgreSQL · Groq (Whisper, gpt-oss-120b) · NIH RxNorm API · Docker · GitHub Actions · Render, Neon
 
 ## Author
 

@@ -2,7 +2,7 @@
 
 | Piece | Host (free plan) | What runs there |
 |---|---|---|
-| React frontend | Vercel | static build of `frontend/` |
+| React frontend | Render static site | static build of `frontend/` |
 | API gateway (Node) | Render web service | `backend/api-gateway` |
 | NLP service (Python) | Render web service | `backend/nlp-service` |
 | Prescription service (Java) | Render web service | `backend/prescription-service` |
@@ -32,11 +32,11 @@ DEMO_DOCTOR_PASSWORD='pick-one' DEMO_PATIENT_PASSWORD='pick-another' python data
 
 | Service | Key | Value |
 |---|---|---|
-| scriptmd-api | `DATABASE_URL` | the Neon connection string |
+| scriptmd-api | `DATABASE_URL` | the Neon connection string (the `-pooler` host is fine here) |
 | scriptmd-api | `DOCTOR_ACCESS_CODE` | any code; doctors need it to register |
-| scriptmd-api | `ALLOWED_ORIGINS` | your Vercel URL from step 3, e.g. `https://scriptmd.vercel.app` |
+| scriptmd-api | `ALLOWED_ORIGINS` | the frontend URL, e.g. `https://scriptmd.onrender.com` |
 | scriptmd-nlp | `GROQ_API_KEY` | free key from https://console.groq.com |
-| scriptmd-prescriptions | `SPRING_DATASOURCE_URL` | `jdbc:postgresql://HOST/neondb?sslmode=require` (same host as Neon) |
+| scriptmd-prescriptions | `SPRING_DATASOURCE_URL` | `jdbc:postgresql://HOST/neondb?sslmode=require` (Neon host without `-pooler`) |
 | scriptmd-prescriptions | `SPRING_DATASOURCE_USERNAME` | Neon user |
 | scriptmd-prescriptions | `SPRING_DATASOURCE_PASSWORD` | Neon password |
 
@@ -44,11 +44,15 @@ DEMO_DOCTOR_PASSWORD='pick-one' DEMO_PATIENT_PASSWORD='pick-another' python data
 If Render gives a service a different URL than `https://scriptmd-nlp.onrender.com` or
 `https://scriptmd-prescriptions.onrender.com`, update `NLP_SERVICE_URL` and `PRESCRIPTION_SERVICE_URL` on scriptmd-api.
 
-## 3. Frontend (Vercel)
+## 3. Frontend
 
-1. At https://vercel.com choose **Add New > Project**, import this repo, set **Root Directory** to `frontend`.
-2. Add the environment variable `VITE_API_URL` = `https://scriptmd-api.onrender.com` (your gateway URL), then deploy.
-3. Put the Vercel URL into `ALLOWED_ORIGINS` on scriptmd-api (step 2).
+The Blueprint also creates `scriptmd`, a free Render static site built from `frontend/` with
+`VITE_API_URL=https://scriptmd-api.onrender.com`. If its URL differs from `https://scriptmd.onrender.com`, put the
+real URL into `ALLOWED_ORIGINS` on scriptmd-api. Any static host works the same way (for example Vercel with Root
+Directory `frontend` and the same `VITE_API_URL`).
+
+Services created from a public repo URL without Render's GitHub app do not redeploy on push; use **Manual Deploy**
+in the dashboard, or connect the repo through the GitHub app.
 
 ## 4. Check it
 
@@ -58,3 +62,7 @@ scripts/smoke-test.sh https://scriptmd-api.onrender.com YOUR_DOCTOR_ACCESS_CODE
 
 The script registers a throwaway doctor and patient and walks the full flow (17 checks).
 Run it twice if the first call times out while the services wake up.
+
+For the browser flow, `scripts/browser-test.js` drives the live site with a WAV file as the microphone. Set
+`RECORD_SECONDS` to no more than the length of the audio: Chrome's fake microphone loops the file, so a longer
+recording repeats the dictation.
