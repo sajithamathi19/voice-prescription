@@ -1,35 +1,35 @@
-aagylur
+aagylur	brand
 abacavir
 abaloparatide
 abametapir
 abarelix
 abatacept
 abciximab
-abecma
-abelcet
+abecma	brand
+abelcet	brand
 abemaciclib
 abeparvovec
 abetimus
-abilify
+abilify	brand
 abiraterone
-abirtega
-abraxane
-abreva
-abrilada
+abirtega	brand
+abraxane	brand
+abreva	brand
+abrilada	brand
 abrocitinib
-abrysvo
-absorbine
-absorica
-abstral
+abrysvo	brand
+absorbine	brand
+absorica	brand
+abstral	brand
 acalabrutinib
 acamprosate
-acanya
+acanya	brand
 acarbose
-accolate
-accrufer
-accupril
-accuretic
-accutane
+accolate	brand
+accrufer	brand
+accupril	brand
+accuretic	brand
+accutane	brand
 acebutolol
 acecarbromal
 aceclidine
@@ -39,13 +39,13 @@ acemannan
 acemetacin
 aceneuramate
 acenocoumarol
-aceon
-acephen
+aceon	brand
+acephen	brand
 acepromazine
 aceprometazine
 acesulfame
-acetadote
-acetadryl
+acetadote	brand
+acetadryl	brand
 acetaldehyde
 acetamide
 acetamidopropyl
@@ -76,16 +76,16 @@ acetyltriethyl
 acetyltryptophanate
 acexamic
 acidophilus
-aciphex
+aciphex	brand
 acipimox
 acitretin
 aclarubicin
 aclidinium
-acneclir
+acneclir	brand
 acnes
-acnevir
-acneworx
-acnomel
+acnevir	brand
+acneworx	brand
+acnomel	brand
 acoltremon
 aconitate
 aconitine
@@ -94,246 +94,246 @@ acriflavine
 acrisorcin
 acrivastine
 acrylamide
-actemra
-acthar
-acthib
-acticin
-acticlate
-actidose
-actimmune
-actiq
-activase
+actemra	brand
+acthar	brand
+acthib	brand
+acticin	brand
+acticlate	brand
+actidose	brand
+actimmune	brand
+actiq	brand
+activase	brand
 activated
-activeoxy
-activice
-actonel
-actos
-acular
-acuvail
+activeoxy	brand
+activice	brand
+actonel	brand
+actos	brand
+acular	brand
+acuvail	brand
 acyclovir
-aczone
-adacel
+aczone	brand
+adacel	brand
 adagrasib
-adakveo
+adakveo	brand
 adalimumab
 adapalene
-adasuve
-adbry
-adcetris
-adcirca
-addaprin
-adderall
-addyi
+adasuve	brand
+adbry	brand
+adcetris	brand
+adcirca	brand
+addaprin	brand
+adderall	brand
+addyi	brand
 adefovir
-adempas
-adenocard
-adenoscan
+adempas	brand
+adenocard	brand
+adenoscan	brand
 adenosine
-adequan
+adequan	brand
 adiphenine
-adlarity
-admelog
-adquey
+adlarity	brand
+admelog	brand
+adquey	brand
 adrafinil
 adrenalone
-adriamycin
-adrucil
-adstiladrin
-adthyza
+adriamycin	brand
+adrucil	brand
+adstiladrin	brand
+adthyza	brand
 aducanumab
-aduhelm
-advair
+aduhelm	brand
+advair	brand
 advantame
-advantus
-advate
-advil
-advocin
-adynovate
-adzenys
-adzynma
-aemcolo
+advantus	brand
+advate	brand
+advil	brand
+advocin	brand
+adynovate	brand
+adzenys	brand
+adzynma	brand
+aemcolo	brand
 aerogenes
 aeruginosa
 afamelanotide
 afamitresgene
 afatinib
 aficamten
-afinitor
+afinitor	brand
 aflatoxin
 aflibercept
 afoxolaner
-afrezza
-afrin
-afstyla
-aftera
-afterpill
-afterplan
+afrezza	brand
+afrin	brand
+afstyla	brand
+aftera	brand
+afterpill	brand
+afterplan	brand
 agalactiae
 agalsidase
-agamree
+agamree	brand
 agatolimod
-aggrastat
-agrimectin
-agrimycin
-agrylin
-ahzantive
-aimovig
-airduo
-airmit
-airsupra
+aggrastat	brand
+agrimectin	brand
+agrimycin	brand
+agrylin	brand
+ahzantive	brand
+aimovig	brand
+airduo	brand
+airmit	brand
+airsupra	brand
 ajmalicine
 ajmaline
-ajovy
-akeega
+ajovy	brand
+akeega	brand
 akkermansia
-aklief
-akovaz
-akten
-akynzeo
+aklief	brand
+akovaz	brand
+akten	brand
+akynzeo	brand
 alafenamide
 alanylglutamine
 alarelin
 alatrofloxacin
-alavert
-alaway
-albadry
-albendamax
+alavert	brand
+alaway	brand
+albadry	brand
+albendamax	brand
 albendazole
-albenza
+albenza	brand
 albiglutide
-albon
-albuked
-albuminex
-alburx
-albutein
+albon	brand
+albuked	brand
+albuminex	brand
+alburx	brand
+albutein	brand
 albuterol
 alcaftadine
-alcaine
+alcaine	brand
 alcaligenes
 alclometasone
 alcloxa
 alcohols
-alcortin
+alcortin	brand
 alcuronium
-aldactone
+aldactone	brand
 aldesleukin
 aldioxa
 aldosterone
-aldurazyme
-alecensa
+aldurazyme	brand
+alecensa	brand
 alectinib
 alefacept
 alemtuzumab
 alendronate
-alevazol
-aleve
+alevazol	brand
+aleve	brand
 alexitol
 alfacalcidol
 alfatradiol
 alfaxalone
-alfaxan
+alfaxan	brand
 alfentanil
 alfuzosin
 algestone
 alglucerase
 alglucosidase
-alhemo
+alhemo	brand
 alibendol
-alimta
-alinia
-aliqopa
+alimta	brand
+alinia	brand
+aliqopa	brand
 alirocumab
 aliskiren
 alitretinoin
 alizapride
 alkaloids
-alkeran
-alkindi
-alkums
+alkeran	brand
+alkindi	brand
+alkums	brand
 allantoin
-allday
-allegra
-allercaine
-allerclear
-allernaze
-alleroff
+allday	brand
+allegra	brand
+allercaine	brand
+allerclear	brand
+allernaze	brand
+alleroff	brand
 allethrin
 allicin
 allobarbital
 alloin
 allopurinol
-alloxate
+alloxate	brand
 allylestrenol
 allylsulfonate
 allylthiourea
-allzital
-almacone
+allzital	brand
+almacone	brand
 alminoprofen
 almitrine
 almotriptan
-alocane
-alocril
-alodox
+alocane	brand
+alocril	brand
+alodox	brand
 alogliptin
 aloglutamol
-alomide
-aloprim
-alora
+alomide	brand
+aloprim	brand
+alora	brand
 alosetron
 aloxiprin
 alpelisib
-alphagan
-alphanate
+alphagan	brand
+alphanate	brand
 alphaprodine
 alprazolam
 alprenolol
-alprolix
+alprolix	brand
 alprostadil
-alrex
+alrex	brand
 alseroxylon
-altabax
-altacaine
-altace
-altafluor
-altalube
-altamist
-altazine
+altabax	brand
+altacaine	brand
+altace	brand
+altafluor	brand
+altalube	brand
+altamist	brand
+altazine	brand
 alteplase
 alteromonas
 althiazide
-altoprev
-altren
-altreno
+altoprev	brand
+altren	brand
+altreno	brand
 altrenogest
 altretamine
-altuviiio
+altuviiio	brand
 aluminate
 aluminium
 aluminosilicate
-alunbrig
-aluvea
-alvaiz
+alunbrig	brand
+aluvea	brand
+alvaiz	brand
 alverine
-alvesco
+alvesco	brand
 alvimopan
-alyftrek
-alyglo
-alymsys
+alyftrek	brand
+alyglo	brand
+alymsys	brand
 amantadine
 ambenonium
 ambergris
-ambien
-ambisome
+ambien	brand
+ambisome	brand
 ambrisentan
 ambroxol
 amcinonide
 amdinocillin
-ameluz
+ameluz	brand
 amentoflavone
-americaine
-amerithroid
+americaine	brand
+amerithroid	brand
 amezinium
-amicar
+amicar	brand
 amidoline
 amifampridine
 amifostine
@@ -368,85 +368,85 @@ aminosalicylate
 aminosalicylic
 amiodarone
 amisulpride
-amitiza
+amitiza	brand
 amitraz
 amitriptyline
 amivantamab
-amjevita
-amlactin
+amjevita	brand
+amlactin	brand
 amlexanox
 amlodipine
 ammoniac
 ammoniated
-ammonul
-amnesteem
+ammonul	brand
+amnesteem	brand
 amobarbital
 amodiaquine
-amodip
+amodip	brand
 amonafide
 amoproxan
 amorolfine
 amosulalol
 amoxapine
 amoxicillin
-amphadase
+amphadase	brand
 amphetamine
 amphetaminil
 amphotericin
 ampicillin
 amprenavir
-amprid
-amprol
+amprid	brand
+amprol	brand
 amprolium
-ampromax
-ampyra
-amrix
+ampromax	brand
+ampyra	brand
+amrix	brand
 amsacrine
-amtagvi
-amvisc
-amvuttra
+amtagvi	brand
+amvisc	brand
+amvuttra	brand
 amygdalin
 amylmetacresol
 amylocaine
 amyloliquefaciens
 amylopectin
-amzeeq
-anabar
-anacaine
+amzeeq	brand
+anabar	brand
+anacaine	brand
 anacaulase
-anacin
+anacin	brand
 anacystis
 anaerobius
 anaerococcus
-anafranil
+anafranil	brand
 anagrelide
 anakinra
 anamu
 anaplasma
-anaprox
-anascorp
-anased
-anasept
-anaspaz
+anaprox	brand
+anascorp	brand
+anased	brand
+anasept	brand
+anaspaz	brand
 anastrozole
-anavip
+anavip	brand
 anazolene
-anbesol
+anbesol	brand
 ancestim
-ancobon
+ancobon	brand
 ancrod
 ancylostoma
-andembry
+andembry	brand
 andexanet
-andexxa
-androderm
-androgel
+andexxa	brand
+androderm	brand
+androgel	brand
 androstenedione
 androsterone
-anecream
-anectine
+anecream	brand
+anectine	brand
 angelicin
-angiomax
+angiomax	brand
 angiotensin
 anhydride
 anhydrovitamin
@@ -460,340 +460,340 @@ anisacril
 anisindione
 anisotropine
 anistreplase
-anjeso
-anktiva
-annovera
-anoro
-ansaid
+anjeso	brand
+anktiva	brand
+annovera	brand
+anoro	brand
+ansaid	brand
 ansuvimab
-antabuse
+antabuse	brand
 antazoline
-anthim
+anthim	brand
 anthracis
 anthralin
 anthranilate
 anthraquinone
-anthrasil
-anticholium
+anthrasil	brand
+anticholium	brand
 antilymphocyte
 antimoniate
 antioxidant
 antipyrine
 antirabies
-antirobe
-antisedan
+antirobe	brand
+antisedan	brand
 antithrombin
 antitoxin
-antivert
-anzemet
-anzupgo
-apadaz
+antivert	brand
+anzemet	brand
+anzupgo	brand
+apadaz	brand
 apaflurane
 apalutamide
 apazone
-apexicon
+apexicon	brand
 aphanizomenon
-aphedrid
-aphexda
-apidra
+aphedrid	brand
+aphexda	brand
+apidra	brand
 apitegromab
 apixaban
-aplenzin
-aplisol
+aplenzin	brand
+aplisol	brand
 apocarotenal
-apokyn
+apokyn	brand
 apomorphine
-aponvie
-apoquel
-appearex
+aponvie	brand
+apoquel	brand
+appearex	brand
 apraclonidine
 apremilast
 aprepitant
-apretude
+apretude	brand
 aprindine
 aprinocarsen
-apriso
+apriso	brand
 aprobarbital
 aprocitentan
 aprolium
 aprotinin
-aptensio
-aptiom
-aptivus
-aqneursa
-aquaphor
-aqvesme
+aptensio	brand
+aptiom	brand
+aptivus	brand
+aqneursa	brand
+aquaphor	brand
+aqvesme	brand
 arachidate
 arachidonate
 arachidyl
-arakoda
-aralast
-aranesp
-arava
-arazlo
+arakoda	brand
+aralast	brand
+aranesp	brand
+arava	brand
+arazlo	brand
 arbekacin
-arbli
+arbli	brand
 arbutamine
-arcalyst
+arcalyst	brand
 archangelenone
-arcticzen
+arcticzen	brand
 ardeparin
-arepanrix
-arestin
-arexvy
+arepanrix	brand
+arestin	brand
+arexvy	brand
 arformoterol
 argan
 argatroban
 arginate
 argine
 argipressin
-aricept
-arikayce
-arimidex
+aricept	brand
+arikayce	brand
+arimidex	brand
 arimoclomol
 aripiprazole
-aristada
-arixtra
-arkaliox
-armlupeg
+aristada	brand
+arixtra	brand
+arkaliox	brand
+armlupeg	brand
 armodafinil
-armonair
-arnuity
+armonair	brand
+arnuity	brand
 aromadendrin
-aromasin
-arovyn
-arranon
-artec
+aromasin	brand
+arovyn	brand
+arranon	brand
+artec	brand
 artemether
 artemisinin
 artesunate
 arthrospira
-arthrotec
-articadent
+arthrotec	brand
+articadent	brand
 articaine
-artiss
-arynta
-arzerra
+artiss	brand
+arynta	brand
+arzerra	brand
 asafetida
-ascarel
-asceniv
+ascarel	brand
+asceniv	brand
 asciminib
-asclera
-ascomp
-ascor
+asclera	brand
+ascomp	brand
+ascor	brand
 ascorbate
 ascorbyl
 asenapine
 asfotase
 asiaticoside
-asmanex
+asmanex	brand
 asparaginase
 asparagine
-asparlas
+asparlas	brand
 aspartame
 aspartate
 asperagenin
-aspercreme
+aspercreme	brand
 aspergillus
-aspergum
-aspruzyo
-astagraf
+aspergum	brand
+aspruzyo	brand
+astagraf	brand
 astaxanthin
 astemizole
-astepro
-asthmanefrin
+astepro	brand
+asthmanefrin	brand
 astragalus
-astringyn
+astringyn	brand
 asunaprevir
 asundexian
-atacand
+atacand	brand
 atacicept
 atazanavir
-atebrioz
+atebrioz	brand
 atenolol
 atezolizumab
-atgam
+atgam	brand
 atidarsagene
 atinvicitinib
 atipamezole
-ativan
-atmeksi
+ativan	brand
+atmeksi	brand
 atogepant
 atoltivimab
 atomoxetine
-atoncy
-atopica
-atorvaliq
+atoncy	brand
+atopica	brand
+atorvaliq	brand
 atorvastatin
 atosiban
 atovaquone
 atracurium
-atralin
+atralin	brand
 atrasentan
-atripla
-atropen
-atrovent
-atryn
-attane
+atripla	brand
+atropen	brand
+atrovent	brand
+atryn	brand
+attane	brand
 attapulgite
-attero
-attruby
-atzumi
-aubagio
-aucatzyl
-audenz
-augmentin
-augtyro
-aukelso
-aulief
+attero	brand
+attruby	brand
+atzumi	brand
+aubagio	brand
+aucatzyl	brand
+audenz	brand
+augmentin	brand
+augtyro	brand
+aukelso	brand
+aulief	brand
 auranofin
-aurlumyn
+aurlumyn	brand
 aurothioglucose
 aurothiomalate
-auryxia
-austedo
+auryxia	brand
+austedo	brand
 autoleucel
 autotemcel
-auvelity
+auvelity	brand
 avacincaptad
-avaclyr
+avaclyr	brand
 avacopan
-avagard
-availnex
+avagard	brand
+availnex	brand
 avalglucosidase
-avalide
+avalide	brand
 avanafil
-avance
+avance	brand
 avapritinib
-avapro
-avastin
+avapro	brand
+avastin	brand
 avatrombopag
-aveed
-avelox
+aveed	brand
+avelox	brand
 avelumab
-avgemsi
+avgemsi	brand
 avibactam
-avidoxy
+avidoxy	brand
 avidum
 avilamycin
 aviscumine
-avlayah
-avmapki
+avlayah	brand
+avmapki	brand
 avobenzone
-avoca
+avoca	brand
 avocadate
-avodart
-avonex
-avopef
+avodart	brand
+avonex	brand
+avopef	brand
 avotermin
-avsola
-avtozma
+avsola	brand
+avtozma	brand
 avutometinib
-avycaz
-avzivi
-awiqli
+avycaz	brand
+avzivi	brand
+awiqli	brand
 axatilimab
 axicabtagene
 axitinib
-axtle
-axycis
-ayvakit
+axtle	brand
+axycis	brand
+ayvakit	brand
 azacitidine
-azactam
+azactam	brand
 azaperone
-azasan
-azasite
+azasan	brand
+azasite	brand
 azatadine
 azathioprine
-azedra
+azedra	brand
 azelamide
 azelastine
-azelex
+azelex	brand
 azeloyl
 azidocillin
-azilect
+azilect	brand
 azilsartan
 azintamide
 azithromycin
 azlocillin
-azmiro
-azopt
+azmiro	brand
+azopt	brand
 azosemide
-azstarys
+azstarys	brand
 aztreonam
-azulfidine
-babybig
+azulfidine	brand
+babybig	brand
 bacampicillin
-baciguent
+baciguent	brand
 bacilliformis
 bacitracin
-backaid
-backprin
+backaid	brand
+backprin	brand
 baclofen
 bacteriophage
-bactimicina
-bactine
-bactoshield
-bactrim
-bactroban
-bafiertam
+bactimicina	brand
+bactine	brand
+bactoshield	brand
+bactrim	brand
+bactroban	brand
+bafiertam	brand
 baicalein
 baicalin
 bakuchiol
-balfaxar
-balmex
-balnetar
+balfaxar	brand
+balmex	brand
+balnetar	brand
 baloxavir
 balsalazide
-balversa
+balversa	brand
 bambermycins
 bambuterol
 bamethan
 bamifylline
 bamipine
 bamlanivimab
-banamine
-banophen
-banzel
-baqsimi
-baraclude
+banamine	brand
+banophen	brand
+banzel	brand
+baqsimi	brand
+baraclude	brand
 barbexaclone
-barhemsys
+barhemsys	brand
 baricitinib
-baridium
+baridium	brand
 bartonella
-basaglar
+basaglar	brand
 basiliximab
 batilol
-bavencio
-baxdela
+bavencio	brand
+baxdela	brand
 baxdrostat
-baxfendy
-baytril
+baxfendy	brand
+baytril	brand
 bazedoxifene
 bearberry
 bebtelovimab
 becaplermin
 beclamide
 beclomethasone
-beconase
+beconase	brand
 bedaquiline
 bedinvetmab
-beelith
+beelith	brand
 beets
 behenoyl
 behentrimonium
 behenyl
-beizray
+beizray	brand
 belantamab
 belatacept
-belbuca
-beleodaq
+belbuca	brand
+beleodaq	brand
 belimumab
 belinostat
 belladonna
-belrapzo
-belsomra
+belrapzo	brand
+belsomra	brand
 belumosudil
 belzutifan
 bemiparin
@@ -801,49 +801,49 @@ bemisiose
 bemotrizinol
 bempedoic
 benactyzine
-benadryl
+benadryl	brand
 benazepril
-bencocaine
+bencocaine	brand
 bencyclane
 bendamustine
-bendeka
+bendeka	brand
 bendroflumethiazide
-benefiber
-benefix
+benefiber	brand
+benefix	brand
 benfluorex
-benicar
-benlysta
+benicar	brand
+benlysta	brand
 benorilate
 benoxinate
 benperidol
 benphothiamine
 benproperine
 benralizumab
-bensal
+bensal	brand
 benserazide
 bentiromide
 bentonite
 bentoquatam
-bentyl
-benzac
+bentyl	brand
+benzac	brand
 benzaldehyde
 benzalkonium
-benzamycin
+benzamycin	brand
 benzarone
 benzbromarone
-benzedrex
-benzefoam
+benzedrex	brand
+benzefoam	brand
 benzenesulfinic
 benzenesulfonate
 benzenesulfonic
-benzepro
+benzepro	brand
 benzethonium
 benzgalantamine
 benzhydrocodone
 benzimidazole
 benznidazole
 benzocaine
-benzodent
+benzodent	brand
 benzodioxepinone
 benzonatate
 benzophenone
@@ -863,99 +863,99 @@ benzylidene
 benzylparaben
 benzylpenicilloyl
 benzylthiouracil
-beovu
+beovu	brand
 bepirovirsen
 bepotastine
-bepreve
+bepreve	brand
 bepridil
-beqalzi
-beqvez
+beqalzi	brand
+beqvez	brand
 beractant
 berahyaluronidase
 berberine
 berdazimer
 beremagene
-berinert
+berinert	brand
 berotralstat
 beryllium
-beser
+beser	brand
 besifloxacin
-besivance
-besponsa
-besremi
-betacilin
+besivance	brand
+besponsa	brand
+besremi	brand
+betacilin	brand
 betadex
-betadine
-betagan
+betadine	brand
+betagan	brand
 betahistine
 betamethasone
-betapace
-betasept
-betaseron
+betapace	brand
+betasept	brand
+betaseron	brand
 betasizofiran
-betavet
+betavet	brand
 betaxolol
 bethanechol
 bethanidine
-bethkis
+bethkis	brand
 betibeglogene
-betimol
+betimol	brand
 betrixaban
 betulonate
 bevacizumab
-bevespi
-bexacat
+bevespi	brand
+bexacat	brand
 bexagliflozin
 bexarotene
-bexlutry
-bexsero
-beyfortus
+bexlutry	brand
+bexsero	brand
+beyfortus	brand
 bezafibrate
 bezlotoxumab
-biaxin
+biaxin	brand
 bicalutamide
 bicarbonate
-bicarsim
-bicillin
+bicarsim	brand
+bicillin	brand
 bicisate
 biclotymol
-bicnu
+bicnu	brand
 bictegravir
-bidex
-bidil
+bidex	brand
+bidil	brand
 bifemelane
 bifenthrin
-bifera
+bifera	brand
 bifidobacterium
 bifidum
 bifidus
 bifonazole
-bigeloil
+bigeloil	brand
 biguanide
-bijuva
-biktarvy
-bildyos
+bijuva	brand
+biktarvy	brand
+bildyos	brand
 bilirubin
-bilovet
-bilprevda
-biltricide
+bilovet	brand
+bilprevda	brand
+biltricide	brand
 bimatoprost
-bimectin
+bimectin	brand
 bimekizumab
-bimzelx
+bimzelx	brand
 binimetinib
-binosto
+binosto	brand
 bioallethrin
-biofreeze
-biogaia
-biolon
-biomox
-bionect
-biorphen
+biofreeze	brand
+biogaia	brand
+biolon	brand
+biomox	brand
+bionect	brand
+biorphen	brand
 biosaccharide
-biothrax
+biothrax	brand
 biotinoyl
-biotussin
+biotussin	brand
 biperiden
 bisabolene
 bisabolol
@@ -964,8 +964,8 @@ bisdequalinium
 bisdisulizole
 bisglycinate
 biskalcitrate
-bismarex
-bismusal
+bismarex	brand
+bismusal	brand
 bisoctrizole
 bisoprolol
 bispalmitamide
@@ -977,94 +977,94 @@ bitartrate
 bitolterol
 bittersweet
 bivalirudin
-bivigam
-bixlenvo
-bizengri
-bkemv
+bivigam	brand
+bixlenvo	brand
+bizengri	brand
+bkemv	brand
 blackberry
 blancophor
 blastocystis
-blenrep
+blenrep	brand
 bleomycin
-blephamide
+blephamide	brand
 blinatumomab
-blincyto
-bloxiverz
+blincyto	brand
+bloxiverz	brand
 blueberry
-bluemax
-blujepa
+bluemax	brand
+blujepa	brand
 boceprevir
 boldenone
-bomyntra
-boncresa
-bondlido
-bonine
-boniva
-bonjesta
-bonqat
-bonsity
-boostrix
+bomyntra	brand
+boncresa	brand
+bondlido	brand
+bonine	brand
+boniva	brand
+bonjesta	brand
+bonqat	brand
+bonsity	brand
+boostrix	brand
 bopindolol
 bordetella
 bornaprine
 borogluconate
 boroglycerin
-boroleum
+boroleum	brand
 bortezomib
-boruzu
-bosaya
+boruzu	brand
+bosaya	brand
 boscalid
 bosentan
-bosulif
+bosulif	brand
 bosutinib
 boswellia
-botox
+botox	brand
 botulinum
 boulardii
 bourgeonal
-bovadine
-bovapro
+bovadine	brand
+bovapro	brand
 bovis
-braftovi
+braftovi	brand
 brassylate
-bravecto
+bravecto	brand
 brecaparvovec
-brekiya
+brekiya	brand
 bremelanotide
 brensocatib
 brentuximab
-brenzavvy
+brenzavvy	brand
 brepocitinib
 bretylium
 brevibacterium
-brevibloc
+brevibloc	brand
 brevicompactum
 brevis
-brevital
-brexafemme
+brevital	brand
+brexafemme	brand
 brexanolone
 brexpiprazole
 brexucabtagene
-breyanzi
-breyna
-breztri
-bridion
+breyanzi	brand
+breyna	brand
+breztri	brand
+bridion	brand
 brigatinib
-brilinta
+brilinta	brand
 brillant
 brilliant
 brimonidine
 brincidofovir
-brineura
-brinsupri
+brineura	brand
+brinsupri	brand
 brinzolamide
-brisdelle
+brisdelle	brand
 britovi
-briumvi
+briumvi	brand
 brivaracetam
-briviact
+briviact	brand
 brivudine
-brixadi
+brixadi	brand
 brodalumab
 brodimoprim
 brolucizumab
@@ -1079,54 +1079,54 @@ bromopride
 bromotheophylline
 bromperidol
 brompheniramine
-bromsite
-bronchitol
-bronkaid
+bromsite	brand
+bronchitol	brand
+bronkaid	brand
 bronopol
 brotizolam
-brovana
+brovana	brand
 brovanexine
 bruceantin
-brukinsa
-bruselix
-bryhali
-brynovin
-brytly
-bucalsep
-bucapsol
+brukinsa	brand
+bruselix	brand
+bryhali	brand
+brynovin	brand
+brytly	brand
+bucalsep	brand
+bucapsol	brand
 buckminsterfullerene
 buckthorn
 buclizine
 budesonide
 budipine
 bufexamac
-bufferin
+bufferin	brand
 buflomedil
 bulevirtide
 bumadizone
 bumetanide
-bumex
-bunavail
+bumex	brand
+bunavail	brand
 bunazosin
 bunod
-bupap
-buphenyl
+bupap	brand
+buphenyl	brand
 bupivacaine
 bupranolol
-buprenex
+buprenex	brand
 buprenorphine
 bupropion
 burgdorferi
 burkholderia
 burnetii
 burosumab
-buscopan
+buscopan	brand
 buserelin
 bushmaster
-buspar
+buspar	brand
 buspirone
 busulfan
-busulfex
+busulfex	brand
 butabarbital
 butacaine
 butafosfan
@@ -1146,10 +1146,10 @@ butidrine
 butobarbital
 butoconazole
 butorphanol
-butorphic
+butorphic	brand
 butoxide
 butoxycaine
-butrans
+butrans	brand
 butriptyline
 butterbur
 butylated
@@ -1163,87 +1163,87 @@ butylvinal
 butyrospermol
 butyryllactate
 buzepide
-bydureon
-byetta
-byfavo
-bylvay
-bynfezia
-byooviz
-byqlovi
-bysanti
-bystolic
-byvalson
+bydureon	brand
+byetta	brand
+byfavo	brand
+bylvay	brand
+bynfezia	brand
+byooviz	brand
+byqlovi	brand
+bysanti	brand
+bystolic	brand
+byvalson	brand
 cabazitaxel
 cabergoline
-cablivi
-cabometyx
+cablivi	brand
+cabometyx	brand
 cabotegravir
 cabozantinib
-cabtreo
+cabtreo	brand
 cacodylate
 cadexomer
-caduet
-caelyx
-cafcit
+caduet	brand
+caelyx	brand
+cafcit	brand
 cafedrine
-cafergot
-calaclear
-caladryl
-calagel
-calagesic
-calan
+cafergot	brand
+calaclear	brand
+caladryl	brand
+calagel	brand
+calagesic	brand
+calan	brand
 calaspargase
-calcet
-calcidol
+calcet	brand
+calcidol	brand
 calcifediol
 calcipotriene
 calcitonin
-calcitrene
+calcitrene	brand
 calcitriol
 calcobutrol
-caldecort
-caldesene
+caldecort	brand
+caldesene	brand
 caldiamide
-caldolor
+caldolor	brand
 calenduladiol
 calenduloside
 calfactant
-calgonate
+calgonate	brand
 californium
-calmera
-calmicid
-calmodrox
-calmol
-calmoseptine
-calphron
-calprotect
-calquence
+calmera	brand
+calmicid	brand
+calmodrox	brand
+calmol	brand
+calmoseptine	brand
+calphron	brand
+calprotect	brand
+calquence	brand
 calteridol
-caltrate
+caltrate	brand
 cambendazole
-cambia
-camcevi
+cambia	brand
+camcevi	brand
 camizestrant
-campath
+campath	brand
 campesterol
 camphocarbonate
-camptosar
+camptosar	brand
 campylobacter
 camylofine
-camzyos
+camzyos	brand
 canagliflozin
 canakinumab
-canalevia
-canasa
-cancidas
+canalevia	brand
+canasa	brand
+cancidas	brand
 candelilla
 candesartan
 candida
 cangrelor
-canibendan
-canineaid
+canibendan	brand
+canineaid	brand
 caninum
-caniquell
+caniquell	brand
 cannabichromene
 cannabidiol
 cannabigerol
@@ -1255,18 +1255,18 @@ canrenoic
 canrenone
 cantharidin
 canthaxanthin
-capacet
-capaction
+capacet	brand
+capaction	brand
 capecitabine
 capivasertib
 caplacizumab
-caplyta
+caplyta	brand
 capmatinib
 capramide
 capramidopropyl
-caprelsa
+caprelsa	brand
 capreomycin
-caprieve
+caprieve	brand
 caprolactone
 capromab
 capromorelin
@@ -1277,25 +1277,25 @@ caprylate
 caprylhydroxamic
 capryloyl
 capsaicin
-capstar
+capstar	brand
 captan
 captodiamine
 captopril
-capvaxive
-carac
-carafate
+capvaxive	brand
+carac	brand
+carafate	brand
 caramiphen
 carazolol
 carbachol
 carbadox
-carbaglu
+carbaglu	brand
 carbamate
 carbamazepine
 carbamide
 carbamoylcholine
 carbarson
 carbaryl
-carbatrol
+carbatrol	brand
 carbazochrome
 carbenicillin
 carbenoxolone
@@ -1304,7 +1304,7 @@ carbidopa
 carbimazole
 carbimide
 carbinoxamine
-carbocaine
+carbocaine	brand
 carbocysteine
 carbomer
 carbonate
@@ -1319,56 +1319,56 @@ carboxymethyl
 carboxypolymethylene
 carbromal
 carbutamide
-carbzah
-cardalis
-cardamyst
-cardene
-cardizem
-cardura
+carbzah	brand
+cardalis	brand
+cardamyst	brand
+cardene	brand
+cardizem	brand
+cardura	brand
 carfilzomib
 carglumic
 cariprazine
 carisoprodol
 carminate
 carmoisine
-carmol
+carmol	brand
 carmustine
 carnitine
-carnitor
+carnitor	brand
 carnosine
 carnuba
-carofenvet
-carospir
+carofenvet	brand
+carospir	brand
 carpipramine
-carprieve
+carprieve	brand
 carprofen
-carprovet
+carprovet	brand
 carrageenan
 carteolol
-cartia
-cartilade
+cartia	brand
+cartilade	brand
 carvacrol
 carvedilol
-carvykti
+carvykti	brand
 caryophyllene
 carzenide
 casanthranol
 casei
 caseinate
 caseins
-casgevy
+casgevy	brand
 casimersen
 casirivimab
-casodex
+casodex	brand
 caspofungin
 castoryl
-cataflam
-catapres
+cataflam	brand
+catapres	brand
 cauloside
 causticum
-caverject
-cavhanza
-cayston
+caverject	brand
+cavhanza	brand
+cayston	brand
 cedazuridine
 cedramber
 cedryl
@@ -1379,7 +1379,7 @@ cefatrizine
 cefazolin
 cefdinir
 cefditoren
-cefenil
+cefenil	brand
 cefepime
 cefetamet
 cefiderocol
@@ -1389,14 +1389,14 @@ cefodizime
 cefonicid
 cefoperazone
 ceforanide
-cefotan
+cefotan	brand
 cefotaxime
 cefotetan
 cefotiam
 cefovecin
 cefoxitin
 cefpirome
-cefpoderm
+cefpoderm	brand
 cefpodoxime
 cefprozil
 cefsulodin
@@ -1409,52 +1409,52 @@ ceftobiprole
 ceftolozane
 ceftriaxone
 cefuroxime
-celadrin
+celadrin	brand
 celandine
-celebrex
+celebrex	brand
 celecoxib
-celexa
+celexa	brand
 celiprolol
-cellcept
-cellugel
+cellcept	brand
+cellugel	brand
 cellulase
 cellulose
-celontin
+celontin	brand
 cemdisiran
 cemiplimab
 cenegermin
 cenobamate
 centanafadine
-centany
-cepacol
-cepastat
+centany	brand
+cepacol	brand
+cepastat	brand
 cephalexin
 cephaloridine
 cephalothin
 cephapirin
 cephradine
-ceprotin
-cequa
+ceprotin	brand
+cequa	brand
 ceramide
-ceraxon
-cerdelga
+ceraxon	brand
+cerdelga	brand
 cerealis
-cerebyx
-cerenia
+cerebyx	brand
+cerenia	brand
 cerevisiae
-cerezyme
-ceritant
+cerezyme	brand
+ceritant	brand
 ceritinib
 cerivastatin
 cerliponase
 certolizumab
 certoparin
 ceruletide
-cervidil
-cesamet
-cestex
-cetacaine
-cetafen
+cervidil	brand
+cesamet	brand
+cestex	brand
+cetacaine	brand
+cetafen	brand
 cetalkonium
 cetearate
 ceteareth
@@ -1462,34 +1462,34 @@ cetearyl
 cetiedil
 cetirizine
 cetostearyl
-cetraxal
+cetraxal	brand
 cetrimide
 cetrimides
 cetrimonium
 cetromonium
 cetrorelix
-cetrotide
+cetrotide	brand
 cetuximab
 cetylhydroxyproline
 cetylpyridinium
 cevimeline
 chamomile
-chantix
-charcocaps
+chantix	brand
+charcocaps	brand
 chelated
-chemet
-chenodal
+chemet	brand
+chenodal	brand
 chenodeoxycholate
-cheratussin
+cheratussin	brand
 cherimoya
-chirhostim
+chirhostim	brand
 chlamydia
 chlamydomonas
 chlophedianol
 chlorambucil
 chloramphenicol
-chloraprep
-chloraseptic
+chloraprep	brand
+chloraseptic	brand
 chlorcyclizine
 chlordiazepoxide
 chlorfenethazine
@@ -1505,7 +1505,7 @@ chloroform
 chlorogenic
 chlorohydrate
 chlorokojic
-chloromag
+chloromag	brand
 chlorophyll
 chlorophyllin
 chloroprocaine
@@ -1534,7 +1534,7 @@ chlorthalidone
 chlorthenoxazin
 chlortheophylline
 chlorzoxazone
-cholbam
+cholbam	brand
 cholecalciferol
 cholecystokinin
 cholerae
@@ -1542,11 +1542,11 @@ cholesterol
 cholesteryl
 cholestyramine
 chondroitin
-chooz
+chooz	brand
 chorionic
-chorulon
+chorulon	brand
 chromanol
-chromelin
+chromelin	brand
 chromocarb
 chromonar
 chrysanthemin
@@ -1554,16 +1554,16 @@ chrysarobin
 chrysosplenetin
 chymopapain
 chymotrypsin
-cialis
-cibinqo
+cialis	brand
+cibinqo	brand
 ciclesonide
 cicletanine
-ciclodan
-cicloferon
+ciclodan	brand
+cicloferon	brand
 ciclopirox
 cicloxilic
-cidacin
-cidaflex
+cidacin	brand
+cidaflex	brand
 cidofovir
 cifenline
 cifostodine
@@ -1573,12 +1573,12 @@ cilazapril
 cilgavimab
 ciloleucel
 cilostazol
-ciloxan
+ciloxan	brand
 ciltacabtagene
-cimduo
-cimerli
+cimduo	brand
+cimerli	brand
 cimetidine
-cimzia
+cimzia	brand
 cinacalcet
 cinametic
 cinitapride
@@ -1587,89 +1587,89 @@ cinnamedrine
 cinnarizine
 cinoxacin
 cinoxate
-cinqair
-cinryze
-cinvanti
+cinqair	brand
+cinryze	brand
+cinvanti	brand
 cipaglucosidase
-cipro
-ciprodex
+cipro	brand
+ciprodex	brand
 ciprofibrate
 ciprofloxacin
 cisapride
 cisatracurium
 cisplatin
 citalopram
-citanest
+citanest	brand
 citicoline
 citiolone
 citraconate
 citrobacter
-citroma
+citroma	brand
 citronella
 citronellal
 citronellene
 citronellol
 citronellyl
 citronitrile
-citrucel
+citrucel	brand
 citrulline
 cladribine
-claforan
-claravis
-clarinex
-clarispray
+claforan	brand
+claravis	brand
+clarinex	brand
+clarispray	brand
 clarithromycin
-claritin
+claritin	brand
 clarridgeiae
-clarus
+clarus	brand
 clascoterone
 clausii
-clavacillin
-clavamox
+clavacillin	brand
+clavamox	brand
 clavulanate
-clearcanal
-clearlax
-clearplex
-clearskin
+clearcanal	brand
+clearlax	brand
+clearplex	brand
+clearskin	brand
 clebopride
 clemastine
-clemasz
+clemasz	brand
 clemizolpenicillin
-clemsza
+clemsza	brand
 clenbuterol
-clenia
-clenpiq
-clenziderm
-cleocin
+clenia	brand
+clenpiq	brand
+clenziderm	brand
+cleocin	brand
 clesrovimab
 clevidipine
-cleviprex
+cleviprex	brand
 clidinium
-cligavyx
-climara
+cligavyx	brand
+climara	brand
 climbazole
-clindacin
-clindacure
-clindagel
-clindamax
+clindacin	brand
+clindacure	brand
+clindagel	brand
+clindamax	brand
 clindamycin
-clindesse
-clinidine
-clinolipid
+clindesse	brand
+clinidine	brand
+clinolipid	brand
 clinoptilolite
-clintabs
+clintabs	brand
 clioquinol
 cloacae
 clobazam
 clobenzorex
 clobetasol
 clobetasone
-clobex
+clobex	brand
 clobutinol
 clocinizine
 clocortolone
-clodan
-cloderm
+clodan	brand
+cloderm	brand
 clodronic
 clofarabine
 clofazimine
@@ -1677,9 +1677,9 @@ clofexamide
 clofezone
 clofibrate
 clofoctol
-clolar
-clomicalm
-clomid
+clolar	brand
+clomicalm	brand
+clomid	brand
 clomiphene
 clomipramine
 clomocycline
@@ -1696,8 +1696,8 @@ cloprostenol
 clopyralid
 clorazepate
 clorophene
-clorotekal
-clorrelief
+clorotekal	brand
+clorrelief	brand
 clorsulon
 clospirazine
 clostebol
@@ -1706,19 +1706,19 @@ clostridium
 clothianidin
 clothiapine
 clotiazepam
-clotic
+clotic	brand
 cloticasone
 clotrimazole
 cloxacillin
 cloxazolam
 clozapine
-clozaril
-coagadex
+clozaril	brand
+coagadex	brand
 coagulans
-coartem
+coartem	brand
 cobaltous
 cobamamide
-cobenfy
+cobenfy	brand
 cobicistat
 cobimetinib
 cocamide
@@ -1733,168 +1733,168 @@ cocoamphodiacetate
 cocoate
 cocotrimonium
 cocoyl
-colace
-colazal
+colace	brand
+colazal	brand
 colchiceine
 colchicine
-colcrys
+colcrys	brand
 colesevelam
-colestid
+colestid	brand
 colestipol
 colfosceril
-colgate
+colgate	brand
 colistin
 collagenase
 collinsonia
 colloidal
 colostrum
-columvi
-combigan
-combipatch
-combivent
-combivir
-combogesic
-cometriq
-comfortcaine
-comfortis
-comfortlax
-compazine
-complera
-compoz
-compro
-compudose
-comtan
-conceptrol
-concerta
+columvi	brand
+combigan	brand
+combipatch	brand
+combivent	brand
+combivir	brand
+combogesic	brand
+cometriq	brand
+comfortcaine	brand
+comfortis	brand
+comfortlax	brand
+compazine	brand
+complera	brand
+compoz	brand
+compro	brand
+compudose	brand
+comtan	brand
+conceptrol	brand
+concerta	brand
 concizumab
 condoliase
-condylox
-conexxence
+condylox	brand
+conexxence	brand
 coniferyl
 coniine
 conivaptan
-conjupri
-consensi
-constulose
-contepo
-contragesic
-contrased
-contrave
-convenia
-conzip
+conjupri	brand
+consensi	brand
+constulose	brand
+contepo	brand
+contragesic	brand
+contrased	brand
+contrave	brand
+convenia	brand
+conzip	brand
 copanlisib
-copaxone
+copaxone	brand
 copiba
-copiktra
+copiktra	brand
 copolymer
-cordran
+cordran	brand
 cordycepin
-coreg
-corgard
+coreg	brand
+corgard	brand
 coriander
-corid
-corifact
-corlanor
-corlopam
+corid	brand
+corifact	brand
+corlanor	brand
+corlopam	brand
 cornsilk
-cornstick
-cortaid
-cortamine
-cortef
-cortenema
-corticool
+cornstick	brand
+cortaid	brand
+cortamine	brand
+cortef	brand
+cortenema	brand
+corticool	brand
 corticotropin
-cortifoam
+cortifoam	brand
 cortisone
-cortisporin
+cortisporin	brand
 cortivazol
-cortizone
-cortrophin
-corvert
+cortizone	brand
+cortrophin	brand
+corvert	brand
 corynoxeine
-cosamin
-cosela
-cosentyx
+cosamin	brand
+cosela	brand
+cosentyx	brand
 cosibelimab
-cosmegen
-cosopt
+cosmegen	brand
+cosopt	brand
 cosyntropin
-cotellic
-cotempla
+cotellic	brand
+cotempla	brand
 cottonmouth
 cottonseed
-coumadin
+coumadin	brand
 coumaphos
-covaryx
-coxanto
-coxiba
+covaryx	brand
+coxanto	brand
+coxiba	brand
 coxiella
 coxsackievirus
 coxsackieviruses
-cozaar
-cramergesic
+cozaar	brand
+cramergesic	brand
 cranberry
 crataegus
 creatinine
-credelio
-crenessity
-creomulsion
-creon
+credelio	brand
+crenessity	brand
+creomulsion	brand
+creon	brand
 creosotate
 cresatin
-cresemba
-crestor
-crexont
+cresemba	brand
+crestor	brand
+crexont	brand
 crinecerfont
-crinone
+crinone	brand
 crisaborole
 crispatus
 crizanlizumab
 crizotinib
 croconazole
-crofab
+crofab	brand
 crofelemer
 cromoglycate
 cromolyn
-cropamezole
+cropamezole	brand
 croscarmellose
 crospovidone
 crosspolymer
 crotamiton
-crotan
+crotan	brand
 crovalimab
 cryptenamine
 cryptosporidium
-crysvita
-ctexli
-cuadriderma
-cubicin
+crysvita	brand
+ctexli	brand
+cuadriderma	brand
+cubicin	brand
 cucurbitacin
 cumenesulfonate
 cuminaldehyde
-cuprimine
-curae
-curasore
+cuprimine	brand
+curae	brand
+curasore	brand
 curdlan
-curosurf
-cutaquig
-cutar
-cutiecaine
-cutivate
+curosurf	brand
+cutaquig	brand
+cutar	brand
+cutiecaine	brand
+cutivate	brand
 cuttlefish
-cuvitru
-cuvposa
-cuvrior
+cuvitru	brand
+cuvposa	brand
+cuvrior	brand
 cyamemazine
 cyanoacetate
 cyanoacrylate
 cyanocobalamin
-cyanokit
+cyanokit	brand
 cyanomethylacetate
 cyclacillin
 cyclamate
 cyclandelate
-cyclavance
+cyclavance	brand
 cyclizine
 cycloadiphenine
 cycloastragenol
@@ -1905,7 +1905,7 @@ cyclodextrins
 cyclododecane
 cyclodrine
 cyclofenil
-cyclogyl
+cyclogyl	brand
 cyclohexane
 cyclohexaneacetate
 cyclohexanebutyrate
@@ -1914,7 +1914,7 @@ cyclohexanone
 cyclohexyl
 cyclomethicone
 cyclomethycaine
-cyclomydril
+cyclomydril	brand
 cyclonium
 cyclopentamine
 cyclopentanone
@@ -1922,123 +1922,123 @@ cyclopenthiazide
 cyclopentolate
 cyclophosphamide
 cycloserine
-cycloset
+cycloset	brand
 cyclosporine
 cyclothiazide
 cycrimine
-cydectin
-cyfendus
-cyklokapron
-cylate
-cyltezo
-cymbalta
+cydectin	brand
+cyfendus	brand
+cyklokapron	brand
+cylate	brand
+cyltezo	brand
+cymbalta	brand
 cypermethrin
 cyprodenate
 cyproheptadine
-cyprolara
+cyprolara	brand
 cyproterone
-cyramza
-cystadane
-cystadrops
-cystagon
+cyramza	brand
+cystadane	brand
+cystadrops	brand
+cystagon	brand
 cystamine
-cystaran
+cystaran	brand
 cysteamine
-cystex
-cystorelin
+cystex	brand
+cystorelin	brand
 cystoseira
 cytarabine
-cytogam
-cytomel
-cytotec
+cytogam	brand
+cytomel	brand
+cytotec	brand
 dabigatran
 dabrafenib
 dacarbazine
 daclatasvir
 daclizumab
-dacogen
+dacogen	brand
 dacomitinib
 dactinomycin
 dalbavancin
 dalfampridine
 dalfopristin
-daliresp
+daliresp	brand
 dalotuzumab
 dalteparin
-dalvance
+dalvance	brand
 danaparoid
 danazol
 dandelion
-dandrene
-dandrex
+dandrene	brand
+dandrex	brand
 danicopan
 danofloxacin
 danthron
-dantrium
+dantrium	brand
 dantrolene
-danyelza
-danziten
+danyelza	brand
+danziten	brand
 dapagliflozin
 dapiprazole
 daprodustat
 dapsone
-daptacel
+daptacel	brand
 daptomycin
-dapzura
-daraprim
+dapzura	brand
+daraprim	brand
 daratumumab
 daraxonrasib
 darbepoetin
 daridorexant
 darifenacin
 darolutamide
-dartisla
+dartisla	brand
 darunavir
 darutoside
-darzalex
+darzalex	brand
 dasabuvir
 dasatinib
 dasiglucagon
 datopotamab
-datroway
+datroway	brand
 daunorubicin
-daurismo
+daurismo	brand
 davana
-dawnzera
-daxxify
-daybue
-daypro
-daytrana
-dayvigo
-ddavp
+dawnzera	brand
+daxxify	brand
+daybue	brand
+daypro	brand
+daytrana	brand
+dayvigo	brand
+ddavp	brand
 deacetylbisacodyl
 deanol
-debacterol
+debacterol	brand
 debrisoquin
-debrox
-decadron
-decalcitrol
+debrox	brand
+decadron	brand
+decalcitrol	brand
 decamethrin
 decanoate
 decanoic
 decanoyl
 decaoleate
-decara
+decara	brand
 decitabine
-decnupaz
+decnupaz	brand
 decoquinate
-dectogard
-dectomax
+dectogard	brand
+dectomax	brand
 decylamine
 decyloxazolidinone
 defactinib
-defencath
-defendazole
+defencath	brand
+defendazole	brand
 deferasirox
 deferiprone
 deferoxamine
 defibrotide
-defitelio
+defitelio	brand
 deflazacort
 degarelix
 degludec
@@ -2051,118 +2051,118 @@ dehydrosanol
 dehydroxanthan
 delafloxacin
 delandistrogene
-delaquin
+delaquin	brand
 delavirdine
-delestrogen
+delestrogen	brand
 delgocitinib
 delmopinol
-delstrigo
-delsym
-deltasone
-delzicol
+delstrigo	brand
+delsym	brand
+deltasone	brand
+delzicol	brand
 demecarium
 demeclocycline
 demegestone
 demelverin
-demser
+demser	brand
 denatonium
 denatured
 denaverine
-denavir
-dengvaxia
+denavir	brand
+dengvaxia	brand
 denileukin
 denosumab
-dentagel
+dentagel	brand
 deoxycholate
 deoxyphytantriyl
 deoxyribonucleases
-depakote
+depakote	brand
 depemokimab
-depen
+depen	brand
 dequalinium
 deracoxib
-deramaxx
-derifil
+deramaxx	brand
+derifil	brand
 derisomaltose
-dermaceph
-dermacerin
-dermacort
-dermafive
-dermafix
-dermafungal
-dermagran
-dermalzone
-dermamycin
-derman
-dermaphor
-dermaplex
-dermasarra
-dermasil
-dermatin
-dermatop
-dermawound
-dermazene
-dermazinc
-dermeleve
-dermoneen
-dermoplast
-dermotic
+dermaceph	brand
+dermacerin	brand
+dermacort	brand
+dermafive	brand
+dermafix	brand
+dermafungal	brand
+dermagran	brand
+dermalzone	brand
+dermamycin	brand
+derman	brand
+dermaphor	brand
+dermaplex	brand
+dermasarra	brand
+dermasil	brand
+dermatin	brand
+dermatop	brand
+dermawound	brand
+dermazene	brand
+dermazinc	brand
+dermeleve	brand
+dermoneen	brand
+dermoplast	brand
+dermotic	brand
 deruxtecan
-descovy
-desempacho
-desenex
+descovy	brand
+desempacho	brand
+desenex	brand
 deserpidine
-desferal
+desferal	brand
 desflurane
 desipramine
 desirudin
-desitin
+desitin	brand
 deslanoside
 desloratadine
 deslorelin
 desmeninol
-desmoda
+desmoda	brand
 desmopressin
 desogestrel
 desonide
-desowen
+desowen	brand
 desoximetasone
 desoxycorticosterone
-desoxyn
-desquam
+desoxyn	brand
+desquam	brand
 desvenlafaxine
 detajmium
 detemir
 detomidine
-detomised
-detrol
+detomised	brand
+detrol	brand
 deucravacitinib
 deudextromethorphan
 deuruxolitinib
 deutetrabenazine
 deutivacaftor
-devrom
+devrom	brand
 dexamethasone
-dexased
-dexasone
+dexased	brand
+dexasone	brand
 dexbrompheniramine
 dexchlorpheniramine
-dexdomitor
-dexedrine
+dexdomitor	brand
+dexedrine	brand
 dexetimide
 dexfenfluramine
-dexilant
-dexium
+dexilant	brand
+dexium	brand
 dexketoprofen
 dexlansoprazole
-dexlyt
-dexmedesed
+dexlyt	brand
+dexmedesed	brand
 dexmedetomidine
-dexmedvet
+dexmedvet	brand
 dexmethylphenidate
 dexpanthenol
 dexrazoxane
-dextenza
+dextenza	brand
 dextranase
 dextranomer
 dextrates
@@ -2170,18 +2170,18 @@ dextroamphetamine
 dextromethorphan
 dextromoramide
 dextrothyroxine
-dexvetra
-dexycu
+dexvetra	brand
+dexycu	brand
 dezaparvovec
 dezocine
-dhivy
+dhivy	brand
 diacetate
 diacetylated
 diacetylcysteinate
 diacetylrhein
-diacomit
-diamode
-diastat
+diacomit	brand
+diamode	brand
+diastat	brand
 diatomaceous
 diatrizoate
 diatrizoic
@@ -2192,7 +2192,7 @@ dibekacin
 dibenzepin
 dibenzoate
 dibenzylidene
-dibenzyline
+dibenzyline	brand
 dibrompropamidine
 dibucaine
 dibunate
@@ -2213,7 +2213,7 @@ dichlorophen
 dichlorphenamide
 dichromate
 diclazuril
-diclegis
+diclegis	brand
 diclofenac
 dicloran
 dicloxacillin
@@ -2248,20 +2248,20 @@ difelikefalin
 difemerine
 difenoxin
 difetarsone
-differin
+differin	brand
 difficile
-dificid
+dificid	brand
 diflorasone
 diflubenzuron
-diflucan
+diflucan	brand
 diflucortolone
 diflunisal
 difluoride
 difluprednate
 diftitox
-digenyx
-digex
-digifab
+digenyx	brand
+digex	brand
+digifab	brand
 digitalin
 digitalis
 digitoxin
@@ -2269,7 +2269,7 @@ diglycerin
 diglyceryl
 diglycinate
 diglycol
-digox
+digox	brand
 digoxin
 dihematoporphyrin
 diheptanoate
@@ -2315,7 +2315,7 @@ diisopropylamine
 diisostearate
 diisostearyl
 diketopiperazine
-dilaudid
+dilaudid	brand
 dilaurate
 dilauryl
 dilauryldimonium
@@ -2323,7 +2323,7 @@ dilinoleate
 dilinoleic
 diloxanide
 diltiazem
-diltzac
+diltzac	brand
 dimecrotic
 dimeglumine
 dimenhydrinate
@@ -2359,17 +2359,17 @@ dioctyldodecyl
 dioleate
 dioscorine
 diosmetin
-diovan
+diovan	brand
 dioxolane
 dioxybenzone
 dipalmitate
 dipalmitoyl
 dipentaerythrityl
-dipentum
+dipentum	brand
 diperodon
-diphedryl
+diphedryl	brand
 diphemanil
-diphenhist
+diphenhist	brand
 diphenhydramine
 diphenidol
 diphenoxylate
@@ -2383,8 +2383,8 @@ diphtheria
 dipipanone
 dipivefrin
 dipotassium
-diprivan
-diprolene
+diprivan	brand
+diprolene	brand
 dipropizine
 dipropylacetamide
 dipropylacetate
@@ -2396,12 +2396,12 @@ dirithromycin
 dirlotapide
 dirofilaria
 diroximel
-disal
-disalcid
-discovisc
+disal	brand
+disalcid	brand
+discovisc	brand
 disetearate
 disilver
-diskets
+diskets	brand
 dismutase
 disofenin
 disoproxil
@@ -2420,444 +2420,444 @@ dithionate
 dithionite
 ditiocarb
 ditriethanolamine
-diuril
-divigel
+diuril	brand
+divigel	brand
 divinylbenzene
-doans
+doans	brand
 dobesilic
 dobutamine
 docetaxel
-docivyx
+docivyx	brand
 doconexent
 docosaenoic
 docosahexaenoate
 docosanol
-doculase
+doculase	brand
 docusate
-docusol
+docusol	brand
 dodatate
 dodecanedioate
 dodecanol
 dodecene
 dodecylamine
-dodex
+dodex	brand
 dodicin
 dofetilide
-dojolvi
+dojolvi	brand
 dolasetron
-dolobid
-dologesic
-dolophine
+dolobid	brand
+dologesic	brand
+dolophine	brand
 dolutegravir
-domeboro
-domidine
+domeboro	brand
+domidine	brand
 domiphen
 domperidone
 donanemab
 donepezil
 donidalorsen
 donislecel
-donnatal
+donnatal	brand
 dopamine
 dopexamine
-dopram
-doptelet
-doracide
-doraject
-doral
+dopram	brand
+doptelet	brand
+doracide	brand
+doraject	brand
+doral	brand
 doramectin
 doravine
 doravirine
 dordaviprone
 doripenem
-dormin
-dormosedan
+dormin	brand
+dormosedan	brand
 dornase
-doryx
+doryx	brand
 dorzolamide
 dostarlimab
 dotatate
 dothiepin
-dotti
-dovato
-dovonex
+dotti	brand
+dovato	brand
+dovonex	brand
 doxacurium
 doxapram
 doxazosin
 doxecitine
 doxepin
 doxercalciferol
-doxidyl
-doxil
+doxidyl	brand
+doxil	brand
 doxorubicin
 doxribtimine
 doxycycline
 doxylamine
-draxxin
-driminate
-drisdol
-drithocreme
-drizalma
+draxxin	brand
+driminate	brand
+drisdol	brand
+drithocreme	brand
+drizalma	brand
 drometrizole
 dromostanolone
 dronabinol
-droncit
+droncit	brand
 dronedarone
-drontal
+drontal	brand
 droperidol
 drospirenone
 drotaverin
 drotrecogin
-droxia
+droxia	brand
 droxicam
 droxidopa
-drysol
-dsuvia
-duaklir
-duavee
-duetact
-duexis
+drysol	brand
+dsuvia	brand
+duaklir	brand
+duavee	brand
+duetact	brand
+duexis	brand
 dulaglutide
-dulcolax
-dulera
+dulcolax	brand
+dulera	brand
 duloxetine
-duobrii
-duodote
-duofilm
-duopa
-duoplant
-duotic
+duobrii	brand
+duodote	brand
+duofilm	brand
+duopa	brand
+duoplant	brand
+duotic	brand
 dupilumab
-dupixent
-duraclon
-duraflor
-duramectin
-duramorph
+dupixent	brand
+duraclon	brand
+duraflor	brand
+duramectin	brand
+duramorph	brand
 durapatite
-duraprep
-durezol
-durlaza
+duraprep	brand
+durezol	brand
+durlaza	brand
 durlobactam
-durolane
+durolane	brand
 durvalumab
-durysta
+durysta	brand
 dutasteride
 duvelisib
-duvyzat
-dyanavel
-dyazide
+duvyzat	brand
+dyanavel	brand
+dyazide	brand
 dyclonine
-dyclopro
+dyclopro	brand
 dydrogesterone
 dymanthine
-dymista
+dymista	brand
 dyphylline
-dyrenium
+dyrenium	brand
 dysenteriae
 dysgalactiae
-dysport
+dysport	brand
 dysprosium
-ebanga
+ebanga	brand
 ebanol
 ebastine
-ebglyss
+ebglyss	brand
 ecallantide
 ecamsule
 echinacea
-ecoderm
+ecoderm	brand
 econazole
-econtra
+econtra	brand
 ecothiopate
-ecotrin
-ecoza
+ecotrin	brand
+ecoza	brand
 ectoine
 eculizumab
-eczemin
+eczemin	brand
 edaravone
-edarbi
-edarbyclor
-edecrin
+edarbi	brand
+edarbyclor	brand
+edecrin	brand
 edetate
 edetic
 edetol
-edluar
+edluar	brand
 edotreotride
 edoxaban
 edoxudine
 edrecolomab
 edrophonium
-edurant
+edurant	brand
 efalizumab
 efavirenz
 efbemalenograstim
 efetozole
-effercept
-effexor
-effient
+effercept	brand
+effexor	brand
+effient	brand
 efgartigimod
 efinaconazole
 eflapegrastim
 eflornithine
 efloxate
 efmoroctocog
-efodine
-efudex
-egaten
-egrifta
+efodine	brand
+efudex	brand
+egaten	brand
+egrifta	brand
 egtazic
 ehrlichia
 eicosapentaenoate
 eicosenoic
-ekterly
+ekterly	brand
 elacestrant
 eladocagene
 elafibranor
 elagolix
-elahere
+elahere	brand
 elamipretide
 elaparvovec
 elapegademase
-elaprase
-elavil
+elaprase	brand
+elavil	brand
 elbasvir
-elcys
+elcys	brand
 elderberry
-eldertonic
-elelyso
-elepsia
-elestrin
+eldertonic	brand
+elelyso	brand
+elepsia	brand
+elestrin	brand
 eletriptan
 eleuthero
-elevidys
+elevidys	brand
 elexacaftor
-elfabrio
-elidel
-eligard
+elfabrio	brand
+elidel	brand
+eligard	brand
 eliglustat
-elimite
+elimite	brand
 elinzanetant
-eliquis
-elitek
+eliquis	brand
+elitek	brand
 elivaldogene
-elixophyllin
+elixophyllin	brand
 elizabethae
-ellence
-elmiron
-eloctate
+ellence	brand
+elmiron	brand
+eloctate	brand
 elosulfase
 elotuzumab
 elranatamab
-elrexfio
+elrexfio	brand
 eltrombopag
-elura
-eluryng
+elura	brand
+eluryng	brand
 eluxadoline
 elvitegravir
-elyxyb
-elzonris
+elyxyb	brand
+elzonris	brand
 emapalumab
-emblaveo
+emblaveo	brand
 embutramide
-emcitate
-emcyt
+emcitate	brand
+emcyt	brand
 emedastine
-emeprev
+emeprev	brand
 emepronium
-emerphed
-emetrol
-emflaza
-emgality
-emgel
+emerphed	brand
+emetrol	brand
+emflaza	brand
+emgality	brand
+emgel	brand
 emicizumab
 emodepside
 empagliflozin
-empaveli
-empliciti
-emrelis
-emrosi
-emsam
+empaveli	brand
+empliciti	brand
+emrelis	brand
+emrosi	brand
+emsam	brand
 emtricitabine
-emtriva
-emverm
-enablex
+emtriva	brand
+emverm	brand
+enablex	brand
 enalapril
 enalaprilat
 enasidenib
-enbrel
-enbumyst
+enbrel	brand
+enbumyst	brand
 encainide
-encelto
+encelto	brand
 encorafenib
-endari
-endocet
+endari	brand
+endocet	brand
 endoglin
-endometrin
-enemeez
-enflonsia
+endometrin	brand
+enemeez	brand
+enflonsia	brand
 enflurane
 enfortumab
 enfuvirtide
-enhertu
+enhertu	brand
 enilconazole
-enilloring
-enjaymo
+enilloring	brand
+enjaymo	brand
 enlicitide
 enmetazobactam
 enobosarm
-enoby
+enoby	brand
 enoxacin
 enoxaparin
 enoximone
 enoxolone
-enroflox
+enroflox	brand
 enrofloxacin
-enromed
-enropro
-enroquin
-enrosite
-ensacove
+enromed	brand
+enropro	brand
+enroquin	brand
+enrosite	brand
+ensacove	brand
 ensartinib
 ensifentrine
 ensitrelvir
-enspryng
-enstilar
+enspryng	brand
+enstilar	brand
 ensulizole
 entacapone
-entadfi
+entadfi	brand
 entamoeba
 entecavir
-entereg
+entereg	brand
 enterobacter
 enterococcus
 enterocolitica
-entocort
+entocort	brand
 entrectinib
-entresto
-entsol
+entresto	brand
+entsol	brand
 entsufon
-entyce
-entyvio
-enulose
-envarsus
+entyce	brand
+entyvio	brand
+enulose	brand
+envarsus	brand
 enzacamene
 enzalutamide
-enzeevu
-eohilia
+enzeevu	brand
+eohilia	brand
 eosine
-epaned
-epclusa
+epaned	brand
+epclusa	brand
 epcoritamab
 ephedrine
 epicatechin
 epicriptine
 epidermidis
-epidiolex
-epiduo
-epiflur
-epifoam
+epidiolex	brand
+epiduo	brand
+epiflur	brand
+epifoam	brand
 epigallocatechin
 epinastine
 epinephrine
-epioxa
-epipen
+epioxa	brand
+epipen	brand
 epirubicin
-epitol
-epivir
-epkinly
+epitol	brand
+epivir	brand
+epkinly	brand
 eplerenone
 eplontersen
 epoetin
-epogen
+epogen	brand
 epomediol
 epoprostenol
 epoxiconazole
 eprazinone
-eprigard
-eprimectin
-eprinex
+eprigard	brand
+eprimectin	brand
+eprinex	brand
 eprinomectin
-eprizero
-eprontia
+eprizero	brand
+eprontia	brand
 eprosartan
 eprozinol
 epsiprantel
-epsolay
+epsolay	brand
 eptifibatide
 eptinezumab
-epysqli
-epzicom
-equalactin
-equetro
-equicoxib
-equidone
-equimax
-equineaid
-equioxx
-equizone
+epysqli	brand
+epzicom	brand
+equalactin	brand
+equetro	brand
+equicoxib	brand
+equidone	brand
+equimax	brand
+equineaid	brand
+equioxx	brand
+equizone	brand
 eravacycline
-eraxis
-erbitux
+eraxis	brand
+erbitux	brand
 erdafitinib
 erdosteine
 erenumab
 ergocalciferol
-ergomar
+ergomar	brand
 ergonovine
 ergotamine
 ergothioneine
 eribulin
-erivedge
-erleada
+erivedge	brand
+erleada	brand
 erlotinib
-ermeza
+ermeza	brand
 ersofermin
-ertaczo
+ertaczo	brand
 ertapenem
 ertugliflozin
 erucate
-ervebo
-erwinaze
-erygel
-eryped
+ervebo	brand
+erwinaze	brand
+erygel	brand
+eryped	brand
 erythorbate
 erythritol
 erythrityl
-erythrocin
+erythrocin	brand
 erythromycin
 erythrosine
-erzofri
+erzofri	brand
 esafoxolaner
-esbriet
+esbriet	brand
 escherichia
 escin
 escitalopram
-esgic
-eskata
+esgic	brand
+eskata	brand
 esketamine
 eslicarbazepine
 esmolol
 esomeprazole
-esperoct
+esperoct	brand
 estazolam
 esters
 estetrol
 estolide
-estomaquil
-estrace
+estomaquil	brand
+estrace	brand
 estradiol
 estramustine
-estratest
-estring
-estrogel
+estratest	brand
+estring	brand
+estrogel	brand
 estrogenic
 estrogens
 estropipate
-estroplan
-estrumate
+estroplan	brand
+estrumate	brand
 eszopiclone
 etabonate
 etanercept
-etcamah
+etcamah	brand
 etelcalcetide
 eteplirsen
 etesevimab
@@ -2866,7 +2866,7 @@ ethacridine
 ethacrynate
 ethambutol
 ethamivan
-ethamolin
+ethamolin	brand
 ethamsylate
 ethanethiol
 ethanolamine
@@ -2903,8 +2903,8 @@ ethylnicotinate
 ethylnorepinephrine
 ethylparaben
 ethynodiol
-ethyol
-eticovo
+ethyol	brand
+eticovo	brand
 etidocaine
 etidronate
 etifoxine
@@ -2918,7 +2918,7 @@ etofibrate
 etofylline
 etomidate
 etonogestrel
-etopophos
+etopophos	brand
 etoposide
 etoricoxib
 etorphine
@@ -2930,93 +2930,93 @@ etripamil
 etuvetidigene
 eucalyptol
 eucalyptus
-eucamint
-eucrisa
-euflexxa
-eulexin
-eurax
-euthaphen
-euthasol
-euthyrox
-evamist
+eucamint	brand
+eucrisa	brand
+euflexxa	brand
+eulexin	brand
+eurax	brand
+euthaphen	brand
+euthasol	brand
+euthyrox	brand
+evamist	brand
 evans
-evarrest
-evekeo
-evenity
-everclean
+evarrest	brand
+evekeo	brand
+evenity	brand
+everclean	brand
 everlasting
 everolimus
-evesse
-evexithroid
-evicel
+evesse	brand
+evexithroid	brand
+evicel	brand
 evinacumab
-evista
-evithrom
-evivo
-evkeeza
+evista	brand
+evithrom	brand
+evivo	brand
+evkeeza	brand
 evodiamine
 evolocumab
-evomela
-evotaz
-evoxac
-evrysdi
+evomela	brand
+evotaz	brand
+evoxac	brand
+evrysdi	brand
 exagamglogene
 exametazime
-exaprin
-exblifep
-excede
-excedrin
-excenel
-exdensur
-exelderm
-exelon
+exaprin	brand
+exblifep	brand
+excede	brand
+excedrin	brand
+excenel	brand
+exdensur	brand
+exelderm	brand
+exelon	brand
 exemestane
 exenatide
-exforge
-exidine
-exjade
-exkivity
-exondys
-exparel
-exservan
-extavia
-extencilline
+exforge	brand
+exidine	brand
+exjade	brand
+exkivity	brand
+exondys	brand
+exparel	brand
+exservan	brand
+extavia	brand
+extencilline	brand
 extracts
-extraneal
-exubera
+extraneal	brand
+exubera	brand
 exuparvovec
-exxua
-eydenzelt
+exxua	brand
+eydenzelt	brand
 eyebright
-eyemycin
-eylea
-eysuvis
-ezallor
+eyemycin	brand
+eylea	brand
+eysuvis	brand
+ezallor	brand
 ezetimibe
 ezogabine
-fabhalta
-fabior
-fabrazyme
-factrel
+fabhalta	brand
+fabior	brand
+fabrazyme	brand
+factrel	brand
 faecalis
 faecium
-fakzynja
+fakzynja	brand
 famciclovir
 famotidine
-fanapt
+fanapt	brand
 fanolesomab
-fareston
+fareston	brand
 faricimab
 farnesal
 farnesane
 farnesyl
 farnesylcysteine
-farxiga
-farydak
-fasenra
-faslodex
-favlyxa
-fayuvi
+farxiga	brand
+farydak	brand
+fasenra	brand
+faslodex	brand
+favlyxa	brand
+fayuvi	brand
 febantel
 febarbamate
 febuprol
@@ -3024,20 +3024,20 @@ febuxostat
 feclobuzone
 fedratinib
 fedrilate
-feiba
-felanorm
+feiba	brand
+felanorm	brand
 felbamate
-felbatol
+felbatol	brand
 felbinac
-feldene
-felineaid
+feldene	brand
+felineaid	brand
 felodipine
-felycin
+felycin	brand
 felypressin
-femara
-femhrt
-femmesil
-femring
+femara	brand
+femhrt	brand
+femmesil	brand
+femring	brand
 fenamiphos
 fenbendazole
 fenbufen
@@ -3047,123 +3047,123 @@ fenethylline
 fenfluramine
 fenipentol
 fenofibrate
-fenoglide
+fenoglide	brand
 fenoldopam
 fenoprofen
-fenopron
+fenopron	brand
 fenoprop
 fenoterol
 fenoverine
 fenoxazoline
 fenozolone
 fenproporex
-fensolvi
+fensolvi	brand
 fenspiride
 fentanyl
 fenticonazole
-fentora
-feosol
+fentora	brand
+feosol	brand
 feprazone
-feraheme
-ferate
-fergon
+feraheme	brand
+ferate	brand
+fergon	brand
 fermentum
-ferocon
-ferraplus
+ferocon	brand
+ferraplus	brand
 ferricyanide
-ferriprox
-ferrlecit
-ferrocite
+ferriprox	brand
+ferrlecit	brand
+ferrocite	brand
 ferrocyanide
 ferrosoferric
-fertagyl
+fertagyl	brand
 ferulate
 ferumoxides
 ferumoxsil
 ferumoxytol
-fesilty
+fesilty	brand
 fesoterodine
-fetroja
-fetzima
-feverall
+fetroja	brand
+fetzima	brand
+feverall	brand
 fexinidazole
-fexmid
+fexmid	brand
 fexofenadine
 fezolinetant
-fiasp
-fibercon
-fibricor
+fiasp	brand
+fibercon	brand
+fibricor	brand
 fibrinogen
 fibrinolysis
-fibryga
+fibryga	brand
 ficusin
 fidanacogene
 fidaxomicin
-fidoquel
+fidoquel	brand
 filgrastim
-filkri
-filspari
-filsuvez
-finacea
+filkri	brand
+filspari	brand
+filsuvez	brand
+finacea	brand
 finafloxacin
 finasteride
 finerenone
 fingolimod
-finjozy
-fintepla
-fiore
-fioricet
+finjozy	brand
+fintepla	brand
+fiore	brand
+fioricet	brand
 fipronil
 firadenovec
-firazyr
-firdapse
-firmagon
+firazyr	brand
+firdapse	brand
+firmagon	brand
 firmus
 firocoxib
-firovet
-firox
-firvanq
+firovet	brand
+firox	brand
+firvanq	brand
 fitusiran
-flagyl
-flarex
-flavalta
+flagyl	brand
+flarex	brand
+flavalta	brand
 flavodic
 flavoxate
-fleaviate
-flebogamma
+fleaviate	brand
+flebogamma	brand
 flecainide
-fleqsuvy
+fleqsuvy	brand
 fleroxacin
-flexall
-flexbumin
-flexira
-flexprofen
+flexall	brand
+flexbumin	brand
+flexira	brand
+flexprofen	brand
 flibanserin
 floctafenine
-flolan
-flolipid
-flomax
-flonase
+flolan	brand
+flolipid	brand
+flomax	brand
+flonase	brand
 flopropione
-florajen
+florajen	brand
 floralozone
-florastor
+florastor	brand
 florbetaben
 florbetapir
 floretyrosine
 florfenicol
-florfeniject
-florfinasone
-florical
+florfeniject	brand
+florfinasone	brand
+florical	brand
 flortaucipir
 flosequinan
 flotufolastat
-flovent
+flovent	brand
 flowers
 floxacillin
 floxuridine
 flubendazole
-flucaine
+flucaine	brand
 fluciclovine
 fluclorolone
 flucloronide
@@ -3175,35 +3175,35 @@ flufenamate
 flufenamic
 flufenamide
 fluindione
-flumadine
+flumadine	brand
 flumazenil
 flumequine
 flumethasone
 flumethiazide
 flunarizine
-flunazine
-flunine
+flunazine	brand
+flunine	brand
 flunisolide
 flunitrazepam
 flunixin
 fluocinolone
 fluocinonide
 fluocortolone
-fluorabon
-fluoracaine
+fluorabon	brand
+fluoracaine	brand
 fluorapatite
 fluorbenside
 fluorescein
 fluorexon
-fluoridex
-fluorimax
-fluorinse
-fluorishield
-fluoritab
+fluoridex	brand
+fluorimax	brand
+fluorinse	brand
+fluorishield	brand
+fluoritab	brand
 fluorodeoxyglucose
 fluorodopa
 fluorometholone
-fluoroplex
+fluoroplex	brand
 fluorosilicate
 fluorouracil
 fluoxetine
@@ -3217,56 +3217,56 @@ fluralaner
 flurandrenolide
 flurazepam
 flurbiprofen
-fluriso
-fluroflox
+fluriso	brand
+fluroflox	brand
 flurpiridaz
 fluspirilene
 flutamide
 flutemetamol
-fluticare
+fluticare	brand
 fluticasone
 flutrimazole
 fluvastatin
 fluvoxamine
-focalin
-focinvez
-foille
-folacin
+focalin	brand
+focinvez	brand
+foille	brand
+folacin	brand
 folate
-folbecal
-folbee
-folbic
-folditam
-folgard
+folbecal	brand
+folbee	brand
+folbic	brand
+folditam	brand
+folgard	brand
 folic
-folitab
-folixate
-follistim
+folitab	brand
+folixate	brand
+follistim	brand
 follitropin
-folotyn
-foltabs
-foltrate
+folotyn	brand
+foltabs	brand
+foltrate	brand
 fomepizole
 fominoben
 fomivirsen
 fomocain
 fonazine
 fondaparinux
-forfivo
+forfivo	brand
 formaldehyde
 formestane
 formoterol
 forsythiaside
-fortaz
-forteo
-fortesta
-forzinity
-fosamax
+fortaz	brand
+forteo	brand
+fortesta	brand
+forzinity	brand
+fosamax	brand
 fosamil
 fosamprenavir
 fosaprepitant
 foscarnet
-foscavir
+foscavir	brand
 foscolate
 fosdenopterin
 fosfestrol
@@ -3276,62 +3276,62 @@ fosinopril
 fosinoprilat
 fosphenytoin
 fospropofol
-fosrenol
+fosrenol	brand
 fostamatinib
 fostemsavir
-fostex
+fostex	brand
 fosveset
-fotivda
-foundayo
+fotivda	brand
+foundayo	brand
 fragarin
-fragmin
+fragmin	brand
 framycetin
 francisella
 frankincense
-freezone
+freezone	brand
 fremanezumab
-frenadol
-freshkote
-frindovyx
-frova
+frenadol	brand
+freshkote	brand
+frindovyx	brand
+frova	brand
 frovatriptan
 fructoborate
 fructosylnystose
 frunevetmab
 fruquintinib
-fruzaqla
-fulphila
+fruzaqla	brand
+fulphila	brand
 fulvestrant
 fulvic
 fumagillin
 fumigatus
-fungiflush
-fungifoam
-fungistat
-fungizyl
-furadantin
+fungiflush	brand
+fungifoam	brand
+fungistat	brand
+fungizyl	brand
+furadantin	brand
 furazolidone
 furcelleran
-furoscix
+furoscix	brand
 furosemide
 fursultiamin
 furterene
 fusafungin
 fusel
 fusidate
-fusilev
+fusilev	brand
 futibatinib
 fuzapladib
-fuzeon
-fyarro
-fyavolv
-fycompa
-fylnetra
-fyremadel
+fuzeon	brand
+fyarro	brand
+fyavolv	brand
+fycompa	brand
+fylnetra	brand
+fyremadel	brand
 gabapentin
-gabarone
-gabitril
-gablofen
+gabarone	brand
+gabitril	brand
+gablofen	brand
 gadobenate
 gadobutrol
 gadodiamide
@@ -3346,76 +3346,76 @@ gadoversetamide
 gadoxetate
 galactoarabinan
 galactose
-galafold
+galafold	brand
 galangal
 galantamine
 galcanezumab
 gallamine
-gallifrey
-galliprant
+gallifrey	brand
+galliprant	brand
 gallopamil
 galsulfase
-galzin
-gamastan
-gamifant
+galzin	brand
+gamastan	brand
+gamifant	brand
 gamithromycin
-gammagard
-gammaked
-gammaplex
-gamrozyne
-gamunex
+gammagard	brand
+gammaked	brand
+gammaplex	brand
+gamrozyne	brand
+gamunex	brand
 ganaxolone
 ganciclovir
 ganirelix
-ganite
+ganite	brand
 garadacimab
-garasol
-gardasil
+garasol	brand
+gardasil	brand
 gardenian
 gardenoside
 garetosmab
-garzulys
+garzulys	brand
 gasseri
-gastrobim
-gastrocrom
+gastrobim	brand
+gastrocrom	brand
 gatifloxacin
-gattex
-gavilax
-gaviscon
-gavreto
-gazyva
+gattex	brand
+gavilax	brand
+gaviscon	brand
+gavreto	brand
+gazyva	brand
 gedatolisib
 gefitinib
 gefurulimab
-gelnique
+gelnique	brand
 gelsolin
-gelusil
+gelusil	brand
 gemcitabine
 gemeprost
 gemfibrozil
 gemifloxacin
-gemtesa
+gemtesa	brand
 gemtuzumab
-genahist
-genaphed
-generlac
-genglycos
-gengraf
+genahist	brand
+genaphed	brand
+generlac	brand
+genglycos	brand
+gengraf	brand
 genistein
-genone
-genotropin
-genpril
-gentacalm
-gentak
+genone	brand
+genotropin	brand
+genpril	brand
+gentacalm	brand
+gentak	brand
 gentamicin
-gentaved
-genteal
+gentaved	brand
+genteal	brand
 gentiopicrin
 gentisate
-gentlelax
-genvisc
-genvoya
-geodon
+gentlelax	brand
+genvisc	brand
+genvoya	brand
+geodon	brand
 gepefrine
 geperpavec
 gepirone
@@ -3425,31 +3425,31 @@ gestodene
 gestonorone
 gestrinone
 gestronol
-giapreza
-giarcidia
+giapreza	brand
+giarcidia	brand
 gigartina
-gilenya
-gilotrif
+gilenya	brand
+gilotrif	brand
 gilteritinib
-gimoti
-gingicaine
+gimoti	brand
+gingicaine	brand
 ginsenoside
 giredestrant
 givinostat
-givlaari
+givlaari	brand
 givosiran
 glabridin
 glabrum
 glargine
 glasdegib
-glassia
+glassia	brand
 glatiramer
-glatopa
+glatopa	brand
 glecaprevir
-gleevec
-gleostine
+gleevec	brand
+gleostine	brand
 gleptoferron
-gliadel
+gliadel	brand
 glibornuride
 gliclazide
 glicofosfopeptical
@@ -3458,30 +3458,30 @@ gliotoxin
 glipizide
 gliquidone
 glofitamab
-gloperba
+gloperba	brand
 glubionate
-glucagen
+glucagen	brand
 glucagon
 glucametacin
 glucamine
 glucarate
 glucarpidase
 gluceptate
-glucoburst
+glucoburst	brand
 glucoheptonate
 glucomannan
 gluconate
 gluconogluceptate
 gluconolactone
-glucophage
+glucophage	brand
 glucosamine
 glucosidase
 glucoside
 glucosyl
-glucotrol
+glucotrol	brand
 glucuronate
 glucuronolactone
-glumetza
+glumetza	brand
 glutamate
 glutamine
 glutaral
@@ -3490,7 +3490,7 @@ glutaronitrile
 glutathione
 glutethimide
 glyburide
-glycate
+glycate	brand
 glycerophosphate
 glycidyl
 glycinate
@@ -3499,57 +3499,57 @@ glycolate
 glycoldimethacrylate
 glycolide
 glycols
-glycophos
+glycophos	brand
 glycopyrronium
 glycorine
 glycosaminoglycan
 glycoside
 glycosine
 glycylglycine
-glycylic
+glycylic	brand
 glycyrrhetinate
 glycyrrhetinic
 glycyrrhizate
 glycyrrhizic
 glycyrrhizinate
-glydo
+glydo	brand
 glymidine
-glynase
+glynase	brand
 glyphosate
-glyrx
-glyxambi
-gobarden
-gocovri
-gohibic
+glyrx	brand
+glyxambi	brand
+gobarden	brand
+gocovri	brand
+gohibic	brand
 goldenseal
 golimumab
 golodirsen
 golotimod
-golytely
-gomekli
-gonabreed
+golytely	brand
+gomekli	brand
+gonabreed	brand
 gonadorelin
 gonadotropin
 gondii
-goniosoft
-goniovisc
-gonitro
-goprelto
-gordofilm
-gordogesic
-gormel
+goniosoft	brand
+goniovisc	brand
+gonitro	brand
+goprelto	brand
+gordofilm	brand
+gordogesic	brand
+gormel	brand
 goserelin
 gozetotide
-grafapex
-gralise
+grafapex	brand
+gralise	brand
 gramicidin
 granisetron
-granisol
-granix
+granisol	brand
+granix	brand
 grapefruit
 grapiprant
-grastek
-gravol
+grastek	brand
+gravol	brand
 grazoprevir
 grepafloxacin
 griffonia
@@ -3570,80 +3570,80 @@ guanylcystamine
 guggul
 gugulu
 guselkumab
-gvoke
-gynecort
+gvoke	brand
+gynecort	brand
 habanero
-habitrol
-hadlima
-haegarda
+habitrol	brand
+hadlima	brand
+haegarda	brand
 haemolyticus
 haemophilus
-halaven
+halaven	brand
 halazepam
 halcinonide
-halcion
-haldol
-halls
+halcion	brand
+haldol	brand
+halls	brand
 halobetasol
-haloette
+haloette	brand
 halofantrine
-halog
+halog	brand
 halometasone
 haloperidol
 haloprogin
 halothane
-harliku
+harliku	brand
 harpagoside
-harvoni
-havrix
-healon
-healthylax
+harvoni	brand
+havrix	brand
+healon	brand
+healthylax	brand
 hectorite
-hectorol
+hectorol	brand
 hederagenin
 hekla
 helicidine
 helicobacter
-helixate
+helixate	brand
 helleborus
 helveticus
-hemabate
-hemady
-hemangeol
-hematex
+hemabate	brand
+hemady	brand
+hemangeol	brand
+hematex	brand
 hematoporphyrin
-hemax
-hemgenix
+hemax	brand
+hemgenix	brand
 hemicellulase
-hemiclor
-hemlibra
-hemmorex
-hemofil
-hemril
+hemiclor	brand
+hemlibra	brand
+hemmorex	brand
+hemofil	brand
+hemril	brand
 henselae
 heparan
 heparinoids
 hepatitis
-hepcludex
-hepsera
+hepcludex	brand
+hepsera	brand
 heptaminol
 heptanal
 heptanoate
 heptanoic
 heptylundecyl
-hepzato
-herceptin
-hercessi
-herklin
-hernexeos
-herzuma
-hespan
+hepzato	brand
+herceptin	brand
+hercessi	brand
+herklin	brand
+hernexeos	brand
+herzuma	brand
+hespan	brand
 hesperadin
 hesperetin
 hesperidin
 hetacillin
 hetastarch
-hetlioz
+hetlioz	brand
 hexacaprylate
 hexachlorophene
 hexacosanoate
@@ -3666,68 +3666,68 @@ hexanediol
 hexanoate
 hexaoleate
 hexastearate
-hexatrione
+hexatrione	brand
 hexetidine
 hexobarbital
 hexobendine
 hexocyclium
 hexoprenaline
-hextend
+hextend	brand
 hexylcaine
 hexyldecanol
 hexyldecyl
 hexylnicotinate
 hexylresorcinol
-hiberix
-hibiclens
-hibsago
+hiberix	brand
+hibiclens	brand
+hibsago	brand
 hippurate
-hiprex
+hiprex	brand
 histamine
 histidinate
 histidine
 histolytica
 histoplasmin
 histrelin
-hivetic
-hizentra
-homatropaire
+hivetic	brand
+hizentra	brand
+homatropaire	brand
 homatropine
 hominis
 homosalate
 honokiol
-hooflex
+hooflex	brand
 hordenine
 horehound
-horizant
-hulio
-humalog
-humatin
-humatrope
-humira
-humulin
+horizant	brand
+hulio	brand
+humalog	brand
+humatin	brand
+humatrope	brand
+humira	brand
+humulin	brand
 huperzine
-hurricaine
-hyalgan
-hyalovet
+hurricaine	brand
+hyalgan	brand
+hyalovet	brand
 hyaluronate
 hyaluronidase
-hybrisil
-hycamtin
-hycet
-hycodan
-hycofenix
+hybrisil	brand
+hycamtin	brand
+hycet	brand
+hycodan	brand
+hycofenix	brand
 hydantoin
 hydracrylic
 hydralazine
 hydrangea
 hydrastis
-hydravol
-hydrea
+hydravol	brand
+hydrea	brand
 hydrobromic
 hydrochloric
 hydrochlorothiazide
-hydrocil
+hydrocil	brand
 hydrocodone
 hydrocortisone
 hydroflumethiazide
@@ -3735,7 +3735,7 @@ hydrofluoric
 hydrogenated
 hydroiodic
 hydrolyzed
-hydromet
+hydromet	brand
 hydromorphone
 hydroquinidine
 hydroquinine
@@ -3767,97 +3767,97 @@ hydroxytoluene
 hydroxytyrosol
 hydroxyurea
 hydroxyzine
-hyftor
+hyftor	brand
 hygromycin
 hylan
-hylenex
-hylira
+hylenex	brand
+hylira	brand
 hymecromone
-hymovis
-hympavzi
-hyophen
+hymovis	brand
+hympavzi	brand
+hyophen	brand
 hyoscyamine
 hyoscyamus
 hypericin
 hypericum
-hyperrab
-hyperrho
-hypertet
+hyperrab	brand
+hyperrho	brand
+hypertet	brand
 hypochlorite
 hypophosphite
 hypophosphorous
 hypotaurine
-hypotears
+hypotears	brand
 hypromellose
-hyrimoz
-hyrnuo
-hysept
-hysingla
-hyskon
-hyvisc
-hyzaar
+hyrimoz	brand
+hyrnuo	brand
+hysept	brand
+hysingla	brand
+hyskon	brand
+hyvisc	brand
+hyzaar	brand
 ibalizumab
 ibandronate
 iberdomide
 ibopamine
-ibrance
+ibrance	brand
 ibrexafungerp
 ibritumomab
 ibrutinib
-ibsrela
-ibtrozi
-ibudone
+ibsrela	brand
+ibtrozi	brand
+ibudone	brand
 ibuprofen
-ibuprohm
+ibuprohm	brand
 ibutamoren
 ibutilide
 icariin
 icatibant
 ichthammol
-iclusig
+iclusig	brand
 icodec
 icodextrin
 icosapent
 icotrokinra
-icotyde
+icotyde	brand
 ictasol
-idacio
-idamycin
+idacio	brand
+idamycin	brand
 idarubicin
 idarucizumab
 idebenone
 idecabtagene
 idelalisib
-idelvion
-idhifa
+idelvion	brand
+idhifa	brand
 idoxuridine
 idrocilamide
 idursulfase
-idvynso
+idvynso	brand
 ifenprodil
-iferex
+iferex	brand
 ifosfamide
-igalmi
-iheezo
-ilaris
-ilevro
+igalmi	brand
+iheezo	brand
+ilaris	brand
+ilevro	brand
 ilodecakin
 ilomastat
 iloperidone
 iloprost
-ilumya
+ilumya	brand
 ilunocitinib
-iluvien
-imaavy
+iluvien	brand
+imaavy	brand
 imadenovec
 imatinib
-imbruvica
-imcivree
-imdelltra
+imbruvica	brand
+imcivree	brand
+imdelltra	brand
 imdevimab
 imepitoin
 imetelstat
-imfinzi
+imfinzi	brand
 imidacloprid
 imidapril
 imidazole
@@ -3869,124 +3869,124 @@ iminodisuccinate
 imipenem
 imipramine
 imiquimod
-imitrex
-imizol
-imjudo
-imkeldi
+imitrex	brand
+imizol	brand
+imjudo	brand
+imkeldi	brand
 imlunestrant
-imlygic
+imlygic	brand
 immitis
-immphentiv
+immphentiv	brand
 immunoglobulin
-imodium
-imogam
-imovax
-imoxi
+imodium	brand
+imogam	brand
+imovax	brand
+imoxi	brand
 impacarzine
-impavido
+impavido	brand
 imperialine
-impoyz
-improvest
-imuldosa
-imuran
-imvexxy
+impoyz	brand
+improvest	brand
+imuldosa	brand
+imuran	brand
+imvexxy	brand
 inamrinone
 inavolisib
-inbrija
+inbrija	brand
 inclisiran
 inconstans
-increlex
-increxxa
-incruse
-incurin
+increlex	brand
+increxxa	brand
+incruse	brand
+incurin	brand
 indacaterol
 indanazoline
 indapamide
 indeloxazine
-inderal
+inderal	brand
 indigotindisulfonate
 indinavir
 indobufen
-indocin
+indocin	brand
 indocyanine
 indomethacin
 indoramin
 inebilizumab
-infanrix
+infanrix	brand
 infantis
-infasurf
-infed
+infasurf	brand
+infed	brand
 infigratinib
-infilbray
-inflectra
+infilbray	brand
+inflectra	brand
 infliximab
 influenzae
-infugem
-infumorph
-infuvite
+infugem	brand
+infumorph	brand
+infuvite	brand
 ingenol
 ingredients
-ingrezza
+ingrezza	brand
 inhibitor
-injectafer
-inlexzo
-inluriyo
-inlyta
-inmazeb
-innopran
-inomax
+injectafer	brand
+inlexzo	brand
+inluriyo	brand
+inlyta	brand
+inmazeb	brand
+innopran	brand
+inomax	brand
 inosine
 inotersen
 inotuzumab
-inova
-inpefa
-inqovi
-inrebic
-inspra
-instacort
-intelence
+inova	brand
+inpefa	brand
+inqovi	brand
+inrebic	brand
+inspra	brand
+instacort	brand
+intelence	brand
 interferon
 intermedia
-intestinex
-intralipid
-intrarosa
+intestinex	brand
+intralipid	brand
+intrarosa	brand
 intrinsic
-intuniv
-invanz
-invega
-inveltys
-inversedine
-invokamet
-invokana
-inzirqo
+intuniv	brand
+invanz	brand
+invega	brand
+inveltys	brand
+inversedine	brand
+invokamet	brand
+invokana	brand
+inzirqo	brand
 iobitridol
 iocetamic
 iodamide
 iodinated
-iodip
+iodip	brand
 iodipamide
 iodixanol
 iodized
-iodoflex
+iodoflex	brand
 iodohippurate
-iodopen
+iodopen	brand
 iodophors
 iodoquinol
-iodoshield
-iodosorb
+iodoshield	brand
+iodosorb	brand
 iodoxamid
 ioflupane
 iohexol
 iomeprol
-ionsys
+ionsys	brand
 iopamidol
 iopanoate
 iopanoic
 iopentol
 iophendylate
-iopidine
+iopidine	brand
 iopromide
-iosat
+iosat	brand
 iothalamate
 iothalamic
 iotrolan
@@ -4002,21 +4002,21 @@ ipratropium
 iprazochrome
 ipriflavone
 iprindole
-iprivask
+iprivask	brand
 iproniazid
 iptacopan
-iqirvo
+iqirvo	brand
 irbesartan
-irenka
-iressa
+irenka	brand
+iressa	brand
 irinotecan
 ironedetate
 isatuximab
 isavuconazole
 isavuconazonium
 iscotrizinol
-isembyld
-isentress
+isembyld	brand
+isentress	brand
 isethionate
 isethionic
 islatravir
@@ -4033,12 +4033,12 @@ isocarboxazid
 isocetane
 isoceteth
 isocetyl
-isochron
+isochron	brand
 isoconazole
 isocorynoxeine
 isocyclocitral
 isodecyl
-isoditrate
+isoditrate	brand
 isododecane
 isoeicosane
 isoetharine
@@ -4073,14 +4073,14 @@ isopropylbenzyl
 isopropylparaben
 isopropylphthalimide
 isoproterenol
-isoptin
-isoptocarpine
+isoptin	brand
+isoptocarpine	brand
 isopulegol
-isordil
+isordil	brand
 isorhynchophylline
 isosorbide
 isospaglumic
-isospire
+isospire	brand
 isostearamidopropyl
 isostearate
 isostearic
@@ -4097,247 +4097,247 @@ isoxaflutole
 isoxsuprine
 ispaghula
 isradipine
-istalol
-istodax
+istalol	brand
+istodax	brand
 istradefylline
-isturisa
-isuprel
-ithappenz
-itovebi
+isturisa	brand
+isuprel	brand
+ithappenz	brand
+itovebi	brand
 itraconazole
-itvisma
+itvisma	brand
 ivabradine
 ivacaftor
-iverhart
-ivermax
+iverhart	brand
+ivermax	brand
 ivermectin
-ivizia
-ivomec
+ivizia	brand
+ivomec	brand
 ivosidenib
-iwilfin
+iwilfin	brand
 ixabepilone
 ixazomib
-ixchiq
+ixchiq	brand
 ixekizumab
-ixempra
-ixiaro
-ixinity
-iyuzeh
-izervay
-jadenu
-jakafi
-jalyn
-jantoven
-janumet
-januvia
-jardiance
-jascayd
-jatenzo
-javadin
+ixempra	brand
+ixiaro	brand
+ixinity	brand
+iyuzeh	brand
+izervay	brand
+jadenu	brand
+jakafi	brand
+jalyn	brand
+jantoven	brand
+janumet	brand
+januvia	brand
+jardiance	brand
+jascayd	brand
+jatenzo	brand
+javadin	brand
 javanicin
-javygtor
-jaypirca
-jaythari
+javygtor	brand
+jaypirca	brand
+jaythari	brand
 jejuni
-jelmyto
-jemperli
-jentadueto
-jesduvroq
-jeuveau
-jevantique
-jevtana
-jideytro
-jinteli
-jobevne
-joenja
-jointflex
+jelmyto	brand
+jemperli	brand
+jentadueto	brand
+jesduvroq	brand
+jeuveau	brand
+jevantique	brand
+jevtana	brand
+jideytro	brand
+jinteli	brand
+jobevne	brand
+joenja	brand
+jointflex	brand
 jojobate
-jornay
+jornay	brand
 josamycin
-journavx
-jubbonti
-jubereq
-jublia
-juluca
-juvmo
-juxtapid
-jylamvo
-jynarque
-jynneos
-kadcyla
-kadian
+journavx	brand
+jubbonti	brand
+jubereq	brand
+jublia	brand
+juluca	brand
+juvmo	brand
+juxtapid	brand
+jylamvo	brand
+jynarque	brand
+jynneos	brand
+kadcyla	brand
+kadian	brand
 kaempferol
-kalbitor
-kaletra
-kalydeco
+kalbitor	brand
+kaletra	brand
+kalydeco	brand
 kanamycin
-kanjinti
-kanuma
-kapspargo
-kapvay
-karbinal
-katerzia
-katinko
-kazano
-kbrovet
-kcentra
-kebilidi
+kanjinti	brand
+kanuma	brand
+kapspargo	brand
+kapvay	brand
+karbinal	brand
+katerzia	brand
+katinko	brand
+kazano	brand
+kbrovet	brand
+kcentra	brand
+kebilidi	brand
 kebuzone
-kedbumin
-kedrab
-keepan
+kedbumin	brand
+kedrab	brand
+keepan	brand
 kefiri
-keflex
-kenalog
-kengreal
-kepivance
-keppra
+keflex	brand
+kenalog	brand
+kengreal	brand
+kepivance	brand
+keppra	brand
 keracyanin
-keralac
-keralyt
+keralac	brand
+keralyt	brand
 keratinate
-kerendia
+kerendia	brand
 kernelate
-kerydin
-kesimpta
-kesium
-ketalar
+kerydin	brand
+kesimpta	brand
+kesium	brand
+ketalar	brand
 ketamine
 ketanserin
-ketaset
+ketaset	brand
 ketazolam
-ketochlor
+ketochlor	brand
 ketoconazole
-ketodan
-ketofen
-ketomed
+ketodan	brand
+ketofen	brand
+ketomed	brand
 ketoprofen
 ketorolac
 ketotifen
-keveyis
-kevzara
-keytruda
-khapzory
-khedezla
+keveyis	brand
+kevzara	brand
+keytruda	brand
+khapzory	brand
+khedezla	brand
 khellin
-khindivi
-kimmtrak
-kimyrsa
-kineret
+khindivi	brand
+kimmtrak	brand
+kimyrsa	brand
+kineret	brand
 kinetin
-kinevac
+kinevac	brand
 kininogenase
-kinlytic
-kinrix
-kionex
-kiprofen
-kisqali
-kisunla
-klaron
+kinlytic	brand
+kinrix	brand
+kionex	brand
+kiprofen	brand
+kisqali	brand
+kisunla	brand
+klaron	brand
 klebsiella
-klentz
-klisyri
-klonopin
-kloxxado
+klentz	brand
+klisyri	brand
+klonopin	brand
+kloxxado	brand
 kluyveromyces
-klygefa
-koate
-kodatef
-kofal
-kogenate
+klygefa	brand
+koate	brand
+kodatef	brand
+kofal	brand
+kogenate	brand
 kojic
-kolorz
-kombiglyze
-komzifti
-konsyl
-konvomep
-kopertox
-korlym
-korsuva
-koselugo
+kolorz	brand
+kombiglyze	brand
+komzifti	brand
+konsyl	brand
+konvomep	brand
+kopertox	brand
+korlym	brand
+korsuva	brand
+koselugo	brand
 koseri
-kourzeq
-kovaltry
-kovanaze
-krazati
-kresladi
+kourzeq	brand
+kovaltry	brand
+kovanaze	brand
+krazati	brand
+kresladi	brand
 krill
-krintafel
-kristalose
-krystexxa
-kuric
-kuvan
-kybella
-kygevvi
-kyleena
-kymbee
-kymriah
-kynamro
-kyprolis
-kyxata
-kyzatrex
+krintafel	brand
+kristalose	brand
+krystexxa	brand
+kuric	brand
+kuvan	brand
+kybella	brand
+kygevvi	brand
+kyleena	brand
+kymbee	brand
+kymriah	brand
+kynamro	brand
+kyprolis	brand
+kyxata	brand
+kyzatrex	brand
 labetalol
 lachesine
 lacidipine
 lacosamide
-lacrisert
-lactaid
-lacticare
+lacrisert	brand
+lactaid	brand
+lacticare	brand
 lacticaseibacillus
-lactinol
+lactinol	brand
 lactiplantibacillus
 lactis
 lactitol
 lactobacillic
 lactobacillus
 lactobionate
-lactocal
+lactocal	brand
 lactococcus
 lactoferrin
 lactoperoxidase
 lactoside
 lactulose
 lactylate
-lagevrio
-lagicam
+lagevrio	brand
+lagicam	brand
 laidlomycin
-lamictal
-lamisil
+lamictal	brand
+lamisil	brand
 lamivudine
 lamotrigine
-lampit
-lamprene
-lamzede
-lanabiotic
-lanacane
+lampit	brand
+lamprene	brand
+lamzede	brand
+lanabiotic	brand
+lanacane	brand
 lanadelumab
-lanashield
+lanashield	brand
 lanatoside
 landiolol
-langlara
+langlara	brand
 lanosterol
-lanoxin
+lanoxin	brand
 lanreotide
-lansinoh
+lansinoh	brand
 lansoprazole
 lanthanum
-lantidra
-lantiseptic
-lantus
+lantidra	brand
+lantiseptic	brand
+lantus	brand
 lapatinib
 laponite
 lapyrium
 laronidase
 larotrectinib
 lasalocid
-lasix
+lasix	brand
 lasmiditan
-lasolex
-lastacaft
+lasolex	brand
+lastacaft	brand
 latanoprost
 latanoprostene
-latisse
-latuda
+latisse	brand
+latuda	brand
 lauralkonium
 lauramide
 lauramidopropyl
@@ -4355,11 +4355,11 @@ lauroyl
 laurtrimonium
 laurylpyridinium
 lavandin
-laverdia
-laxacin
+laverdia	brand
+laxacin	brand
 laxogenin
-laxomil
-lazcluze
+laxomil	brand
+lazcluze	brand
 lazertinib
 lebrikizumab
 lecanemab
@@ -4369,53 +4369,53 @@ lefamulin
 leflunomide
 legionella
 lemborexant
-lemtrada
+lemtrada	brand
 lenacapavir
 lenalidomide
 leniolisib
-lenmeldy
+lenmeldy	brand
 lenograstim
 lentilactobacillus
-lentocilin
+lentocilin	brand
 lenvatinib
-lenvima
-lenzagel
-lenzapatch
+lenvima	brand
+lenzagel	brand
+lenzapatch	brand
 lepirudin
 leptin
-leqembi
-leqselvi
-leqvio
+leqembi	brand
+leqselvi	brand
+leqvio	brand
 lercanidipine
-lerochol
+lerochol	brand
 lerodalcibep
-lescol
+lescol	brand
 lesinurad
 lessonia
-letairis
+letairis	brand
 letermovir
 letosteine
 letrozole
-letybo
+letybo	brand
 leucocyanidin
 leucotomos
 leucovorin
-leukeran
-leukine
+leukeran	brand
+leukine	brand
 leuprolide
 levacetylleucine
-levafen
+levafen	brand
 levalbuterol
 levallorphan
 levamisole
 levamlodipine
-levaquin
-levbid
-levemir
+levaquin	brand
+levbid	brand
+levemir	brand
 levetiracetam
 levilactobacillus
 levisticum
-levitra
+levitra	brand
 levobetaxolol
 levobunolol
 levobupivacaine
@@ -4434,58 +4434,58 @@ levomethadyl
 levomilnacipran
 levonordefrin
 levonorgestrel
-levophed
+levophed	brand
 levopropoxyphene
 levorphanol
 levosimendan
 levothyroxine
-levoxyl
-levsin
-levulan
+levoxyl	brand
+levsin	brand
+levulan	brand
 levulinate
 levulinic
-lexapro
-lexette
+lexapro	brand
+lexette	brand
 lexidronam
-lexinal
-lexiva
-lialda
-liavium
-libervant
-librax
-libtayo
-licart
+lexinal	brand
+lexiva	brand
+lialda	brand
+liavium	brand
+libervant	brand
+librax	brand
+libtayo	brand
+licart	brand
 licheniformis
 lidamidine
 lidocaine
-lidocan
-lidocare
-lidocream
-lidoderm
+lidocan	brand
+lidocare	brand
+lidocream	brand
+lidoderm	brand
 lidoflazine
-lidoguard
-lidopatch
-lidopro
-lidostat
-lidotral
-lidotran
-lidozen
-lidum
+lidoguard	brand
+lidopatch	brand
+lidopro	brand
+lidostat	brand
+lidotral	brand
+lidotran	brand
+lidozen	brand
+lidum	brand
 lifileucel
 lifitegrast
-lifyorli
+lifyorli	brand
 ligilactobacillus
-lignospan
+lignospan	brand
 ligustrazine
-likmez
-liletta
+likmez	brand
+liletta	brand
 limosilactobacillus
 linaclotide
 linagliptin
 linalyl
-lincobac
-lincocin
-lincomed
+lincobac	brand
+lincocin	brand
+lincomed	brand
 lincomycin
 linerixibat
 linezolid
@@ -4495,200 +4495,200 @@ linoleate
 linolenate
 linvoseltamab
 linzagolix
-linzess
-liomny
-lioresal
+linzess	brand
+liomny	brand
+lioresal	brand
 liothyronine
 lipegfilgrastim
-lipfendra
+lipfendra	brand
 lipids
-lipitor
-lipocaine
-lipofen
+lipitor	brand
+lipocaine	brand
+lipofen	brand
 liprotamase
-liqrev
-liqsorb
-liquamycin
-liquibid
-liquimat
+liqrev	brand
+liqsorb	brand
+liquamycin	brand
+liquibid	brand
+liquimat	brand
 liraglutide
 lisdexamfetamine
 lisinopril
 lisocabtagene
 lispro
-lisraya
+lisraya	brand
 lisuride
-litfulo
-lithobid
+litfulo	brand
+lithobid	brand
 lithopone
-lithostat
-livalo
-livdelzi
-livmarli
-livsayis
-livtencity
+lithostat	brand
+livalo	brand
+livdelzi	brand
+livmarli	brand
+livsayis	brand
+livtencity	brand
 lixisenatide
-loargys
-locoid
-lodine
-lodoco
-lodosyn
+loargys	brand
+locoid	brand
+lodine	brand
+lodoco	brand
+lodosyn	brand
 lodoxamide
-lofena
+lofena	brand
 lofepramine
 lofexidine
 loflazepate
-lokelma
-lollicaine
-lomaira
+lokelma	brand
+lollicaine	brand
+lomaira	brand
 lomefloxacin
 lomifylline
 lomitapide
-lomotil
+lomotil	brand
 lomustine
 lonafarnib
 lonapegsomatropin
 lonazolac
 loncastuximab
-loncor
+loncor	brand
 london
 longiflorium
-longrange
+longrange	brand
 longum
-lonhala
-lonsurf
+lonhala	brand
+lonsurf	brand
 loperamide
-lopid
+lopid	brand
 lopinavir
-lopressor
-loprox
-loqtorzi
+lopressor	brand
+loprox	brand
+loqtorzi	brand
 loracarbef
-loradamed
+loradamed	brand
 loratadine
 lorazepam
-lorbrena
+lorbrena	brand
 lorcaserin
-loreev
+loreev	brand
 lorlatinib
 lormetazepam
 lornoxicam
-lorzone
+lorzone	brand
 losartan
-lotemax
-lotensin
+lotemax	brand
+lotensin	brand
 loteprednol
 lotilaner
-lotrel
-lotrimin
-lotronex
+lotrel	brand
+lotrimin	brand
+lotronex	brand
 loureirin
 lovastatin
-lovaza
-lovenox
+lovaza	brand
+lovenox	brand
 lovotibeglogene
 loxapine
-loxicom
+loxicom	brand
 loxoprofen
 lubabegron
 lubiprostone
-lucamzi
-lucemyra
-lucentis
+lucamzi	brand
+lucemyra	brand
+lucentis	brand
 lucinactant
-ludent
+ludent	brand
 luesinum
 luetkeana
 lufenuron
 luliconazole
 lumacaftor
-lumakras
+lumakras	brand
 lumasiran
 lumateperone
 lumbrokinase
 lumefantrine
-lumenpro
-lumicain
-lumify
-lumigan
-lumizyme
-lumoxiti
-lumryz
-lumvoa
-lunesta
+lumenpro	brand
+lumicain	brand
+lumify	brand
+lumigan	brand
+lumizyme	brand
+lumoxiti	brand
+lumryz	brand
+lumvoa	brand
+lunesta	brand
 lunsotogene
-lunsumio
-lupkynis
-lupron
+lunsumio	brand
+lupkynis	brand
+lupron	brand
 luprostiol
 lurasidone
 lurbinectedin
-lurbipr
-lurbiro
+lurbipr	brand
+lurbiro	brand
 luspatercept
 lusutrombopag
-lutalyse
-lutathera
+lutalyse	brand
+lutathera	brand
 luteinizing
-lutrate
+lutrate	brand
 lutrelin
 lutropin
 luviset
-luxturna
+luxturna	brand
 lyapolate
-lybalvi
-lydexa
-lyfgenia
-lyllana
+lybalvi	brand
+lydexa	brand
+lyfgenia	brand
+lyllana	brand
 lymecycline
-lymphir
-lynavoy
+lymphir	brand
+lynavoy	brand
 lynestrenol
-lynkuet
-lynozyfic
-lynparza
+lynkuet	brand
+lynozyfic	brand
+lynparza	brand
 lypressin
-lypsyl
+lypsyl	brand
 lyral
-lyrica
-lysodren
+lyrica	brand
+lysodren	brand
 lysophosphatidic
-lysteda
+lysteda	brand
 lysyllysllysine
-lytenava
-lytgobi
-lyumjev
-lyvispah
+lytenava	brand
+lytgobi	brand
+lyumjev	brand
+lyvispah	brand
 macadamia
 macadamiate
 macelignan
-macerrx
+macerrx	brand
 macimorelin
 macitentan
 macleodii
-macrobid
-macrodantin
-macrosyn
+macrobid	brand
+macrodantin	brand
+macrosyn	brand
 madecassic
 mafenide
 mafodotin
 maftivimab
 magaldrate
-maginex
-magmilax
-magnebind
+maginex	brand
+magmilax	brand
+magnebind	brand
 magnesite
 magnesium
 magnolol
-magonate
-magtrate
+magonate	brand
+magtrate	brand
 maitake
-makena
-malacetic
+makena	brand
+malacetic	brand
 malachite
 malariae
-malarone
-malaseb
+malarone	brand
+malaseb	brand
 malathion
 maleurate
 mallei
@@ -4706,41 +4706,41 @@ mangiferin
 mangostin
 manidipine
 mannuronate
-mapap
+mapap	brand
 maprotiline
-maracyn
+maracyn	brand
 maraleucel
 maralixibat
 maraviroc
 marbofloxacin
-marboquin
+marboquin	brand
 marboxil
-marcaine
+marcaine	brand
 marcescens
-margenza
+margenza	brand
 margetuximab
 maribavir
-marinol
+marinol	brand
 marnetegragene
 maropitant
-marplan
-marqibo
+marplan	brand
+marqibo	brand
 marstacimab
 marxianus
 masoprocol
 matrine
-matulane
-matzim
+matulane	brand
+matzim	brand
 mavacamten
-mavenclad
+mavenclad	brand
 mavorixafor
-mavyret
-maxalt
-maxiclens
-maxidex
-maxitrol
-maxzide
-mayzent
+mavyret	brand
+maxalt	brand
+maxiclens	brand
+maxidex	brand
+maxitrol	brand
+maxzide	brand
+mayzent	brand
 mazindol
 meadowfoam
 mebendazole
@@ -4760,16 +4760,16 @@ mecobalamin
 mecysteine
 medazepam
 medetomidine
-medicasp
-medicone
+medicasp	brand
+medicone	brand
 medifoxamine
 medigoxin
-mediplast
+mediplast	brand
 medorrhinum
 medrogestone
-medrol
+medrol	brand
 medronate
-medrox
+medrox	brand
 medroxyprogesterone
 medrysone
 mefenamate
@@ -4779,34 +4779,34 @@ mefloquine
 mefruside
 megestrol
 meglumine
-mekinist
-mektovi
+mekinist	brand
+mektovi	brand
 melanotransferrin
 melarsomine
-melatonex
+melatonex	brand
 melatonin
 melengestrol
-melfiat
+melfiat	brand
 melilotus
 melitensis
 melitracen
 meloxicam
-meloxidyl
-meloxivet
+meloxidyl	brand
+meloxivet	brand
 melphalan
 memantine
-menactra
+menactra	brand
 menadiol
 menatetrenone
-menest
+menest	brand
 menfegol
 meningitidis
-menopur
-menostar
-menquadfi
-mentholatum
-mentopp
-menveo
+menopur	brand
+menostar	brand
+menquadfi	brand
+mentholatum	brand
+mentopp	brand
+menveo	brand
 mepenzolate
 meperidine
 mepesuccinate
@@ -4814,41 +4814,41 @@ mephenesin
 mephentermine
 mephenytoin
 mephobarbital
-mephyton
+mephyton	brand
 mepindolol
 mepirodipine
 mepivacaine
 mepolizumab
 meprednisone
 meprobamate
-mepron
-mepsevii
+mepron	brand
+mepsevii	brand
 meptazinol
 mequinol
 mequitazine
 meradimate
 merbromin
 mercaptopurine
-merilog
+merilog	brand
 meropenem
 mersalyl
 mesalamine
 mesitylene
 mesna
-mesnex
+mesnex	brand
 mesoridazine
 mesterolone
-mestinon
+mestinon	brand
 mestranol
 mesulfen
 mesylate
 metabisulfite
-metacam
+metacam	brand
 metaclazepam
 metacresol
-metadate
+metadate	brand
 metaflumizone
-metamucil
+metamucil	brand
 metanil
 metaproterenol
 metaraminol
@@ -4862,9 +4862,9 @@ methacholine
 methacrylate
 methacycline
 methadone
-methadose
+methadose	brand
 methadyl
-methagual
+methagual	brand
 methamphetamine
 methampicillin
 methandriol
@@ -4881,12 +4881,12 @@ methazolamide
 methdilazine
 methenamine
 methenolone
-methergine
+methergine	brand
 methicillin
 methicone
 methimazole
 methionine
-methitest
+methitest	brand
 methixene
 methocarbamol
 methohexital
@@ -4926,7 +4926,7 @@ methylfolic
 methylglutarate
 methylheptyl
 methylhomatropine
-methylin
+methylin	brand
 methylinositol
 methylmethacrylate
 methylnaltrexone
@@ -4950,152 +4950,152 @@ metocurine
 metolazone
 metomidate
 metopimazine
-metopirone
+metopirone	brand
 metoprolol
-metozolv
+metozolv	brand
 metreleptin
 metrizamide
-metrocream
-metrogel
-metrolotion
+metrocream	brand
+metrogel	brand
+metrolotion	brand
 metronidazole
-metvixia
+metvixia	brand
 metylperon
 metyrapone
 metyrosine
 mevalonolactone
 mexiletine
-mexsana
+mexsana	brand
 mezlocillin
-miacalcin
+miacalcin	brand
 mianserin
 mibefradil
-micaderm
+micaderm	brand
 micafungin
-micanol
-micardis
-micatin
+micanol	brand
+micardis	brand
+micatin	brand
 miconazole
-micotil
-micrell
-micrhogam
+micotil	brand
+micrell	brand
+micrhogam	brand
 microcrystalline
 micronomicin
 midamaline
-midamox
+midamox	brand
 midazolam
 midecamycin
 midodrine
 midostaurin
-miebo
-mifeprex
+miebo	brand
+mifeprex	brand
 mifepristone
 migalastat
-migergot
+migergot	brand
 miglitol
 miglustat
-migranal
-milantex
-milbeguard
-milbemite
+migranal	brand
+milantex	brand
+milbeguard	brand
+milbemite	brand
 milbemycin
-millipred
+millipred	brand
 milnacipran
-milophene
+milophene	brand
 milrinone
 milsaperidone
 miltefosine
-mimrylo
+mimrylo	brand
 minaprine
 minaxolone
-minica
-minidrops
-minipress
-miniprin
-minivelle
-minocin
+minica	brand
+minidrops	brand
+minipress	brand
+miniprin	brand
+minivelle	brand
+minocin	brand
 minocycline
-minolira
+minolira	brand
 minoxidil
 mintlactone
 miocamycin
-miochol
-miostat
-miplyffa
+miochol	brand
+miostat	brand
+miplyffa	brand
 mipomersen
 mirabegron
 mirabilis
-mirafast
-miralax
-mirapex
-mirataz
-mircera
+mirafast	brand
+miralax	brand
+mirapex	brand
+mirataz	brand
+mircera	brand
 mirdametinib
-mirena
+mirena	brand
 mirikizumab
 miristalkonium
 mirtazapine
-mirvaso
+mirvaso	brand
 mirvetuximab
 misoprostol
 mitapivat
-mitigare
-mitigo
+mitigare	brand
+mitigo	brand
 mitobronitol
 mitomycin
-mitosol
+mitosol	brand
 mitotane
 mitoxantrone
-miudella
+miudella	brand
 mivacurium
 mizolastine
-mobic
-mobisyl
+mobic	brand
+mobisyl	brand
 mobocertinib
 mockernut
 moclobemide
 modafinil
-moderiba
-modeyso
-modulis
+moderiba	brand
+modeyso	brand
+modulis	brand
 moexipril
 moexiprilat
 mofebutazone
 mofetil
 mofezolac
 mogamulizumab
-moistureworx
+moistureworx	brand
 molgramostim
 molidustat
 molindone
-mollifene
+mollifene	brand
 molnupiravir
 molsidomine
 molybdate
 molybdenum
 momelotinib
-mometamax
+mometamax	brand
 mometasone
-mometavet
+mometavet	brand
 momordicae
 monascus
-mondoxyne
+mondoxyne	brand
 monensin
-monistat
-monjuvi
+monistat	brand
+monjuvi	brand
 monoacetate
 monobehenate
 monobenzone
 monobutyl
-monocal
+monocal	brand
 monocaprylate
-monoclate
+monoclate	brand
 monocytogenes
-monodox
+monodox	brand
 monoethanolamide
 monoethanolamine
 monoethyl
-monoferric
+monoferric	brand
 monofluorophosphate
 monoglycerides
 monohydrate
@@ -5118,7 +5118,7 @@ monostearyl
 monosulfide
 monosulfiram
 monoundecylenate
-monovisc
+monovisc	brand
 montelukast
 montmorillonite
 montmorrillonite
@@ -5126,7 +5126,7 @@ morantel
 morazone
 morganella
 morganii
-morgidox
+morgidox	brand
 moricizine
 morniflumate
 moroxydine
@@ -5134,73 +5134,73 @@ morpholine
 morrhuate
 mosapride
 mosunetuzumab
-motazol
-motegrity
+motazol	brand
+motegrity	brand
 motixafortide
-motofen
-motpoly
-motrin
-mounjaro
-movantik
-moviprep
-movodyl
+motofen	brand
+motpoly	brand
+motrin	brand
+mounjaro	brand
+movantik	brand
+moviprep	brand
+movodyl	brand
 moxalactam
-moxatag
+moxatag	brand
 moxaverine
 moxeparvovec
 moxetumomab
 moxidectin
 moxifloxacin
-moximax
-moxisolv
+moximax	brand
+moxisolv	brand
 moxisylyte
 moxonidine
-mozobil
-mresvia
-mucilin
-mucinex
+mozobil	brand
+mresvia	brand
+mucilin	brand
+mucinex	brand
 muciniphila
 mucins
 mucopolysaccharide
 mucopolysaccharides
-mulpleta
-multaq
-multigen
+mulpleta	brand
+multaq	brand
+multigen	brand
 multocida
-multrys
+multrys	brand
 mupirocin
 muramidase
-muricin
+muricin	brand
 muskmelon
-mutamycin
+mutamycin	brand
 mutans
-mvasi
-myalept
-myambutol
-mycamine
-mycapssa
-mycinaire
+mvasi	brand
+myalept	brand
+myambutol	brand
+mycamine	brand
+mycapssa	brand
+mycinaire	brand
 mycobacterium
-mycobutin
+mycobutin	brand
 mycophenolate
 mycophenolic
 mycoplasma
-mydayis
-mydcombi
-mydfrin
-mydriacyl
-myfembree
-myfortic
-myhelper
-myhibbin
-myleran
-mylicon
-mylotarg
-myobloc
-myoflex
-myorisan
-myqorzo
-myrbetriq
+mydayis	brand
+mydcombi	brand
+mydfrin	brand
+mydriacyl	brand
+myfembree	brand
+myfortic	brand
+myhelper	brand
+myhibbin	brand
+myleran	brand
+mylicon	brand
+mylotarg	brand
+myobloc	brand
+myoflex	brand
+myorisan	brand
+myqorzo	brand
+myrbetriq	brand
 myricetin
 myristamine
 myristate
@@ -5208,9 +5208,9 @@ myristoleate
 myristoyl
 myristyl
 myrtecaine
-mysoline
-mytesi
-myxredlin
+mysoline	brand
+mytesi	brand
+myxredlin	brand
 nabilone
 nabumetone
 nadofaragene
@@ -5219,77 +5219,77 @@ nadoxolol
 nadroparin
 nafarelin
 nafcillin
-nafrinse
+nafrinse	brand
 nafronyl
 naftazone
 naftifine
-naftin
-naglazyme
+naftin	brand
+naglazyme	brand
 nalbuphine
 naldemedine
-nalfon
+nalfon	brand
 nalidixate
 nalmefene
-nalocet
+nalocet	brand
 naloxegol
 naloxone
 naltrexone
-namenda
-namzaric
+namenda	brand
+namzaric	brand
 nandrolone
 naphazoline
 naphthalene
 naphthenate
 naphthoquine
-naprelan
-naprosyn
+naprelan	brand
+naprosyn	brand
 naproxen
 narasin
 naratriptan
-narcan
-nardil
+narcan	brand
+nardil	brand
 nargenicin
 naringenin
-naropin
+naropin	brand
 narsoplimab
-nasacort
-nasadrops
-nasalcrom
-nascobal
+nasacort	brand
+nasadrops	brand
+nasalcrom	brand
+nascobal	brand
 nashipati
-nasonex
-nasop
-natacyn
+nasonex	brand
+nasop	brand
+natacyn	brand
 natalizumab
 natamycin
 nateglinide
-natesto
-natpara
-natroba
+natesto	brand
+natpara	brand
+natroba	brand
 nattokinase
-navelbine
+navelbine	brand
 navepegritide
-navitrux
-naxcel
+navitrux	brand
+naxcel	brand
 naxitamab
-nayzilam
+nayzilam	brand
 neatsfoot
 nebivolol
-nebupent
-nebusal
+nebupent	brand
+nebusal	brand
 necitumumab
 nedocromil
 nedosiran
 nefazodone
 nefopam
-negasunt
+negasunt	brand
 neisseria
 neladalkib
 nelarabine
 nelfinavir
-nelkarmi
-nemex
-nemluvio
+nelkarmi	brand
+nemex	brand
+nemluvio	brand
 nemolizumab
 neodecanoate
 neodymium
@@ -5297,79 +5297,79 @@ neohesperidin
 neomycin
 neopentanoate
 neopentyl
-neoprofen
-neoral
+neoprofen	brand
+neoral	brand
 neosetophoma
 neostigmine
 neotame
-neovet
+neovet	brand
 nepafenac
 neparvovec
 neral
 nerandomilast
 neratinib
 nereocystis
-nereus
-nerlynx
+nereus	brand
+nerlynx	brand
 nerol
 nerolidol
 neryl
-nesacaine
-nesina
+nesacaine	brand
+nesina	brand
 nesiritide
 netarsudil
 netilmicin
 netupitant
-neuac
-neulasta
-neumega
-neupogen
-neupro
-neurontin
+neuac	brand
+neulasta	brand
+neumega	brand
+neupogen	brand
+neupro	brand
+neurontin	brand
 neurotensin
 neurotrophin
-neutracare
-neutragard
-neutramaxx
-neutraphor
-nevanac
+neutracare	brand
+neutragard	brand
+neutramaxx	brand
+neutraphor	brand
+nevanac	brand
 nevirapine
-nexafed
-nexavar
-nexavir
-nexgard
-nexha
-nexiclon
-nexium
-nexletol
-nexlizet
-nexobrid
-nexplanon
-nexterone
-nexviazyme
-ngenla
+nexafed	brand
+nexavar	brand
+nexavir	brand
+nexgard	brand
+nexha	brand
+nexiclon	brand
+nexium	brand
+nexletol	brand
+nexlizet	brand
+nexobrid	brand
+nexplanon	brand
+nexterone	brand
+nexviazyme	brand
+ngenla	brand
 niacinamide
-niacor
+niacor	brand
 nialamide
 niaprazine
-niaspan
+niaspan	brand
 nicarbazin
 nicardipine
-nicazel
-nicduic
+nicazel	brand
+nicduic	brand
 nicergoline
 niclosamide
 nicoboxil
 nicofuranose
-nicomide
+nicomide	brand
 nicorandil
-nicorelief
-nicorette
+nicorelief	brand
+nicorette	brand
 nicotinamide
 nicotinate
 nicotinuric
 nicotinyl
-nicotrol
+nicotrol	brand
 nidulans
 nifedipine
 niflumic
@@ -5380,24 +5380,24 @@ nifurtimox
 nifurzide
 nigrescens
 nikethamide
-nikita
-niktimvo
-nilandron
+nikita	brand
+niktimvo	brand
+nilandron	brand
 nilotinib
 nilutamide
 nilvadipine
-nimbex
+nimbex	brand
 nimesulide
 nimodipine
 nimorazole
-nimotop
-ninjacof
-ninlaro
+nimotop	brand
+ninjacof	brand
+ninlaro	brand
 nintedanib
-nioxin
-nipent
+nioxin	brand
+nipent	brand
 nipocalimab
-nipride
+nipride	brand
 niraparib
 nirmatrelvir
 nirogacestat
@@ -5414,25 +5414,25 @@ nitrocellulose
 nitrofurantoin
 nitrofurazone
 nitroglycerin
-nitrolingual
+nitrolingual	brand
 nitromersol
-nitromist
+nitromist	brand
 nitroprusside
-nitrostat
+nitrostat	brand
 nitroxoline
-nityr
-nivestym
+nityr	brand
+nivestym	brand
 nivolumab
-nixiflor
+nixiflor	brand
 nizatidine
-nizoral
-nocdurna
-nocita
-noctiva
-nocto
+nizoral	brand
+nocdurna	brand
+nocita	brand
+noctiva	brand
+nocto	brand
 nolinium
-nolvadent
-nolvasan
+nolvadent	brand
+nolvasan	brand
 nomegestrol
 nomifensine
 nonanal
@@ -5440,107 +5440,107 @@ nonanoate
 nonathymulin
 nonivamide
 nonylphenol
-norco
+norco	brand
 nordazepam
-norditropin
+norditropin	brand
 norelgestromin
 norepinephrine
 norethandrolone
 norethindrone
 norethynodrel
 norfenefrine
-norfenicol
+norfenicol	brand
 norfloxacin
 norflurane
-norgesic
+norgesic	brand
 norgestimate
 norgestrel
 norgestrienone
-norisc
-noritate
-norliqva
+norisc	brand
+noritate	brand
+norliqva	brand
 normethadone
-normlshield
-norocillin
-noromectin
-noromycin
-norpace
-norpramin
-nortemp
-northera
+normlshield	brand
+norocillin	brand
+noromectin	brand
+noromycin	brand
+norpace	brand
+norpramin	brand
+nortemp	brand
+northera	brand
 nortriptyline
-norvasc
-norvir
+norvasc	brand
+norvir	brand
 norwalk
 noscapine
 nosodes
-nostrilla
-nouress
-nourianz
-novacort
-novarel
+nostrilla	brand
+nouress	brand
+nourianz	brand
+novacort	brand
+novarel	brand
 novobiocin
-novoeight
-novolin
-novolog
-novoseven
-novox
-noxafil
-noxivent
+novoeight	brand
+novolin	brand
+novolog	brand
+novoseven	brand
+novox	brand
+noxafil	brand
+noxivent	brand
 noxythiolin
-nplate
-nubeqa
-nucala
+nplate	brand
+nubeqa	brand
+nucala	brand
 nuciferine
-nucort
-nucynta
-nuedexta
-nuflor
-nufymco
-nulev
-nulibry
-nulojix
-numbrino
-numelvi
-numfast
-numotizine
-numstat
-nupercainal
-nuplazid
-nurtec
+nucort	brand
+nucynta	brand
+nuedexta	brand
+nuflor	brand
+nufymco	brand
+nulev	brand
+nulibry	brand
+nulojix	brand
+numbrino	brand
+numelvi	brand
+numfast	brand
+numotizine	brand
+numstat	brand
+nupercainal	brand
+nuplazid	brand
+nurtec	brand
 nusinersen
-nutralox
-nutraplus
-nutrilipid
-nutrilyte
-nutropin
-nuvaring
-nuvessa
-nuvigil
-nuwiq
-nuzolvence
-nuzyra
-nyamyc
-nydamax
+nutralox	brand
+nutraplus	brand
+nutrilipid	brand
+nutrilyte	brand
+nutropin	brand
+nuvaring	brand
+nuvessa	brand
+nuvigil	brand
+nuwiq	brand
+nuzolvence	brand
+nuzyra	brand
+nyamyc	brand
+nydamax	brand
 nylidrin
-nymalize
-nypozi
+nymalize	brand
+nypozi	brand
 nystatin
-nystop
+nystop	brand
 nystose
-nytol
-nyvepria
+nytol	brand
+nyvepria	brand
 obecabtagene
 obeticholic
 obidoxime
 obiltoxaximab
 obinutuzumab
-obizur
-obredon
-ocaliva
+obizur	brand
+obredon	brand
+ocaliva	brand
 oclacitinib
 ocrelizumab
-ocrevus
+ocrevus	brand
 ocriplasmin
 octaacetate
 octacosanoate
@@ -5548,7 +5548,7 @@ octadecane
 octadecene
 octadecenedioate
 octadecyl
-octagam
+octagam	brand
 octanediol
 octanoate
 octanoic
@@ -5568,26 +5568,26 @@ octyldodecyl
 octylonium
 octylphenoxyethanol
 octyltriethoxysilane
-ocufen
-ocuflox
-ocufresh
-ocuvite
-odactra
-odefsey
+ocufen	brand
+ocuflox	brand
+ocufresh	brand
+ocuvite	brand
+odactra	brand
+odefsey	brand
 oderparepvec
 odesivimab
 odevixibat
-odomzo
+odomzo	brand
 ofatumumab
 officinale
 ofloxacin
 oftasceine
-ogivri
-ogsiveo
-ohtuvayre
-ojemda
-ojjaara
-okebo
+ogivri	brand
+ogsiveo	brand
+ohtuvayre	brand
+ojemda	brand
+ojjaara	brand
+okebo	brand
 olaflur
 olamine
 olanzapine
@@ -5610,94 +5610,94 @@ oligoglucoside
 oligomer
 oligopeptide
 oligosaccharide
-olinvyk
+olinvyk	brand
 olipudase
 olivate
 olmesartan
 olodaterol
 olopatadine
-olpruva
+olpruva	brand
 olsalazine
-olumiant
+olumiant	brand
 olutasidenib
 omacetaxine
 omadacycline
 omalizumab
 omaveloxolone
 ombitasvir
-omcazio
-omegaven
+omcazio	brand
+omegaven	brand
 omeprazole
 omidenepag
-omidria
+omidria	brand
 omidubicel
-omlonti
-omlyclo
-omnaris
-omnitrope
+omlonti	brand
+omlyclo	brand
+omnaris	brand
+omnitrope	brand
 omoconazole
-omvoh
-onapgo
+omvoh	brand
+onapgo	brand
 onasemnogene
-oncaspar
+oncaspar	brand
 ondansetron
-onexton
-ongentys
-onglyza
-onivyde
+onexton	brand
+ongentys	brand
+onglyza	brand
+onivyde	brand
 onopordum
-onpattro
-onsior
-onswik
-ontralfy
-ontruzant
-onureg
-onyda
-onzetra
-opdivo
-opdualag
-opfolda
+onpattro	brand
+onsior	brand
+onswik	brand
+ontralfy	brand
+ontruzant	brand
+onureg	brand
+onyda	brand
+onzetra	brand
+opdivo	brand
+opdualag	brand
+opfolda	brand
 opicapone
 opipramol
-opipza
+opipza	brand
 oprelvekin
-opsumit
-opsynvi
-opticlear
-optigene
-optimmune
-opuviz
-opvee
-opzelura
-orabase
-orabloc
-oracea
-oracit
-orajel
+opsumit	brand
+opsynvi	brand
+opticlear	brand
+optigene	brand
+optimmune	brand
+opuviz	brand
+opvee	brand
+opzelura	brand
+orabase	brand
+orabloc	brand
+oracea	brand
+oracit	brand
+orajel	brand
 oralis
-oralone
-orapred
-oraqix
-oraverse
-oravig
-orazinc
-orbactiv
-orbax
+oralone	brand
+orapred	brand
+oraqix	brand
+oraverse	brand
+oravig	brand
+orazinc	brand
+orbactiv	brand
+orbax	brand
 orbifloxacin
 oregano
-orencia
-orenitram
-orfadin
+orencia	brand
+orenitram	brand
+orfadin	brand
 orforglipron
 orgotein
-orgovyx
-orilissa
+orgovyx	brand
+orilissa	brand
 oritavancin
-orkambi
-orladeyo
+orkambi	brand
+orladeyo	brand
 orlistat
-orlynvah
-ormalvi
+orlynvah	brand
+ormalvi	brand
 ormetoprim
 ornidazole
 ornipressin
@@ -5705,55 +5705,55 @@ ornithine
 orotate
 orotic
 orphenadrine
-orphengesic
-orserdu
+orphengesic	brand
+orserdu	brand
 orthoclase
 orthocresol
 orthosilicate
 orthosilicic
-orthovisc
-ortikos
-orudis
+orthovisc	brand
+ortikos	brand
+orudis	brand
 oryzanol
-orzeyful
-oscimin
-oscion
+orzeyful	brand
+oscimin	brand
+oscion	brand
 oseltamivir
-oseni
-osenvelt
+oseni	brand
+osenvelt	brand
 osilodrostat
 osimertinib
-osmitrol
-osmoflex
-osmolex
+osmitrol	brand
+osmoflex	brand
+osmolex	brand
 ospemifene
-osphena
-ospomyv
+osphena	brand
+ospomyv	brand
 osthol
-osticoxib
-ostifen
-ostilox
-ostimax
-ostirobe
-osurnia
-osvyrti
-otarmeni
+osticoxib	brand
+ostifen	brand
+ostilox	brand
+ostimax	brand
+ostirobe	brand
+osurnia	brand
+osvyrti	brand
+otarmeni	brand
 oteseconazole
-otezla
-otodine
-otomax
-otovel
-otrexup
-otulfi
-ovace
-ovacyst
-ovadine
+otezla	brand
+otodine	brand
+otomax	brand
+otovel	brand
+otrexup	brand
+otulfi	brand
+ovace	brand
+ovacyst	brand
+ovadine	brand
 ovalbumin
-ovamed
+ovamed	brand
 ovemotide
 oveporexton
-ovide
-ovidrel
+ovide	brand
+ovidrel	brand
 oxaceprol
 oxacillin
 oxalacetate
@@ -5765,14 +5765,14 @@ oxandrolone
 oxantel
 oxaprozin
 oxatomide
-oxaydo
+oxaydo	brand
 oxazepam
-oxbryta
+oxbryta	brand
 oxcarbazepine
-oxderys
+oxderys	brand
 oxeladin
 oxerutins
-oxervate
+oxervate	brand
 oxetorone
 oxfendazole
 oxibendazole
@@ -5780,9 +5780,9 @@ oxiconazole
 oxidronate
 oxilofrine
 oxiracetam
-oxistat
+oxistat	brand
 oxitropium
-oxlumo
+oxlumo	brand
 oxoacetate
 oxogestone
 oxoglurate
@@ -5790,16 +5790,16 @@ oxolamine
 oxolinic
 oxothiazolidine
 oxprenolol
-oxtellar
+oxtellar	brand
 oxtriphylline
 oxybate
 oxybenzone
 oxybutynin
 oxychloride
 oxychlorosene
-oxycide
+oxycide	brand
 oxycodone
-oxycontin
+oxycontin	brand
 oxyfedrine
 oxyhydroxide
 oxymetazoline
@@ -5816,24 +5816,24 @@ oxypolygelatine
 oxyquinoline
 oxyquinolone
 oxytetracycline
-oxytrol
+oxytrol	brand
 ozanimod
-ozempic
+ozempic	brand
 ozenoxacin
-oziltus
-ozobax
+oziltus	brand
+ozobax	brand
 ozogamicin
-ozurdex
-pacerone
+ozurdex	brand
+pacerone	brand
 paclitaxel
-pacnex
+pacnex	brand
 pacritinib
-padcev
+padcev	brand
 padimate
 pafolacianine
 pafuramidine
 palbociclib
-palforzia
+palforzia	brand
 palifermin
 paliperidone
 palivizumab
@@ -5849,91 +5849,91 @@ palmitostearate
 palmitoyl
 palonosetron
 palovarotene
-palsonify
+palsonify	brand
 paltusotine
-palynziq
+palynziq	brand
 pamabrom
-pamelor
+pamelor	brand
 pamidronate
-pamine
-panacur
-panadol
-panakare
+pamine	brand
+panacur	brand
+panadol	brand
+panakare	brand
 panaxynol
 pancreatin
-pancreaze
-pancreplus
+pancreaze	brand
+pancreplus	brand
 pancuronium
-pandel
+pandel	brand
 pangamate
-panhematin
+panhematin	brand
 panitumumab
 panobinostat
-panoquell
-panretin
+panoquell	brand
+panretin	brand
 pantethine
 panthenol
 pantolactone
 pantoprazole
 pantothenate
 pantothenic
-panzyga
+panzyga	brand
 papaveretum
 papaverine
 papillomavirus
-papzimeos
+papzimeos	brand
 paracasei
 parachlorophenol
-paragard
+paragard	brand
 paraldehyde
 paramethadione
 paramethasone
 paraoxon
-paraplatin
+paraplatin	brand
 parapsilosis
 parasorbate
 parathyroid
 parecoxib
 paregoric
-paremyd
+paremyd	brand
 pareptide
 parethoxycaine
 pargyline
 paricalcitol
 pariglasgene
 paritaprevir
-parlodel
+parlodel	brand
 parnaparin
-parnate
-paroex
+parnate	brand
+paroex	brand
 paromomycin
 paroxetine
 paroxypropione
-parsabiv
+parsabiv	brand
 parthenolide
 parvec
 parvum
-pasatru
+pasatru	brand
 pasireotide
 pasteurella
 pasudotox
-pataday
+pataday	brand
 patiromer
 patisiran
-pavblu
-paxil
+pavblu	brand
+paxil	brand
 pazopanib
 pectinesterase
-pediaclear
-pediapred
-pediarix
-pedmark
-pedvaxhib
+pediaclear	brand
+pediapred	brand
+pediarix	brand
+pedmark	brand
+pedvaxhib	brand
 pefloxacin
 pegademase
 pegaptanib
 pegaspargase
-pegasys
+pegasys	brand
 pegbovigrastim
 pegcetacoplan
 pegfilgrastim
@@ -5947,17 +5947,17 @@ pegvaliase
 pegvisomant
 pegzilarginase
 pelargonate
-pellix
-pemazyre
+pellix	brand
+pemazyre	brand
 pembrolizumab
 pemetrexed
-pemfexy
-pemgarda
+pemfexy	brand
+pemgarda	brand
 pemigatinib
 pemirolast
 pemivibart
 pemoline
-penbraya
+penbraya	brand
 penbutolol
 penciclovir
 penconazole
@@ -5967,26 +5967,26 @@ penicillamine
 penicillin
 penicillium
 penicilloyl
-penmenvy
-pennsaid
+penmenvy	brand
+pennsaid	brand
 pennyroyal
 penoxsulam
 penpulimab
 pentaacetate
-pentacel
+pentacel	brand
 pentadecalactone
 pentadecanoic
 pentaerythritol
 pentaerythrityl
 pentafluoropropane
 pentagastrin
-pentam
+pentam	brand
 pentamethylindanone
 pentamidine
 pentanedione
 pentaoleate
 pentaricinoleate
-pentasa
+pentasa	brand
 pentasodium
 pentastarch
 pentastearate
@@ -6002,7 +6002,7 @@ pentoxifylline
 pentylamine
 pentylenetetrazole
 peoniflorin
-pepcid
+pepcid	brand
 peppermint
 peptones
 peptostreptococcus
@@ -6013,62 +6013,62 @@ perazine
 perborate
 percarbonate
 perchlorate
-percocet
+percocet	brand
 perflenapent
 perflexane
 perflunafene
 perfluorohexyloctane
 perfluorooctyl
 perflutren
-perforomist
+perforomist	brand
 perfringens
 pergolide
 perhexiline
 periciazine
-peridex
-perigiene
-periguard
+peridex	brand
+perigiene	brand
+periguard	brand
 perillaldehyde
 perindopril
 perindoprilat
-periochip
-periogard
-periogel
-periostat
-perjeta
+periochip	brand
+periogard	brand
+periogel	brand
+periostat	brand
+perjeta	brand
 permanganate
 permethrin
 peroxidase
 peroxydicarbonate
 perphenazine
-perseris
+perseris	brand
 persicinum
 persimmon
 pertussis
 pertuzumab
-pertzye
+pertzye	brand
 pestis
 petasites
-petrem
+petrem	brand
 petrolatum
 petroleum
 pexidartinib
-pfizerpen
+pfizerpen	brand
 phagocytophilum
 phalloides
-pharbetol
-phazyme
-pheburane
+pharbetol	brand
+phazyme	brand
+pheburane	brand
 phellodendrine
 phenacemide
 phenacetin
-phenadoz
+phenadoz	brand
 phenazocine
 phenazopyridine
 phendimetrazine
-pheneen
+pheneen	brand
 phenelzine
-phenergan
+phenergan	brand
 phenethicillin
 phenethyl
 phenethylamine
@@ -6079,7 +6079,7 @@ phenindione
 pheniramine
 phenmetrazine
 phenobarbital
-phenohytro
+phenohytro	brand
 phenolate
 phenolphthalein
 phenolsulfonate
@@ -6108,16 +6108,16 @@ phenylisothiocyanate
 phenyllactate
 phenylmercuric
 phenylmercury
-phenylpro
+phenylpro	brand
 phenylpropanol
 phenylpropanolamine
 phenylsilanetriol
 phenyltoloxamine
-phenytek
+phenytek	brand
 phenytoin
-phesgo
-phexx
-phexxi
+phesgo	brand
+phexx	brand
+phexxi	brand
 phlei
 phloretin
 phlorhizin
@@ -6125,9 +6125,9 @@ phloroglucinol
 pholcodine
 pholedrine
 phormidium
-phoslo
-phoslyra
-phosphasal
+phoslo	brand
+phoslyra	brand
+phosphasal	brand
 phosphate
 phosphatidylserine
 phosphide
@@ -6140,18 +6140,18 @@ phosphoramidic
 phosphoric
 phosphorus
 phosphorylcholine
-photofrin
-photrexa
+photofrin	brand
+photrexa	brand
 phthalate
-phyrago
-physiolyte
-physiosol
+phyrago	brand
+physiolyte	brand
+physiosol	brand
 physostigmine
 phytosphingosine
 phytosterol
 phytosterols
 phytosteryl
-piasky
+piasky	brand
 pibrentasvir
 picaridin
 picolinate
@@ -6160,11 +6160,11 @@ picosulfurate
 picrotoxin
 pidolate
 pidotimod
-pifeltro
+pifeltro	brand
 piflufolastat
 piketoprofen
-pileran
-pilocar
+pileran	brand
+pilocar	brand
 pilocarpine
 pimagedine
 pimavanserin
@@ -6172,7 +6172,7 @@ pimeclone
 pimecrolimus
 pimethixene
 pimicotinib
-pimjetmi
+pimjetmi	brand
 pimobendan
 pimozide
 pinacidil
@@ -6197,7 +6197,7 @@ pipobroman
 pipothiazine
 pipoxolan
 piprozoline
-piqray
+piqray	brand
 piracetam
 pirarubicin
 pirbuterol
@@ -6209,49 +6209,49 @@ piribedil
 piridocaine
 pirinitramide
 pirlimycin
-pirnuo
+pirnuo	brand
 piroctone
 piroxicam
 pirtobrutinib
 pistachio
 pitavastatin
-pitocin
+pitocin	brand
 pitolisant
 pivampicillin
 pivekimab
 pivoxil
-pivya
+pivya	brand
 pizotyline
 planetree
 plantarum
-plaquenil
+plaquenil	brand
 plasacryl
-plasbumin
-plasmanate
+plasbumin	brand
+plasmanate	brand
 plasmin
 plasminogen
 plasmodium
 platensis
-plavix
+plavix	brand
 plazomicin
 plecanatide
-plegridy
-plenamine
+plegridy	brand
+plenamine	brand
 plerixafor
-plexion
-pliaglis
+plexion	brand
+pliaglis	brand
 plicamycin
 plozasiran
-pluset
+pluset	brand
 plutonium
-pluvicto
+pluvicto	brand
 pneumoniae
 pneumophila
-podocon
+podocon	brand
 podofilox
 podophyllin
 podophyllum
-pokonza
+pokonza	brand
 polacrilin
 polacrillin
 polaprezinc
@@ -6269,9 +6269,9 @@ polignate
 polihexanide
 poliovirus
 polistirex
-polivy
+polivy	brand
 polixetonium
-polocaine
+polocaine	brand
 poloxalene
 poloxamer
 poloxamine
@@ -6279,14 +6279,14 @@ polyacrylate
 polyaminopropyl
 polybutester
 polycarbophil
-polycin
+polycin	brand
 polydatin
 polydextrose
 polyestradiol
 polyethylene
 polyethylenes
 polyfermenticus
-polyflex
+polyflex	brand
 polygalacturonate
 polygalic
 polygeline
@@ -6303,7 +6303,7 @@ polyricinoleate
 polysaccharide
 polysorbate
 polysorbates
-polysporin
+polysporin	brand
 polystyrene
 polysulfate
 polysulfated
@@ -6311,31 +6311,31 @@ polysulfide
 polythiazide
 polyvinyl
 pomalidomide
-pomalyst
-pombiliti
+pomalyst	brand
+pombiliti	brand
 pomegranate
 pomiferin
 ponatinib
 ponazuril
 ponesimod
 pongamol
-pontocaine
-ponvory
+pontocaine	brand
+ponvory	brand
 poractant
-portrazza
+portrazza	brand
 posaconazole
-posatex
-posfrea
-posimir
-potaba
+posatex	brand
+posfrea	brand
+posimir	brand
+potaba	brand
 potassium
-poteligeo
+poteligeo	brand
 povacrylex
 povidone
 pozelimab
 practolol
-pradalex
-pradaxa
+pradalex	brand
+pradaxa	brand
 prademagene
 pradofloxacin
 prajmaline
@@ -6343,147 +6343,147 @@ pralatrexate
 pralidoxime
 pralmorelin
 pralsetinib
-praluent
+praluent	brand
 pramipexole
 pramiverine
 pramlintide
-pramosone
+pramosone	brand
 pramoxine
 pranobex
-prascend
+prascend	brand
 praseodymium
 prasterone
 prasugrel
-pravachol
+pravachol	brand
 pravastatin
-praxbind
+praxbind	brand
 prazepam
-prazimectin
+prazimectin	brand
 praziquantel
 prazosin
-precedex
-precose
+precedex	brand
+precose	brand
 precyclemone
 prednazoline
 prednicarbate
 prednimustine
 prednisolone
 prednisone
-prednistab
+prednistab	brand
 prednylidene
 pregabalin
 pregnenolone
-pregnitude
-pregnyl
-prehevbrio
-prelief
-premarin
-premasol
+pregnitude	brand
+pregnyl	brand
+prehevbrio	brand
+prelief	brand
+premarin	brand
+premasol	brand
 prenylamine
-preop
+preop	brand
 preparation
-prepidil
-preservision
-prestalia
+prepidil	brand
+preservision	brand
+prestalia	brand
 pretomanid
-pretz
-prevacid
-prevalite
-prevantics
-prevduo
-preventeza
-previcox
-prevident
+pretz	brand
+prevacid	brand
+prevalite	brand
+prevantics	brand
+prevduo	brand
+preventeza	brand
+previcox	brand
+prevident	brand
 prevotella
-prevymis
+prevymis	brand
 prezatide
-prezcobix
-prezista
-prialt
-pributazone
+prezcobix	brand
+prezista	brand
+prialt	brand
+pributazone	brand
 pridinol
 prifinium
-priftin
+priftin	brand
 prilocaine
-prilosec
-primacur
+prilosec	brand
+primacur	brand
 primaquine
-primaxin
-primeguard
+primaxin	brand
+primeguard	brand
 primidone
-primlev
-primsol
+primlev	brand
+primsol	brand
 primycin
-prinivil
-priorix
+prinivil	brand
+priorix	brand
 pristinamycin
-pristiq
-pritox
-privermectin
-privigen
-privine
-proair
-probanthine
+pristiq	brand
+pritox	brand
+privermectin	brand
+privigen	brand
+privine	brand
+proair	brand
+probanthine	brand
 probenecid
 probucol
 procainamide
 procarbazine
-procardia
+procardia	brand
 procaterol
-procentra
+procentra	brand
 prochlorperazine
-proclearz
-procrit
-proctocort
-proctofoam
-proctosol
+proclearz	brand
+procrit	brand
+proctocort	brand
+proctofoam	brand
+proctosol	brand
 procyanidin
 procyanidolic
 procyclidine
-procysbi
+procysbi	brand
 profenamine
-profender
-proferrin
-profilnine
+profender	brand
+proferrin	brand
+profilnine	brand
 proflavine
 profluralin
 progabide
 progesterone
 proglumetacin
 proglumide
-proglycem
-prograf
+proglycem	brand
+prograf	brand
 proguanil
-proheart
-proin
+proheart	brand
+proin	brand
 prolactin
-prolastin
-prolaxa
-prolensa
-proleukin
-prolia
+prolastin	brand
+prolaxa	brand
+prolensa	brand
+proleukin	brand
+prolia	brand
 prolinal
 prolinamidoethyl
 prolinate
 prolintane
-promace
-promacta
+promace	brand
+promacta	brand
 promazine
-promectin
+promectin	brand
 promegestone
 promestriene
 promethazine
-promethegan
-prometrium
-promolaxin
+promethegan	brand
+prometrium	brand
+promolaxin	brand
 propafenone
 propamidine
 propanediol
 propanidid
 propantheline
 proparacaine
-propecia
-propel
+propecia	brand
+propel	brand
 propentofylline
 propicillin
 propinox
@@ -6495,14 +6495,14 @@ propionate
 propionibacterium
 propionic
 propiverine
-propoflo
+propoflo	brand
 propofol
-propovan
-propoven
+propovan	brand
+propoven	brand
 propoxur
 propoxyphene
 propranolol
-proprinal
+proprinal	brand
 propylene
 propylheptyl
 propylhexedrine
@@ -6512,11 +6512,11 @@ propylresorcinol
 propylthiouracil
 propyperone
 propyphenazone
-proquad
+proquad	brand
 proquazone
-proscar
+proscar	brand
 proscillaridin
-prosol
+prosol	brand
 protamines
 protamone
 proteoglycan
@@ -6524,51 +6524,51 @@ prothionamide
 prothipendyl
 prothrombin
 protocatechualdehyde
-protonix
-protopam
+protonix	brand
+protopam	brand
 protriptyline
-provayblue
-provenge
-proventil
-provera
-provigil
-provisc
+provayblue	brand
+provenge	brand
+proventil	brand
+provera	brand
+provigil	brand
+provisc	brand
 prowazekii
 proxibarbal
 proxigermanium
 proximadiol
 proxyphylline
-prozac
-prozinc
+prozac	brand
+prozinc	brand
 prucalopride
-prudoxin
+prudoxin	brand
 pseudoephedrine
 pseudoisocytidine
 pseudomonas
-psorcon
-psoriasin
+psorcon	brand
+psoriasin	brand
 pullulan
-pulmicort
-pulmosal
-pulmozyme
+pulmicort	brand
+pulmosal	brand
+pulmozyme	brand
 pummelo
-purelax
-purixan
-purklenz
-puroxcin
+purelax	brand
+purixan	brand
+purklenz	brand
+puroxcin	brand
 purpureus
-pylera
+pylera	brand
 pylori
 pyogenes
-pyquvi
-pyramax
+pyquvi	brand
+pyramax	brand
 pyrantel
 pyrazinamide
 pyrazon
 pyrethrins
 pyrethrum
 pyridinolcarbamate
-pyridium
+pyridium	brand
 pyridostigmine
 pyridoxal
 pyridoxine
@@ -6585,39 +6585,39 @@ pyrophosphate
 pyrophyllite
 pyrrolidine
 pyrrolidone
-pyrukynd
+pyrukynd	brand
 pyruvaldehyde
 pyrvinium
-pyzchiva
-qalsody
-qamzova
-qbrelis
-qbrexza
-qdolo
-qelbree
-qfitlia
-qinlock
-qivigy
-qlonilik
-qlosi
-qmiiz
-qnasl
-qsymia
-qtern
-quadracel
-quadramet
+pyzchiva	brand
+qalsody	brand
+qamzova	brand
+qbrelis	brand
+qbrexza	brand
+qdolo	brand
+qelbree	brand
+qfitlia	brand
+qinlock	brand
+qivigy	brand
+qlonilik	brand
+qlosi	brand
+qmiiz	brand
+qnasl	brand
+qsymia	brand
+qtern	brand
+quadracel	brand
+quadramet	brand
 quadrosilan
-qualaquin
+qualaquin	brand
 quazepam
-qudexy
-quelicin
-quellaxcin
-quellin
+qudexy	brand
+quelicin	brand
+quellaxcin	brand
+quellin	brand
 quercetin
-questran
+questran	brand
 quetiapine
-quillichew
-quillivant
+quillichew	brand
+quillivant	brand
 quinacrine
 quinagolide
 quinapril
@@ -6628,33 +6628,33 @@ quinethazone
 quinfamide
 quinhydrone
 quinidine
-quinja
+quinja	brand
 quinoline
 quintana
 quinupramine
 quinupristin
-quinzyme
-quiofic
+quinzyme	brand
+quiofic	brand
 quizartinib
-qulipta
-qutenza
-quviviq
-quzyttir
+qulipta	brand
+qutenza	brand
+quviviq	brand
+quzyttir	brand
 rabacfosadine
-rabavert
+rabavert	brand
 rabeprazole
 racecadotril
 racementhol
 racemethionine
 racepinephrine
 ractopamine
-radiaguard
-radicava
-radiogardase
+radiaguard	brand
+radicava	brand
+radiogardase	brand
 raffinose
-ragwitek
-raldesy
-ralgro
+ragwitek	brand
+raldesy	brand
+ralgro	brand
 raloxifene
 raltegravir
 raltitrexed
@@ -6662,178 +6662,178 @@ ramelteon
 ramipril
 ramiprilat
 ramucirumab
-ranexa
+ranexa	brand
 ranibizumab
 ranitidine
 ranolazine
 rapacuronium
-rapaflo
-rapamune
+rapaflo	brand
+rapamune	brand
 rapeseedamide
-rapiblyk
-rapivab
-raplixa
+rapiblyk	brand
+rapivab	brand
+raplixa	brand
 rasagiline
 rasburicase
-rasonque
+rasonque	brand
 raspberry
-rasuvo
+rasuvo	brand
 rauwolfia
-ravicti
+ravicti	brand
 ravulizumab
 raxibacumab
-rayaldee
-rayasal
-rayos
+rayaldee	brand
+rayasal	brand
+rayos	brand
 razoxane
-readybath
+readybath	brand
 rebaudioside
-rebif
-rebinyn
+rebif	brand
+rebinyn	brand
 rebisufligene
-reblozyl
+reblozyl	brand
 reboxetine
-rebyota
-recarbrio
-reclast
+rebyota	brand
+recarbrio	brand
+reclast	brand
 recombinant
-recombinate
-recombivax
-recorlev
-recothrom
-recticare
-rectiv
-redemplo
-rederox
-reditrex
+recombinate	brand
+recombivax	brand
+recorlev	brand
+recothrom	brand
+recticare	brand
+rectiv	brand
+redemplo	brand
+rederox	brand
+reditrex	brand
 reductic
-redutemp
-refenesen
-refissa
+redutemp	brand
+refenesen	brand
+refissa	brand
 regadenoson
-regenecare
-regiocit
-reglan
-regonol
+regenecare	brand
+regiocit	brand
+reglan	brand
+regonol	brand
 regorafenib
-regoxidine
-regranex
+regoxidine	brand
+regranex	brand
 regrelor
-reguloid
-reguzol
+reguloid	brand
+reguzol	brand
 reinhardtii
 relacorilant
-relador
-relafen
-relagard
-relagesic
+relador	brand
+relafen	brand
+relagard	brand
+relagesic	brand
 relatlimab
 relebactam
-relenza
-releuko
-relexxii
-relgaabi
-relistor
-relovox
-relpax
-reltone
+relenza	brand
+releuko	brand
+relexxii	brand
+relgaabi	brand
+relistor	brand
+relovox	brand
+relpax	brand
+reltone	brand
 relugolix
-relyvrio
+relyvrio	brand
 remdesivir
-remeron
+remeron	brand
 remibrutinib
-remicade
+remicade	brand
 remifentanil
 remimazolam
-remodulin
+remodulin	brand
 remoxipride
-renacidin
-renagel
-renakare
-renaplus
-renflexis
-renova
-renthyroid
-renvela
+renacidin	brand
+renagel	brand
+renakare	brand
+renaplus	brand
+renflexis	brand
+renova	brand
+renthyroid	brand
+renvela	brand
 repaglinide
-repan
-repatha
+repan	brand
+repatha	brand
 repotrectinib
-reprexain
+reprexain	brand
 reproterol
 resacetophenone
 rescinnamine
 reserpine
-resflor
+resflor	brand
 reslizumab
 resmethrin
 resmetirom
 resorcinol
-respirmycin
-restasis
-restone
-restoril
+respirmycin	brand
+restasis	brand
+restone	brand
+restoril	brand
 resveratrol
-retacrit
+retacrit	brand
 retapamulin
 retatrutide
-retavase
+retavase	brand
 reteplase
-retevmo
-rethymic
+retevmo	brand
+rethymic	brand
 retifanlimab
 retinaldehyde
 retinamide
 retinoate
 retinyl
-retisert
-retrovir
+retisert	brand
+retrovir	brand
 rettgeri
 reuteri
 revakinagene
-revalor
-revatio
-revcovi
+revalor	brand
+revatio	brand
+revcovi	brand
 revefenacin
-revertased
-revia
+revertased	brand
+revia	brand
 reviparin
-revlimid
-revonto
-revtorpyk
-revuforj
+revlimid	brand
+revonto	brand
+revtorpyk	brand
+revuforj	brand
 revumenib
-rextovy
-rexulti
-reyataz
-reyvow
+rextovy	brand
+rexulti	brand
+reyataz	brand
+reyvow	brand
 rezafungin
-rezamid
-rezdiffra
-rezenopy
-rezipres
-rezlidhia
-rezurock
-rezvoglar
-rezzayo
+rezamid	brand
+rezdiffra	brand
+rezenopy	brand
+rezipres	brand
+rezlidhia	brand
+rezurock	brand
+rezvoglar	brand
+rezzayo	brand
 rhamnosus
-rhapsido
-rhinall
-rhinaris
-rhinocort
-rhinomel
+rhapsido	brand
+rhinall	brand
+rhinaris	brand
+rhinocort	brand
+rhinomel	brand
 rhizobian
 rhodamine
-rhofade
-rhogam
-rhophylac
-rhopressa
-rhuli
+rhofade	brand
+rhogam	brand
+rhophylac	brand
+rhopressa	brand
+rhuli	brand
 rhynchophylline
-riabni
-riastap
-ribasphere
-ribatab
+riabni	brand
+riastap	brand
+ribasphere	brand
+ribatab	brand
 ribavirin
 ribociclib
 riboflavin
@@ -6842,132 +6842,132 @@ ribotide
 ricinoleate
 rickettsia
 rickettsii
-ricola
-ridaura
+ricola	brand
+ridaura	brand
 rifabutin
-rifadin
+rifadin	brand
 rifampin
 rifamycin
 rifamycins
 rifapentine
 rifaximin
-rilexine
+rilexine	brand
 rilmenidine
 rilonacept
 rilpivirine
-rilutek
+rilutek	brand
 riluzole
 rilzabrutinib
-rimadyl
+rimadyl	brand
 rimantadine
 rimegepant
 rimexolone
 rimiterol
 rinfabate
-ringl
-rinvoq
+ringl	brand
+rinvoq	brand
 riociguat
-riomet
+riomet	brand
 ripretinib
-risamine
+risamine	brand
 risankizumab
 risdiplam
 risedronate
 risedronic
-risperdal
+risperdal	brand
 risperidone
-ritalin
+ritalin	brand
 ritlecitinib
 ritodrine
 ritonavir
-rituxan
+rituxan	brand
 rituximab
 rivaroxaban
 rivastigmine
-rivfloza
-rixubis
-rizafilm
+rivfloza	brand
+rixubis	brand
+rizafilm	brand
 rizatriptan
-robafen
-robaxin
+robafen	brand
+robaxin	brand
 robenacoxib
 robenidine
-robinul
-rocainol
-rocaltrol
-rocklatan
-roctavian
+robinul	brand
+rocainol	brand
+rocaltrol	brand
+rocklatan	brand
+roctavian	brand
 rocuronium
 rofecoxib
 roflumilast
-rogaine
+rogaine	brand
 rolapitant
 rolitetracycline
-rolvedon
+rolvedon	brand
 romidepsin
 romifidine
 romiplostim
 romosozumab
-rompun
-romvimza
+rompun	brand
+romvimza	brand
 ronidazole
 ropeginterferon
 ropinirole
 ropivacaine
-rosadan
-rosanil
+rosadan	brand
+rosanil	brand
 rosiglitazone
 rosmarinate
 rosmarinyl
 rosoxacin
-rosula
+rosula	brand
 rosuvastatin
-roszet
-rotarix
-rotateq
+roszet	brand
+rotarix	brand
+rotateq	brand
 rotigotine
-rovera
-rowasa
-roweepra
+rovera	brand
+rowasa	brand
+roweepra	brand
 roxaparvovec
 roxarsone
 roxatidine
-roxicodone
+roxicodone	brand
 roxithromycin
-roxybond
+roxybond	brand
 rozanolixizumab
-rozerem
-rozlytrek
+rozerem	brand
+rozlytrek	brand
 ruber
-rubraca
+rubraca	brand
 rucaparib
-ruconest
+ruconest	brand
 rufinamide
-rukobia
+rukobia	brand
 ruscogenin
 rusfertide
 ruthenium
-ruxience
+ruxience	brand
 ruxolitinib
-ryaltris
-ryanodex
-rybelsus
-rybrevant
-ryclora
-rydapt
-rykindo
-rylaze
-ryoncil
-ryplazim
-rystiggo
-rytary
-rytelo
-rythmol
-ryvent
-ryzneuta
-ryzumvi
+ryaltris	brand
+ryanodex	brand
+rybelsus	brand
+rybrevant	brand
+ryclora	brand
+rydapt	brand
+rykindo	brand
+rylaze	brand
+ryoncil	brand
+ryplazim	brand
+rystiggo	brand
+rytary	brand
+rytelo	brand
+rythmol	brand
+ryvent	brand
+ryzneuta	brand
+ryzumvi	brand
 sabinene
-sabril
+sabril	brand
 saccharate
 saccharide
 saccharin
@@ -6979,48 +6979,48 @@ sacubitrilat
 safflower
 safinamide
 sagrada
-saizen
-sajazir
+saizen	brand
+sajazir	brand
 sakuranetin
 sakuranin
-salagen
+salagen	brand
 salcaprozate
-saleto
-salicor
+saleto	brand
+salicor	brand
 salicylamide
 salicylate
 salicylic
 salicyloyl
-salinocaine
+salinocaine	brand
 salinomycin
 salivarius
-salivasure
-saljet
+salivasure	brand
+saljet	brand
 salmeterol
 salsalate
 salsolinol
-saltaire
+saltaire	brand
 salts
-salvax
-salycim
-salyntra
+salvax	brand
+salycim	brand
+salyntra	brand
 samidorphan
-samsca
-sancuso
+samsca	brand
+sancuso	brand
 sandalore
 sandalwood
-sandimmune
-sandostatin
+sandimmune	brand
+sandostatin	brand
 sanguinarine
-santyl
+santyl	brand
 sapanisertib
-saphnelo
-saphris
+saphnelo	brand
+saphris	brand
 sapropterin
 saquinavir
 saralasin
-sarapin
-sarclisa
+sarapin	brand
+sarclisa	brand
 sarcosinate
 sarcosine
 sarecycline
@@ -7031,42 +7031,42 @@ sarsaparilla
 sassafras
 satralizumab
 satraplatin
-savaysa
-savella
+savaysa	brand
+savella	brand
 saxagliptin
-saxenda
-scalacort
-scandonest
-scemblix
-scenesse
-schiff
+saxenda	brand
+scalacort	brand
+scandonest	brand
+scemblix	brand
+scenesse	brand
+schiff	brand
 schizandra
 sclareolide
-sclerosol
+sclerosol	brand
 scoparium
 scopolamine
-scytera
-sdamlo
-sebasorb
+scytera	brand
+sdamlo	brand
+sebasorb	brand
 sebelipase
 sebetralstat
-sebex
-sebobalance
-sebulex
+sebex	brand
+sebobalance	brand
+sebulex	brand
 secnidazole
 secobarbital
-secuado
+secuado	brand
 secukinumab
-sedexodine
+sedexodine	brand
 segesterone
-seglentis
-segluromet
+seglentis	brand
+segluromet	brand
 seladelpar
 selamectin
 selank
-selarid
-selarsdi
-selaspot
+selarid	brand
+selarsdi	brand
+selaspot	brand
 selegiline
 selenious
 selenocysteine
@@ -7074,35 +7074,35 @@ selenomethionine
 selexipag
 selinexor
 selpercatinib
-selrx
+selrx	brand
 selumetinib
-selzentry
+selzentry	brand
 semaglutide
 semax
 semduramicin
-semglee
-semintra
+semglee	brand
+semintra	brand
 semuloparin
-senaklear
-senergy
-senexon
+senaklear	brand
+senergy	brand
+senexon	brand
 sennoside
-senokot
-senosol
-sensipar
-sensorcaine
-senvelgo
-sephience
+senokot	brand
+senosol	brand
+sensipar	brand
+sensorcaine	brand
+senvelgo	brand
+sephience	brand
 sepiapterin
 sepiolite
-septocaine
+septocaine	brand
 seractide
-serevent
+serevent	brand
 sermorelin
-sernivo
-seromycin
-seroquel
-serostim
+sernivo	brand
+seromycin	brand
+seroquel	brand
+serostim	brand
 serotonin
 serratia
 serratiopeptidase
@@ -7119,179 +7119,179 @@ sesquioxide
 setmelanotide
 sevabertinib
 sevelamer
-sevenfact
-sevoflo
+sevenfact	brand
+sevoflo	brand
 sevoflurane
-sevospire
-seysara
-sezaby
+sevospire	brand
+seysara	brand
+sezaby	brand
 sheanut
-shewise
-shingrix
+shewise	brand
+shingrix	brand
 sibeprenlimab
 sibutramine
-signifor
-siklos
-siladryl
+signifor	brand
+siklos	brand
+siladryl	brand
 silanamine
 silandrone
 silanediol
 silanetriol
 silanol
 sildenafil
-silenor
-sileo
+silenor	brand
+sileo	brand
 silicofluoride
 siliconate
 silicones
-siliq
+siliq	brand
 silodosin
 silodrate
-siltussin
+siltussin	brand
 siltuximab
-silvadene
+silvadene	brand
 silybin
 silymarin
 simaldrate
-simbadol
-simbrinza
+simbadol	brand
+simbrinza	brand
 simeprevir
 simethicone
 simetone
-simlandi
-simparica
-simplera
-simplicef
-simponi
-simtriyo
+simlandi	brand
+simparica	brand
+simplera	brand
+simplicef	brand
+simponi	brand
+simtriyo	brand
 simulans
-simulect
+simulect	brand
 simvastatin
 sinapultide
 sincalide
 sinecatechins
-sinemet
-singulair
-sinucleanse
+sinemet	brand
+singulair	brand
+sinucleanse	brand
 sinusitisinum
-sinuva
+sinuva	brand
 siponimod
 sirolimus
-sirturo
+sirturo	brand
 sisomicin
 sitagliptin
-sitavig
+sitavig	brand
 sitocalciferol
 sitosterol
 sitosterols
-sivextro
-skelaxin
-sklice
+sivextro	brand
+skelaxin	brand
+sklice	brand
 skottsbergii
-skyclarys
-skyla
-skyrizi
-skysona
-skytrofa
-sleepinal
-soaanz
+skyclarys	brand
+skyla	brand
+skyrizi	brand
+skysona	brand
+skytrofa	brand
+sleepinal	brand
+soaanz	brand
 sobrerol
-sofdra
+sofdra	brand
 sofosbuvir
 sofpironium
-sogroya
-sohonos
-solarcaine
+sogroya	brand
+sohonos	brand
+solarcaine	brand
 solasulfone
-solensia
+solensia	brand
 solfenacin
 solifenacin
-soliqua
-soliris
+soliqua	brand
+soliris	brand
 solketal
-solodyn
-solosec
-solovecin
+solodyn	brand
+solosec	brand
+solovecin	brand
 solriamfetol
-soltamox
-soluclenz
-soluprep
+soltamox	brand
+soluclenz	brand
+soluprep	brand
 somapacitan
 somatorelin
 somatostatin
 somatrem
 somatrogon
 somatropin
-somatuline
-somavert
+somatuline	brand
+somavert	brand
 sometribove
-sominex
-somnapure
-somnicin
-sonacaine
+sominex	brand
+somnapure	brand
+somnicin	brand
+sonacaine	brand
 sonidegib
 sonnei
 sonrotoclax
-soolantra
+soolantra	brand
 sorafenib
 soravtansine
 sorbitan
 sorbitex
 sorbityl
-sorilux
+sorilux	brand
 sotagliflozin
 sotalol
 sotatercept
 sotorasib
-sotradecol
-sotret
+sotradecol	brand
+sotret	brand
 sotrovimab
-sotyktu
-sotylize
-sovaldi
-sovuna
+sotyktu	brand
+sotylize	brand
+sovaldi	brand
+sovuna	brand
 soyate
 sparfloxacin
 sparsentan
 spearmint
 spectinomycin
-spectogard
-spectracef
-spectramast
+spectogard	brand
+spectracef	brand
+spectramast	brand
 spermaceti
 spermidine
 spesolimab
-spevigo
-spherusol
+spevigo	brand
+spherusol	brand
 sphinganine
 sphingolipids
 spinosad
-spinraza
+spinraza	brand
 spiralis
 spiramycin
 spirapril
-spiriva
+spiriva	brand
 spironolactone
 spirulina
 spongia
-sporanox
-sporimune
-sportscreme
-spravato
-spritam
-sprix
-sprycel
+sporanox	brand
+sporimune	brand
+sportscreme	brand
+spravato	brand
+spritam	brand
+sprix	brand
+sprycel	brand
 squalane
-stalevo
-stamaril
-stangard
+stalevo	brand
+stamaril	brand
+stangard	brand
 stanozolol
-staphaseptic
+staphaseptic	brand
 staphylococcus
-starjemza
+starjemza	brand
 stationis
 stavudine
-staxyn
+staxyn	brand
 stearalkonium
 stearamide
 stearamidoethyl
@@ -7300,74 +7300,74 @@ stearamine
 steardimonium
 stearoamphoacetate
 stearoyl
-steglatro
-steglujan
-stelara
-stendra
+steglatro	brand
+steglujan	brand
+stelara	brand
+stendra	brand
 stepronin
-steqeyma
-steritalc
+steqeyma	brand
+steritalc	brand
 steviol
 stevioside
 stibogluconate
 stigmasterol
-stimate
-stimufend
-stingx
-stiolto
+stimate	brand
+stimufend	brand
+stingx	brand
+stiolto	brand
 stiripentol
-stivarga
-stoboclo
-stopain
-stratagraft
-strattera
+stivarga	brand
+stoboclo	brand
+stopain	brand
+stratagraft	brand
+strattera	brand
 strawberry
-strensiq
+strensiq	brand
 streptococcus
 streptodornase
 streptokinase
 streptomycin
 streptozocin
-stribild
-strideguard
-stridex
-striverdi
-stromectol
-strongid
+stribild	brand
+strideguard	brand
+stridex	brand
+striverdi	brand
+stromectol	brand
+strongid	brand
 strontium
 strychnine
-styptstix
+styptstix	brand
 styramate
-suavear
+suavear	brand
 subacetate
 subcarbonate
 subcitrate
 subgallate
-sublocade
+sublocade	brand
 subnitrate
-suboxone
+suboxone	brand
 subsalicylate
 substance
 substances
-subsys
+subsys	brand
 subtilis
 subtilisin
-subvenite
+subvenite	brand
 succimer
 succinate
 succinylated
 succinylcholine
-sucraid
+sucraid	brand
 sucralfate
 sucralose
-sucrets
+sucrets	brand
 sucroferric
-sudafed
-sudogest
+sudafed	brand
+sudogest	brand
 sufentanil
 sugammadex
 sugarcane
-sular
+sular	brand
 sulbactam
 sulbenicillin
 sulbutiamine
@@ -7384,14 +7384,14 @@ sulfaethidole
 sulfaguanidine
 sulfalene
 sulfaloxate
-sulfamed
+sulfamed	brand
 sulfamerazine
 sulfamethazine
 sulfamethizole
 sulfamethoxazole
 sulfametrole
 sulfamoxole
-sulfamylon
+sulfamylon	brand
 sulfanilamide
 sulfanilylurea
 sulfapyridine
@@ -7401,14 +7401,14 @@ sulfate
 sulfated
 sulfates
 sulfathiazole
-sulfatrim
+sulfatrim	brand
 sulfenamide
 sulfide
 sulfinpyrazone
 sulfisomidine
 sulfisoxazole
 sulfite
-sulfoam
+sulfoam	brand
 sulfobetaine
 sulfobromophthalein
 sulfonate
@@ -7430,163 +7430,163 @@ sulthiame
 sultilains
 sultopride
 sumatriptan
-sumaxin
+sumaxin	brand
 sunflower
-sunharbo
+sunharbo	brand
 sunirine
 sunitinib
-sunlenca
-sunosi
+sunlenca	brand
+sunosi	brand
 sunvozertinib
-supartz
+supartz	brand
 superoxide
-supprelin
-supraderm
-suprane
-suprax
-suprelorin
+supprelin	brand
+supraderm	brand
+suprane	brand
+suprax	brand
+suprelorin	brand
 suprofen
 suramin
 surinamine
-surolan
-survanta
-sustol
-susvimo
-sutab
-sutent
+surolan	brand
+survanta	brand
+sustol	brand
+susvimo	brand
+sutab	brand
+sutent	brand
 sutimlimab
 suvorexant
 suzetrigine
 sweetleaf
-swineaid
-swinemate
-syfovre
-sylvant
-symax
-symbicort
-symbravo
-symbyax
+swineaid	brand
+swinemate	brand
+syfovre	brand
+sylvant	brand
+symax	brand
+symbicort	brand
+symbravo	brand
+symbyax	brand
 symclosene
-symfi
-symjepi
-symlin
-sympazan
-symproic
-symtuza
-symvess
-synagis
-synalar
-synarel
-synchsure
-syndros
+symfi	brand
+symjepi	brand
+symlin	brand
+sympazan	brand
+symproic	brand
+symtuza	brand
+symvess	brand
+synagis	brand
+synalar	brand
+synarel	brand
+synchsure	brand
+syndros	brand
 synephrine
-synera
-synjardy
-synotic
-synovex
-synribo
+synera	brand
+synjardy	brand
+synotic	brand
+synovex	brand
+synribo	brand
 synthetic
-synthroid
-synvisc
-syprine
-tabrecta
+synthroid	brand
+synvisc	brand
+syprine	brand
+tabrecta	brand
 tabtoxin
 tacalcitol
-tachosil
-taclonex
+tachosil	brand
+taclonex	brand
 tacrine
 tacrolimus
-tactinal
+tactinal	brand
 tadalafil
 tadenan
-tadliq
+tadliq	brand
 tafamidis
 tafasitamab
 tafenoquine
-tafinlar
+tafinlar	brand
 tafluprost
-tagamet
+tagamet	brand
 tagraxofusp
-tagrisso
-takhzyro
+tagrisso	brand
+takhzyro	brand
 talampicillin
 talazoparib
 talbutal
 taletrectinib
-talicia
+talicia	brand
 taliglucerase
 talinexomer
 talinolol
 tallowate
 talniflumate
 talquetamab
-taltz
-talvey
-talzenna
+taltz	brand
+talvey	brand
+talzenna	brand
 tamariscifolia
-tamiflu
+tamiflu	brand
 tamoxifen
 tamsulosin
 tangeretin
 tangerine
-tanlor
-tanovea
+tanlor	brand
+tanovea	brand
 tapentadol
 tapinarof
-tarceva
-targadox
-targretin
+tarceva	brand
+targadox	brand
+targretin	brand
 tarlatamab
 taroretcel
-tarpeyo
+tarpeyo	brand
 tartrazine
-tascenso
-tasigna
+tascenso	brand
+tasigna	brand
 tasimelteon
-tasmar
+tasmar	brand
 tasonermin
-tauramox
+tauramox	brand
 taurate
 taurolidine
 taurursodiol
 tavaborole
-tavalisse
+tavalisse	brand
 tavapadon
-tavist
-tavneos
+tavist	brand
+tavneos	brand
 taxifolin
 tazarotene
 tazemetostat
-tazicef
+tazicef	brand
 tazobactam
-tazorac
-taztia
-tazverik
-tdvax
+tazorac	brand
+taztia	brand
+tazverik	brand
+tdvax	brand
 tebentafusp
 tebipenem
-tecartus
-tecelra
-tecentriq
-tecfidera
+tecartus	brand
+tecelra	brand
+tecentriq	brand
+tecfidera	brand
 technetium
 teclistamab
 tecovirimat
-tecvayli
+tecvayli	brand
 tedizolid
 teduglutide
 teferrol
-teflaro
+teflaro	brand
 tegafur
 tegaserod
-teglutik
-tegretol
-tegsedi
+teglutik	brand
+tegretol	brand
+tegsedi	brand
 teicoplanin
-tekturna
+tekturna	brand
 telaprevir
 telavancin
-telazol
+telazol	brand
 telbivudine
 telisotuzumab
 telithromycin
@@ -7597,33 +7597,33 @@ telmisartan
 telotristat
 temafloxacin
 temazepam
-tembexa
-temixys
+tembexa	brand
+temixys	brand
 temocillin
-temodar
+temodar	brand
 temoporfin
-temovate
+temovate	brand
 temozolomide
 temsavir
 temsirolimus
 tenapanor
-tencon
+tencon	brand
 tenecteplase
 teniposide
-tenivac
+tenivac	brand
 tenofovir
 tenonitrozole
-tenoretic
-tenormin
+tenoretic	brand
+tenormin	brand
 tenoxicam
-tepadina
-tepezza
+tepadina	brand
+tepezza	brand
 teplizumab
-tepmetko
+tepmetko	brand
 tepotinib
 tepraloxydim
 teprotumumab
-tepylute
+tepylute	brand
 terazosin
 terbinafine
 terbutaline
@@ -7633,22 +7633,22 @@ teriflunomide
 teriparatide
 terizidone
 terlipressin
-terlivaz
+terlivaz	brand
 terodiline
-terpenicol
+terpenicol	brand
 terpineol
 terpinolene
 terpinyl
-terramycin
-terrell
+terramycin	brand
+terrell	brand
 tertatolol
 tesamorelin
 tesirine
-testim
+testim	brand
 testolactone
-testopel
+testopel	brand
 testosterone
-tetcaine
+tetcaine	brand
 tetraarsenic
 tetrabehenate
 tetrabenazine
@@ -7690,16 +7690,16 @@ tetrazepam
 tetrofosmin
 tetroxide
 tetroxoprim
-tetterine
-tevimbra
-texacort
+tetterine	brand
+tevimbra	brand
+texacort	brand
 tezacaftor
 tezepelumab
-tezruly
-tezspire
+tezruly	brand
+tezspire	brand
 thalidomide
-thalitone
-thalomid
+thalitone	brand
+thalomid	brand
 thaumatin
 theaflavin
 theanine
@@ -7709,18 +7709,18 @@ theobromine
 theodrenaline
 theofibrate
 theophylline
-therabloat
-theramycin
-therastat
-theratears
-thermazene
+therabloat	brand
+theramycin	brand
+therastat	brand
+theratears	brand
+thermazene	brand
 thermophilus
-thermotabs
+thermotabs	brand
 thiabendazole
 thiafentanil
 thiamphenicol
 thiamylal
-thianil
+thianil	brand
 thiazoline
 thiazolylalanine
 thiethylperazine
@@ -7734,7 +7734,7 @@ thiodipropionic
 thioglycerol
 thioglycolate
 thioguanine
-thiola
+thiola	brand
 thiopental
 thiophene
 thiopropazate
@@ -7752,52 +7752,52 @@ thiphenamil
 thiram
 thonzonium
 thonzylamine
-thoracol
+thoracol	brand
 threonate
 threonine
-thrushtox
+thrushtox	brand
 thurfyl
 thuringiensin
 thuringiensis
-thylox
+thylox	brand
 thymalfasin
-thymoglobulin
+thymoglobulin	brand
 thymomodulin
 thymopentin
 thymostimulin
-thyquidity
-thyrocryn
-thyrogen
+thyquidity	brand
+thyrocryn	brand
+thyrogen	brand
 thyroglobulin
-thyrokare
-thyrolar
-thyrosafe
-thyroshield
+thyrokare	brand
+thyrolar	brand
+thyrosafe	brand
+thyroshield	brand
 thyrotropin
 tiadenol
 tiadilon
-tiadylt
+tiadylt	brand
 tiagabine
 tiamulin
 tianeptine
 tiapride
 tiaprofenate
-tiazac
+tiazac	brand
 tibezonium
 tibolone
-tibsovo
+tibsovo	brand
 ticagrelor
 ticarcillin
 ticlopidine
-ticovac
+ticovac	brand
 tiemonium
-tigan
+tigan	brand
 tigecycline
 tigilanol
 tiglate
-tiglutik
+tiglutik	brand
 tigolaner
-tikosyn
+tikosyn	brand
 tilbroquinol
 tildipirosin
 tildrakizumab
@@ -7808,15 +7808,15 @@ tilmicosin
 tiludronate
 tiludronic
 timolol
-timoptic
-tinactin
-tinaderm
-tindamax
+timoptic	brand
+tinactin	brand
+tinaderm	brand
+tindamax	brand
 tinidazole
 tinzaparin
 tioclomarol
 tioconazole
-tiocystin
+tiocystin	brand
 tiopronin
 tiotropium
 tioxolone
@@ -7827,28 +7827,28 @@ tirbanibulin
 tirilazad
 tirofiban
 tiropramide
-tirosint
+tirosint	brand
 tirzepatide
 tisagenlecleucel
 tislelizumab
 tisopurine
 tisotumab
-tisseel
-titralac
+tisseel	brand
+titralac	brand
 tiuxetan
-tivdak
-tivicay
+tivdak	brand
+tivicay	brand
 tividenofusp
-tivorbex
+tivorbex	brand
 tivozanib
 tixagevimab
 tixocortol
 tizanidine
-tlando
-tnkase
-tobradex
+tlando	brand
+tnkase	brand
+tobradex	brand
 tobramycin
-tobrex
+tobrex	brand
 tocainide
 tocamphyl
 toceranib
@@ -7860,15 +7860,15 @@ tocopheryl
 tocotrienols
 tofacitinib
 tofersen
-tofidence
+tofidence	brand
 tofisopam
-tolak
+tolak	brand
 tolazamide
 tolazoline
 tolbutamide
 tolcapone
 tolciclate
-tolcylen
+tolcylen	brand
 toldimfos
 tolfenamic
 tolmetin
@@ -7877,109 +7877,109 @@ tolonium
 toloxatone
 tolperisone
 tolrestat
-tolsura
+tolsura	brand
 tolterodine
-toltramax
+toltramax	brand
 toltrazuril
 tolvaptan
-tonmya
-tootsweet
-topamax
-topicaine
-topicale
-topicort
+tonmya	brand
+tootsweet	brand
+topamax	brand
+topicaine	brand
+topicale	brand
+topicort	brand
 topiramate
-toposar
+toposar	brand
 topotecan
-toprol
-torbugesic
+toprol	brand
+torbugesic	brand
 toremifene
 toripalimab
-torisel
+torisel	brand
 tormentil
-torpenz
-torphadine
+torpenz	brand
+torphadine	brand
 torresii
 torsemide
 tositumomab
 tosta
-tosymra
+tosymra	brand
 totarol
-totect
-toujeo
+totect	brand
+toujeo	brand
 tourmaline
-tovet
-toviaz
+tovet	brand
+toviaz	brand
 tovorafenib
 toxicodendron
 toxoplasma
-tpoxx
+tpoxx	brand
 trabectedin
 trachomatis
-tracleer
+tracleer	brand
 tradipitant
-tradjenta
+tradjenta	brand
 tragacanth
-tralement
+tralement	brand
 tralokinumab
 tramadol
 tramazoline
 trametinib
 tramiprosate
-trandate
+trandate	brand
 trandolapril
 trandolaprilat
 tranexamic
 tranilast
-tranxene
+tranxene	brand
 tranylcypromine
-tranzarel
+tranzarel	brand
 trapidil
 trastuzumab
-travatan
+travatan	brand
 travoprost
-trazimera
+trazimera	brand
 trazodone
-treanda
-trecator
-tregzi
+treanda	brand
+trecator	brand
+tregzi	brand
 trehalose
 trehalulose
-trelegy
-trelstar
+trelegy	brand
+trelstar	brand
 tremelimumab
-tremfya
+tremfya	brand
 trenbolone
 treosulfan
 trepibutone
 treprostinil
-tresaderm
-tresiba
+tresaderm	brand
+tresiba	brand
 tretinoin
-tretten
-trexall
-treximet
-trezix
+tretten	brand
+trexall	brand
+treximet	brand
+trezix	brand
 triacetate
 triacetin
 triacrylate
 triamcinolone
 triamterene
-trianex
+trianex	brand
 triarachidin
-triaz
+triaz	brand
 triazolam
 triazone
 triazulenone
 tribehenin
 tribenoside
-tribenzor
+tribenzor	brand
 tribromide
 tribromophenate
 tributyl
 tricaine
 tricalcium
-tricalm
+tricalm	brand
 tricaprate
 tricaprin
 tricaprylin
@@ -7997,17 +7997,17 @@ triclabendazole
 triclocarban
 triclofos
 triclosan
-tricor
+tricor	brand
 tricyclodecenyl
-tricylate
-tridacaine
+tricylate	brand
+tridacaine	brand
 tridecane
-tridergel
-triderm
-tridesilon
+tridergel	brand
+triderm	brand
+tridesilon	brand
 tridihexethyl
 trientine
-triesence
+triesence	brand
 triethanolamine
 triethoxysilane
 triethoxysilylpropyl
@@ -8017,9 +8017,9 @@ triethylene
 triethylhexanoate
 triethylhexanoin
 trifarotene
-trifena
-triferic
-trifexis
+trifena	brand
+triferic	brand
+trifexis	brand
 trifluoperazine
 trifluoroacetate
 trifluoroacetyl
@@ -8043,19 +8043,19 @@ triisopropylamine
 triisostearate
 triisostearin
 triisostearyl
-trijardy
+trijardy	brand
 trilaciclib
 trilaurin
-trileptal
+trileptal	brand
 trilinolein
 trilinolenin
-trilipix
-trilitas
+trilipix	brand
+trilitas	brand
 trilostane
-triluron
-trilyte
-trimazole
-trimbow
+triluron	brand
+trilyte	brand
+trimazole	brand
+trimbow	brand
 trimebutine
 trimellitate
 trimeprazine
@@ -8073,26 +8073,26 @@ trimethylsilane
 trimetrexate
 trimipramine
 trimonium
-trimox
+trimox	brand
 trimyristin
-trintellix
+trintellix	brand
 trioctyldodecyl
 trioleate
 trioxsalen
 tripalmitin
 tripalmitolein
 tripelennamine
-tripenicol
+tripenicol	brand
 tripeptide
 triphenylmethane
 triphosphate
 triphosphoric
 tripolyphosphate
 triprolidine
-triptodur
-triptone
+triptodur	brand
+triptone	brand
 triptorelin
-trisenox
+trisenox	brand
 trisilane
 trisilicate
 trisiloxane
@@ -8103,17 +8103,17 @@ trisulfapyrimidine
 trisulfide
 triterpenes
 trithione
-tritolnacide
+tritolnacide	brand
 tritoqualine
-triumeq
-trivisc
+triumeq	brand
+trivisc	brand
 troclosene
-trodelvy
+trodelvy	brand
 trofinetide
 trofosfamide
-trogarzo
+trogarzo	brand
 troglitazone
-trokendi
+trokendi	brand
 trolamine
 troleandomycin
 tromantadine
@@ -8126,705 +8126,705 @@ tropolone
 trospium
 trovafloxacin
 troxerutin
-trudhesa
-trulance
-trulicity
-trumenba
-truprofen
-truqap
-truseltiq
-trutakna
-truvada
-truxima
-tryngolza
+trudhesa	brand
+trulance	brand
+trulicity	brand
+trumenba	brand
+truprofen	brand
+truqap	brand
+truseltiq	brand
+trutakna	brand
+truvada	brand
+truxima	brand
+tryngolza	brand
 tryptophan
-tryptyr
-tryvio
+tryptyr	brand
+tryvio	brand
 tuberculin
 tuberculosis
-tubersol
+tubersol	brand
 tubocurarine
 tucatinib
-tucks
-tudorza
-tudriqev
+tucks	brand
+tudorza	brand
+tudriqev	brand
 tuftsin
-tukysa
+tukysa	brand
 tularensis
 tulathromycin
 tulobuterol
-turalio
+turalio	brand
 turpentine
 tussilago
-tussionex
-tuxarin
-twilite
-twinrix
-twirla
-twyneo
-twynsta
+tussionex	brand
+tuxarin	brand
+twilite	brand
+twinrix	brand
+twirla	brand
+twyneo	brand
+twynsta	brand
 tybamate
-tybost
-tycolene
-tyenne
-tygacil
-tykerb
-tylan
-tylenol
+tybost	brand
+tycolene	brand
+tyenne	brand
+tygacil	brand
+tykerb	brand
+tylan	brand
+tylenol	brand
 tylosin
 tyloxapol
 tylvalosin
-tymlos
+tymlos	brand
 tyropanoate
 tyrothricin
-tyruko
-tyrvaya
-tysabri
-tyvaso
-tyzavan
-tzield
+tyruko	brand
+tyrvaya	brand
+tysabri	brand
+tyvaso	brand
+tyzavan	brand
+tzield	brand
 uberis
 ubidecarenone
 ubiquinol
 ubiquinone
 ublituximab
-ubrelvy
+ubrelvy	brand
 ubrogepant
-uceris
-udderblend
-udderdine
-udenyca
-ulcerease
-ulcergard
-ulesfia
+uceris	brand
+udderblend	brand
+udderdine	brand
+udenyca	brand
+ulcerease	brand
+ulcergard	brand
+ulesfia	brand
 ulipristal
-uloric
-ulspira
-ultacan
-ultane
-ultiva
-ultomiris
-ultracet
-ultram
+uloric	brand
+ulspira	brand
+ultacan	brand
+ultane	brand
+ultiva	brand
+ultomiris	brand
+ultracet	brand
+ultram	brand
 ultramarine
-ultrasal
-ultravate
+ultrasal	brand
+ultravate	brand
 umbralisib
-umbrellin
+umbrellin	brand
 umeclidinium
-umecta
+umecta	brand
 umirolimus
-unasyn
+unasyn	brand
 undecanedioic
-undecatrex
+undecatrex	brand
 undecylenate
 undecylenoyl
-unguentine
-uniferon
-unifiber
-uniprim
-unisom
+unguentine	brand
+uniferon	brand
+unifiber	brand
+uniprim	brand
+unisom	brand
 unithiol
-unithroid
-unituxin
-unloxcyt
+unithroid	brand
+unituxin	brand
+unloxcyt	brand
 unoprostone
 upadacitinib
-upcard
-uplizna
-upneeq
-uptravi
-uramaxin
+upcard	brand
+uplizna	brand
+upneeq	brand
+uptravi	brand
+uramaxin	brand
 urapidil
-urelle
-uribel
-uricalm
+urelle	brand
+uribel	brand
+uricalm	brand
 uridine
-uripropamine
-uristat
+uripropamine	brand
+uristat	brand
 urofollitropin
 urokinase
-uroxatral
+uroxatral	brand
 ursadiol
 ursodeoxycholate
 ursolate
-ursolign
+ursolign	brand
 ustekinumab
-ustell
-utebzi
-utopic
-uvadex
-uzedy
-vabomere
+ustell	brand
+utebzi	brand
+utopic	brand
+uvadex	brand
+uzedy	brand
+vabomere	brand
 vaborbactam
-vabrinty
-vabysmo
-vacasan
+vabrinty	brand
+vabysmo	brand
+vacasan	brand
 vadadustat
-vafseo
-vagifem
-vagistat
+vafseo	brand
+vagifem	brand
+vagistat	brand
 valacyclovir
-valbazen
+valbazen	brand
 valbenazine
-valchlor
-valcor
-valcyte
+valchlor	brand
+valcor	brand
+valcyte	brand
 valdecoxib
 valencene
 valepotriate
 valganciclovir
-valium
+valium	brand
 valnemulin
 valoctocogene
 valproate
 valrubicin
 valsartan
-valstar
-valtoco
-valtrex
+valstar	brand
+valtoco	brand
+valtrex	brand
 vamorolone
-vanadom
-vanalice
-vanamine
-vanatol
-vancocin
+vanadom	brand
+vanalice	brand
+vanamine	brand
+vanatol	brand
+vancocin	brand
 vancomycin
-vandazole
+vandazole	brand
 vandetanib
-vanflyta
+vanflyta	brand
 vanillate
 vanillylamine
-vanos
-vanrafia
+vanos	brand
+vanrafia	brand
 vanzacaftor
-vaporex
-vaprisol
-vaqta
+vaporex	brand
+vaprisol	brand
+vaqta	brand
 vardenafil
 varenicline
-varenzin
-varithena
-varivax
-varizig
-varubi
-vascepa
-vaseretic
+varenzin	brand
+varithena	brand
+varivax	brand
+varizig	brand
+varubi	brand
+vascepa	brand
+vaseretic	brand
 vasicinone
 vasopressin
-vasostrict
-vasotec
+vasostrict	brand
+vasotec	brand
 vatinoxan
-vaxchora
-vaxelis
-vaxneuvance
-vazalore
-vazculep
-vecamyl
-vectibix
-vectical
+vaxchora	brand
+vaxelis	brand
+vaxneuvance	brand
+vazalore	brand
+vazculep	brand
+vecamyl	brand
+vectibix	brand
+vectical	brand
 vecuronium
 vedolizumab
 vedotin
-vegzelma
-veklury
+vegzelma	brand
+veklury	brand
 velafermin
 velagliflozin
 velaglucerase
-velcade
-veletri
+velcade	brand
+veletri	brand
 veligrotug
 velmanase
 velpatasvir
-velphoro
-velsipity
-veltassa
-veltin
-vemlidy
+velphoro	brand
+velsipity	brand
+veltassa	brand
+veltin	brand
+vemlidy	brand
 vemurafenib
-venclexta
-venelex
+venclexta	brand
+venelex	brand
 venetoclax
 venglustat
 venlafaxine
-venofer
+venofer	brand
 venoms
-ventavis
-ventipulmin
-ventolin
-ventuss
-venxxiva
-veopoz
-veozah
+ventavis	brand
+ventipulmin	brand
+ventolin	brand
+ventuss	brand
+venxxiva	brand
+veopoz	brand
+veozah	brand
 vepdegestrant
-vepesid
-veppanu
-veraflox
+vepesid	brand
+veppanu	brand
+veraflox	brand
 veralipride
 verapamil
-verdeso
+verdeso	brand
 verdinexor
-verdrocet
-veregen
-verelan
+verdrocet	brand
+veregen	brand
+verelan	brand
 vericiguat
-veripred
-verkazia
-vermox
-verquvo
+veripred	brand
+verkazia	brand
+vermox	brand
+verquvo	brand
 verrucosum
-verruguin
-verrustat
-versacloz
+verruguin	brand
+verrustat	brand
+versacloz	brand
 versetamide
-versiclear
+versiclear	brand
 verteporfin
-verticalm
-verzenio
-vesicare
+verticalm	brand
+verzenio	brand
+vesicare	brand
 vestronidase
-vetadryl
-vetameg
-vetmedin
-vetorphic
-vetoryl
-vetprofen
-vetribute
-vetrimec
-vetrimycin
-vetstarch
-vetsulin
-vevye
-vfend
-viabecline
-viagra
-vibativ
+vetadryl	brand
+vetameg	brand
+vetmedin	brand
+vetorphic	brand
+vetoryl	brand
+vetprofen	brand
+vetribute	brand
+vetrimec	brand
+vetrimycin	brand
+vetstarch	brand
+vetsulin	brand
+vevye	brand
+vfend	brand
+viabecline	brand
+viagra	brand
+vibativ	brand
 vibegron
-viberzi
-vibramycin
-viceton
+viberzi	brand
+vibramycin	brand
+viceton	brand
 vicleucel
-vicoprofen
-victoza
+vicoprofen	brand
+victoza	brand
 vidarabine
-vidaza
+vidaza	brand
 vigabatrin
-vigadrone
-vigafyde
-vigamox
-vigpoder
-viibryd
-vijoice
+vigadrone	brand
+vigafyde	brand
+vigamox	brand
+vigpoder	brand
+viibryd	brand
+vijoice	brand
 vilanterol
 vilazodone
 vildagliptin
 vilobelimab
 viloxazine
-viltepso
+viltepso	brand
 viltolarsen
-vimizim
-vimkunya
-vimovo
-vimpat
+vimizim	brand
+vimkunya	brand
+vimovo	brand
+vimpat	brand
 vimseltinib
 vinbarbital
 vinblastine
 vinburnine
 vincamine
-vincasar
+vincasar	brand
 vincristine
 vindesine
 vinorelbine
 vinpocetine
 vinsonii
-viokace
-vionex
+viokace	brand
+vionex	brand
 vipivotide
 viquidil
-viracept
-viramune
-virasal
-virazole
-virbantel
-viread
+viracept	brand
+viramune	brand
+virasal	brand
+virazole	brand
+virbantel	brand
+viread	brand
 virginiamycin
 viridiflorol
-viscoat
-visine
+viscoat	brand
+visine	brand
 vismodegib
-vistaril
-vistaseal
-vistogard
-visudyne
-vitastem
+vistaril	brand
+vistaseal	brand
+vistogard	brand
+visudyne	brand
+vitastem	brand
 vitexin
-vitrakvi
-vivacaine
-vivarin
-vivelle
-vivimusta
-vivitrol
-vivjoa
-vivlodex
-vivotif
-vizimpro
-vocabria
+vitrakvi	brand
+vivacaine	brand
+vivarin	brand
+vivelle	brand
+vivimusta	brand
+vivitrol	brand
+vivjoa	brand
+vivlodex	brand
+vivotif	brand
+vizimpro	brand
+vocabria	brand
 voclosporin
-vogelxo
+vogelxo	brand
 volanesorsen
-voltaren
+voltaren	brand
 vonicog
-vonjo
+vonjo	brand
 vonoprazan
-vonvendi
-voquezna
-voranigo
+vonvendi	brand
+voquezna	brand
+voranigo	brand
 vorapaxar
 vorasidenib
-voraxaze
+voraxaze	brand
 voretigene
 voriconazole
 vorinostat
 vortioxetine
-vosevi
+vosevi	brand
 vosoritide
-vostally
-votrient
-vowst
+vostally	brand
+votrient	brand
+vowst	brand
 voxelotor
 voxilaprevir
-voxzogo
-voydeya
-voyxact
-vpriv
-vraylar
-vtama
-vuity
+voxzogo	brand
+voydeya	brand
+voyxact	brand
+vpriv	brand
+vraylar	brand
+vtama	brand
+vuity	brand
 vulgaris
-vumerity
-vusion
+vumerity	brand
+vusion	brand
 vusolimogene
 vutrisiran
-vyalev
-vybrique
-vyepti
-vyjuvek
-vykat
-vykoura
-vyleesi
-vyloy
-vyndamax
-vyndaqel
-vyscoxa
-vytone
-vytorin
-vyvanse
-vyvgart
-vyxeos
-vyzulta
-wainua
-wakix
+vyalev	brand
+vybrique	brand
+vyepti	brand
+vyjuvek	brand
+vykat	brand
+vykoura	brand
+vyleesi	brand
+vyloy	brand
+vyndamax	brand
+vyndaqel	brand
+vyscoxa	brand
+vytone	brand
+vytorin	brand
+vyvanse	brand
+vyvgart	brand
+vyxeos	brand
+vyzulta	brand
+wainua	brand
+wakix	brand
 warfarin
-warticide
-wartstick
+warticide	brand
+wartstick	brand
 washoensis
-waskyra
+waskyra	brand
 watercress
 watermelon
-wayrilz
-wegovy
-welchol
-welireg
-wellbutrin
-wellpatch
-weltruza
-westcort
-westhroid
-wezlana
+wayrilz	brand
+wegovy	brand
+welchol	brand
+welireg	brand
+wellbutrin	brand
+wellpatch	brand
+weltruza	brand
+westcort	brand
+westhroid	brand
+wezlana	brand
 whortleberry
-widaplik
-wilate
-wilserdly
-wilzin
-winlevi
-winrevair
-winrho
+widaplik	brand
+wilate	brand
+wilserdly	brand
+wilzin	brand
+winlevi	brand
+winrevair	brand
+winrho	brand
 withanolide
-wixela
+wixela	brand
 wogonin
-workvie
-wynzora
-wyost
-xacduro
-xaciato
-xadago
-xalatan
-xalix
-xalkori
+workvie	brand
+wynzora	brand
+wyost	brand
+xacduro	brand
+xaciato	brand
+xadago	brand
+xalatan	brand
+xalix	brand
+xalkori	brand
 xamoterol
-xanax
+xanax	brand
 xanomeline
 xanthan
 xanthinol
-xaracoll
-xarelto
-xatmep
-xbryk
-xcopri
-xdemvy
-xeljanz
-xeloda
-xelpros
-xelstrym
-xembify
-xenazine
-xenical
-xenleta
-xenpozyme
-xeomin
-xerava
-xerese
-xermelo
-xgeva
-xhance
-xiaflex
+xaracoll	brand
+xarelto	brand
+xatmep	brand
+xbryk	brand
+xcopri	brand
+xdemvy	brand
+xeljanz	brand
+xeloda	brand
+xelpros	brand
+xelstrym	brand
+xembify	brand
+xenazine	brand
+xenical	brand
+xenleta	brand
+xenpozyme	brand
+xeomin	brand
+xerava	brand
+xerese	brand
+xermelo	brand
+xgeva	brand
+xhance	brand
+xiaflex	brand
 xibornol
-xiclo
-xifaxan
-xifyrm
-xigduo
-xiidra
-ximino
+xiclo	brand
+xifaxan	brand
+xifyrm	brand
+xigduo	brand
+xiidra	brand
+ximino	brand
 xipamide
-xipere
-xocova
-xofigo
-xofluza
-xolair
-xolegel
-xolido
-xolremdi
-xopenex
-xospata
-xoten
-xphozah
-xpovio
-xromi
-xtampza
-xtandi
-xtoro
-xtrenbo
-xulane
-xultophy
-xuriden
+xipere	brand
+xocova	brand
+xofigo	brand
+xofluza	brand
+xolair	brand
+xolegel	brand
+xolido	brand
+xolremdi	brand
+xopenex	brand
+xospata	brand
+xoten	brand
+xphozah	brand
+xpovio	brand
+xromi	brand
+xtampza	brand
+xtandi	brand
+xtoro	brand
+xtrenbo	brand
+xulane	brand
+xultophy	brand
+xuriden	brand
 xylazine
 xylenesulfonate
-xylimelts
+xylimelts	brand
 xylitan
 xylityl
 xylitylglucoside
-xylocaine
+xylocaine	brand
 xylometazoline
 xymenynic
-xyntha
-xyosted
-xyrem
-xyvona
-xywav
-xyzal
-yargesa
-yartemlea
-ycanth
+xyntha	brand
+xyosted	brand
+xyrem	brand
+xyvona	brand
+xywav	brand
+xyzal	brand
+yargesa	brand
+yartemlea	brand
+ycanth	brand
 yellowish
 yersinia
-yervoy
-yesafili
-yescarta
-yesintek
-yeztugo
-yimmugo
+yervoy	brand
+yesafili	brand
+yescarta	brand
+yesintek	brand
+yeztugo	brand
+yimmugo	brand
 yohimbine
-yondelis
-yonsa
-yorvipath
-yosprala
+yondelis	brand
+yonsa	brand
+yorvipath	brand
+yosprala	brand
 ytterbium
-yuflyma
-yulithira
-yupelri
-yusimry
-yutiq
-yutrepia
-yuvafem
-yuvezzi
-yuviwel
-zactran
-zaditor
-zafemy
+yuflyma	brand
+yulithira	brand
+yupelri	brand
+yusimry	brand
+yutiq	brand
+yutrepia	brand
+yuvafem	brand
+yuvezzi	brand
+yuviwel	brand
+zactran	brand
+zaditor	brand
+zafemy	brand
 zafirlukast
 zalcitabine
 zaleplon
-zaltrap
+zaltrap	brand
 zamikeracel
-zanaflex
+zanaflex	brand
 zanamivir
 zanidatamab
-zanosar
-zantac
+zanosar	brand
+zantac	brand
 zanubrutinib
-zanvastro
-zarontin
-zarxio
+zanvastro	brand
+zarontin	brand
+zarxio	brand
 zavegepant
-zavesca
-zavzpret
-zaynich
-zcaine
-zeasorb
+zavesca	brand
+zavzpret	brand
+zaynich	brand
+zcaine	brand
+zeasorb	brand
 zeatin
 zeaxanthin
-zegalogue
-zegfrovy
-zejula
-zelapar
-zelboraf
-zelnorm
-zelsuvmi
-zelvysia
-zemaira
-zembrace
-zemdri
-zemplar
-zenalpha
-zenatane
-zenbexus
-zeniquin
+zegalogue	brand
+zegfrovy	brand
+zejula	brand
+zelapar	brand
+zelboraf	brand
+zelnorm	brand
+zelsuvmi	brand
+zelvysia	brand
+zemaira	brand
+zembrace	brand
+zemdri	brand
+zemplar	brand
+zenalpha	brand
+zenatane	brand
+zenbexus	brand
+zeniquin	brand
 zenocutuzumab
-zenpep
-zenrelia
-zensa
-zentrip
-zenzedi
-zepatier
-zepbound
-zephiran
-zeposia
-zepzelca
+zenpep	brand
+zenrelia	brand
+zensa	brand
+zentrip	brand
+zenzedi	brand
+zepatier	brand
+zepbound	brand
+zephiran	brand
+zeposia	brand
+zepzelca	brand
 zeranol
-zerbaxa
-zerviate
-zestoretic
-zestril
-zetamine
-zetia
-zetonna
-zevaskyn
-zevtera
-ziagen
-ziana
+zerbaxa	brand
+zerviate	brand
+zestoretic	brand
+zestril	brand
+zetamine	brand
+zetia	brand
+zetonna	brand
+zevaskyn	brand
+zevtera	brand
+ziagen	brand
+ziana	brand
 ziconotide
 zidebactam
 zidesamtinib
 zidovudine
-ziextenzo
+ziextenzo	brand
 ziftomenib
-ziihera
-zilbrysq
+ziihera	brand
+zilbrysq	brand
 zileuton
 zilganersen
 zilpaterol
-zilretta
+zilretta	brand
 zilucoplan
 zilurgisertib
-zilxi
-zimecterin
-zimhi
-zincon
+zilxi	brand
+zimecterin	brand
+zimhi	brand
+zincon	brand
 zingerone
-zingo
-zinplava
-zionodil
-zioptan
+zingo	brand
+zinplava	brand
+zionodil	brand
+zioptan	brand
 zipeprol
 ziprasidone
-zipsor
-zirabev
+zipsor	brand
+zirabev	brand
 zirconium
-zirgan
-zithranol
-zithromax
-zituvimet
-zituvio
+zirgan	brand
+zithranol	brand
+zithromax	brand
+zituvimet	brand
+zituvio	brand
 ziziphus
-zocor
+zocor	brand
 zofenopril
-zohydro
-zokinvy
-zoladex
+zohydro	brand
+zokinvy	brand
+zoladex	brand
 zolazepam
 zolbetuximab
 zoledronic
-zoletil
-zolgensma
+zoletil	brand
+zolgensma	brand
 zoliflodacin
-zolinza
+zolinza	brand
 zolmitriptan
-zoloft
+zoloft	brand
 zolpidem
-zolymbus
-zomacton
+zolymbus	brand
+zomacton	brand
 zomepirac
-zomig
-zonalon
-zonegran
+zomig	brand
+zonalon	brand
+zonegran	brand
 zongertinib
-zonisade
+zonisade	brand
 zonisamide
-zontivity
+zontivity	brand
 zopapogene
 zopiclone
-zorbium
-zorbtive
-zorcaine
-zortress
-zorvolex
-zoryve
-zostrix
-zosyn
+zorbium	brand
+zorbtive	brand
+zorcaine	brand
+zortress	brand
+zorvolex	brand
+zoryve	brand
+zostrix	brand
+zosyn	brand
 zotepine
-zovirax
-ztalmy
-ztlido
-zubsolv
+zovirax	brand
+ztalmy	brand
+ztlido	brand
+zubsolv	brand
 zuclopenthixol
-zulresso
-zunveyl
-zuprevo
+zulresso	brand
+zunveyl	brand
+zuprevo	brand
 zuranolone
-zurnai
-zurzuvae
-zusduri
-zybic
-zyclara
-zycortal
-zycosan
-zycubo
-zydaclin
-zydelig
-zyflo
-zygolide
-zykadia
-zylet
-zyloprim
-zymaxid
-zymfentra
-zynlonta
-zynrelef
-zynteglo
-zynyz
-zypitamag
-zyprexa
-zyrtec
-zytiga
-zyvox
-zzzquil
+zurnai	brand
+zurzuvae	brand
+zusduri	brand
+zybic	brand
+zyclara	brand
+zycortal	brand
+zycosan	brand
+zycubo	brand
+zydaclin	brand
+zydelig	brand
+zyflo	brand
+zygolide	brand
+zykadia	brand
+zylet	brand
+zyloprim	brand
+zymaxid	brand
+zymfentra	brand
+zynlonta	brand
+zynrelef	brand
+zynteglo	brand
+zynyz	brand
+zypitamag	brand
+zyprexa	brand
+zyrtec	brand
+zytiga	brand
+zyvox	brand
+zzzquil	brand

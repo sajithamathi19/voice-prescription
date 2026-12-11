@@ -1,7 +1,7 @@
 """ScriptMD NLP service.
 
 POST /transcribe  audio file -> text (Groq Whisper)
-POST /extract     doctor's dictation -> structured prescription draft (Groq Llama 3.3)
+POST /extract     doctor's dictation -> structured prescription draft (Groq, gpt-oss-120b by default)
 
 Only the API gateway calls this service. When INTERNAL_SERVICE_TOKEN is set,
 every route except the health check requires it in X-Internal-Token.
@@ -342,6 +342,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DRUG_CORRECTION = os.getenv("DRUG_NAME_CORRECTION", "on") != "off"
 SINGLE_WORD_CUTOFF = 86  # one misheard word, e.g. "amoxicilin"
 SPLIT_WORD_CUTOFF = 90   # a drug heard as 2-3 words, e.g. "lo sar tan"
+# Brand names need a closer match: there are thousands of obscure ones, and a loose match turns a misheard
+# ordinary word into a drug the doctor never said ("Caction" -> "Capaction" for "reaction").
+BRAND_CUTOFF = 93
+# Common words never join into a drug name ("and said" -> "Ansaid")
+_COMMON = frozenset("""a an and are as at be but by can do for from get give go had has have he her him his i if in
+into is it its me no not now of off on one or our out over said say she so take than that the their them then
+there they this to too two up us use was we were what when will with you your""".split())
 _WORD_RE = re.compile(r"[A-Za-z]+")
 _SAME_SOUND = {"c": "k", "k": "k", "s": "k", "z": "k"}  # "seti rizine" -> cetirizine
 
@@ -351,7 +358,7 @@ def _first_sound(word: str) -> str:
 
 
 @lru_cache(maxsize=1)
-def _word_lists() -> tuple[list[str], frozenset, frozenset]:
+def _word_lists() -> tuple[list[str], frozenset, frozenset, frozenset]:
     def load(name):
         path = os.path.join(HERE, name)
         if not os.path.exists(path):
@@ -359,8 +366,10 @@ def _word_lists() -> tuple[list[str], frozenset, frozenset]:
         with open(path) as f:
             return [w.strip() for w in f if w.strip()]
 
-    vocab = load("drug_vocab.txt")
-    return vocab, frozenset(vocab), frozenset(load("english_guard.txt"))
+    rows = [line.split("\t") for line in load("drug_vocab.txt")]
+    vocab = [r[0] for r in rows]
+    brands = frozenset(r[0] for r in rows if len(r) > 1 and r[1] == "brand")
+    return vocab, frozenset(vocab), brands, frozenset(load("english_guard.txt"))
 
 
 def correct_drug_names(text: str) -> tuple[str, list[dict]]:
@@ -369,7 +378,7 @@ def correct_drug_names(text: str) -> tuple[str, list[dict]]:
         return text, []
     from rapidfuzz import fuzz, process
 
-    vocab, vocab_set, guard = _word_lists()
+    vocab, vocab_set, brands, guard = _word_lists()
     if not vocab:
         return text, []
     words = list(_WORD_RE.finditer(text))
@@ -389,12 +398,14 @@ def correct_drug_names(text: str) -> tuple[str, list[dict]]:
                 continue
             if span == 1 and (joined in guard):
                 continue
-            if span > 1 and any(p in vocab_set for p in pieces):
-                continue  # already contains a real drug word; leave it
+            if span > 1 and any(p in vocab_set or p in _COMMON for p in pieces):
+                continue  # already contains a real drug word, or a common word; leave it
             cutoff = SINGLE_WORD_CUTOFF if span == 1 else SPLIT_WORD_CUTOFF
             hit = process.extractOne(joined, vocab, scorer=fuzz.ratio, score_cutoff=cutoff)
             if not hit or _first_sound(hit[0]) != _first_sound(joined):
                 continue  # speech errors rarely change the first sound; this blocks many false matches
+            if hit[0] in brands and hit[1] < BRAND_CUTOFF:
+                continue
             original = text[group[0].start():group[-1].end()]
             fixed = hit[0].capitalize() if original[:1].isupper() else hit[0]
             if fixed.lower() == original.lower():

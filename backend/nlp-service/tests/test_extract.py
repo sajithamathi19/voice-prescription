@@ -231,6 +231,8 @@ def test_low_confidence_is_flagged():
 
 @pytest.mark.parametrize("heard, expected", [
     ("prescribe azithro my sin 500 mg", "prescribe azithromycin 500 mg"),
+    ("and said intolerance noted", "and said intolerance noted"),  # common words never join into "Ansaid"
+    ("Caction to cephalosporins", "Caction to cephalosporins"),  # loose match to an obscure brand
     ("prescribe lo sar tan 50 mg", "prescribe losartan 50 mg"),
     ("start amoxicilin 500 mg", "start amoxicillin 500 mg"),
     ("Metforman 500 mg", "Metformin 500 mg"),

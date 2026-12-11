@@ -206,7 +206,12 @@ if __name__ == "__main__":
             continue
         before, after = wer(r["reference"], r["transcript"])[0], wer(r["reference"], new_text)[0]
         hb, ha = drug_hits(by_id[r["id"]], r["transcript"])[0], drug_hits(by_id[r["id"]], new_text)[0]
-        verdict = "helped" if (after < before or ha > hb) else "hurt" if (after > before or ha < hb) else "neutral"
+        # A correction to a word that is not in the dictation put a drug name there the doctor never said
+        ref_words = set(normalize(r["reference"]))
+        accepted = {w for med in by_id[r["id"]]["meds"] for n in med["names"] for w in normalize(n)}
+        wrong_drug = any(x["corrected"].lower() not in ref_words | accepted for x in corr)
+        verdict = ("hurt" if wrong_drug or after > before or ha < hb
+                   else "helped" if (after < before or ha > hb) else "neutral")
         helped += verdict == "helped"
         hurt += verdict == "hurt"
         changes.append({"id": r["id"], "voice": r["voice"], "noise": r["noise"], "corrections": corr, "verdict": verdict})

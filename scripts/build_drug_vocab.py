@@ -1,6 +1,6 @@
 """Build the two word lists the drug-name corrector uses (run once; outputs are committed).
 
-  backend/nlp-service/drug_vocab.txt     single-word drug names from RxNorm (ingredients and brands)
+  backend/nlp-service/drug_vocab.txt     single-word drug names from RxNorm; brand names are marked "<word>\tbrand"
   backend/nlp-service/english_guard.txt  ordinary English words that look like a drug name; never corrected
 
 Inputs (free, no key):
@@ -28,14 +28,16 @@ def names(path):
 
 def main(in_path, bn_path, dict_path):
     english = {w.strip().lower() for w in open(dict_path) if w.strip()}
-    vocab = set()
+    vocab, brands = set(), set()
     for name in names(in_path):  # ingredients: single words, and the words of two-word names ("folic acid")
         parts = name.split()
         if len(parts) <= 2:
             vocab.update(p for p in parts if WORD.match(p))
     for name in names(bn_path):  # brands: single words that are not ordinary English ("Advil" yes, "Alert" no)
         if WORD.match(name) and name not in english:
-            vocab.add(name)
+            brands.add(name)
+    brands -= vocab  # a word that is also an ingredient counts as an ingredient
+    vocab |= brands
     # Ingredient words that are ordinary English ("acid", "sodium", "water") need no correcting either
     vocab = {v for v in vocab if v not in english or len(v) >= 9}
     vocab = sorted(vocab)
@@ -46,7 +48,8 @@ def main(in_path, bn_path, dict_path):
     for w in candidates:
         if process.extractOne(w, vocab, scorer=fuzz.ratio, score_cutoff=MATCH_CUTOFF):
             guard.append(w)
-    for fname, words in (("drug_vocab.txt", vocab), ("english_guard.txt", sorted(guard))):
+    lines = [f"{w}\tbrand" if w in brands else w for w in vocab]
+    for fname, words in (("drug_vocab.txt", lines), ("english_guard.txt", sorted(guard))):
         with open(os.path.join(OUT_DIR, fname), "w") as f:
             f.write("\n".join(words) + "\n")
         print(fname, len(words))

@@ -62,8 +62,23 @@ table after this run, so that fix is not reflected in the numbers above.
 those numbers are optimistic because the prompt was tuned on them. Results before tuning are kept in
 `eval/results/pre-tuning/`.
 
-Speech to text: Groq Whisper transcribed a 17-second synthetic dictation (macOS text-to-speech) word for word in
-0.4 to 1.3 s in local runs. That is a single synthetic sample, not a benchmark.
+### Speech to text
+
+The 24 held-out dictations spoken by 6 text-to-speech voices (US, UK, two Indian, Australian and South African
+English), each clean and with background noise at 10 dB SNR: 288 recordings, 348 drug mentions (`eval/asr`).
+
+| Metric | Whisper alone | With drug-name correction |
+|---|---|---|
+| Word error rate | 9.7% | 8.9% |
+| Drug names transcribed correctly | 67.2% | 77.3% |
+| Drug names correct, clean audio | 70.1% | 83.3% |
+| Drug names correct, 10 dB noise | 64.4% | 71.3% |
+| Whisper time per recording, p50 | 0.26 s | 0.26 s |
+
+The corrector changed 40 recordings: 40 improved, 0 made worse, and it never produced a drug name that was not in
+the dictation. Testing on this set found two unsafe matches ("and said" to the brand Ansaid, "Caction" to the brand
+Capaction), so common words can no longer join into a drug name and brand names need a closer match. Synthetic
+voices are clearer than real doctors; `eval/asr/README.md` explains how to add real recordings.
 
 All cases are synthetic and small, so these numbers show the pipeline works and what each change did; they are not
 a clinical accuracy claim.
@@ -102,7 +117,7 @@ Optional Airflow and Superset containers: `docker compose --profile analytics up
 
 | Part | Command | Tests |
 |---|---|---|
-| NLP service | `cd backend/nlp-service && pytest` | 34 unit tests, Groq and RxNorm mocked; `tests/test_live.py` runs 4 more against the real APIs when `GROQ_API_KEY` is set |
+| NLP service | `cd backend/nlp-service && pytest` | 46 unit tests, Groq and RxNorm mocked; `tests/test_live.py` runs 4 more against the real APIs when `GROQ_API_KEY` is set |
 | API gateway | `cd backend/api-gateway && npm test` | 20 tests: auth, patient data isolation, AI routing, confirmed saves, CORS |
 | Prescription service | `cd backend/prescription-service && mvn test` | 4 JUnit tests: PDF output and validation |
 | Whole system | `scripts/smoke-test.sh <api-url> <doctor-code> [audio.wav]` | 17 end-to-end checks through the public API |

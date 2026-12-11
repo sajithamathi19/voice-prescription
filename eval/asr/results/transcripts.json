@@ -1,0 +1,2882 @@
+[
+ {
+  "id": "t-cough-syrup",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 4.6,
+  "latency_ms": 1594,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextromethorphan 10 ml at bedtime for 5 days."
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 4.6,
+  "latency_ms": 4741,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextromethorphan 10 ml at bedtime for 5 days."
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 5.1,
+  "latency_ms": 3138,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextromethorfen 10ml at bedtime for 5 days."
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 5.1,
+  "latency_ms": 337,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextromethorfen 10ml at bedtime for 5 days."
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 5.1,
+  "latency_ms": 316,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextromethofen 10 ml at bedtime for 5 days."
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 5.1,
+  "latency_ms": 300,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextra mothafen 10 ml at bedtime for 5 days."
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 5.0,
+  "latency_ms": 370,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextromethorphan 10ml at bedtime for 5 days"
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 5.0,
+  "latency_ms": 26450,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextromethorfan 10ml at bedtime for 5 days"
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 4.8,
+  "latency_ms": 61463,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night. Dextromethorfen 10 ml at bedtime for 5 days."
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 4.8,
+  "latency_ms": 11870,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextromethorfen 10 ml at bedtime for 5 days"
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 5.2,
+  "latency_ms": 19231,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night. Dextromethorfen 10 ml at bedtime for 5 days."
+ },
+ {
+  "id": "t-cough-syrup",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 5.2,
+  "latency_ms": 15350,
+  "reference": "Dry cough at night. Dextromethorphan 10 ml at bedtime for 5 days.",
+  "transcript": "Dry cough at night, dextrin the fourth and 10 milliliters at bedtime for 5 days."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 10.5,
+  "latency_ms": 21797,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 10.5,
+  "latency_ms": 3060,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95, increase lysinefril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning"
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 11.0,
+  "latency_ms": 8196,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95, increase lisinapril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 11.0,
+  "latency_ms": 1639,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95, increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 12.0,
+  "latency_ms": 1750,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95. Increase leasinapril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 12.0,
+  "latency_ms": 4221,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95, increase leasinapril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 10.8,
+  "latency_ms": 843,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 10.8,
+  "latency_ms": 407,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95, increase lisinopril to 20 mg once daily and add hydrochloropiazide 12.5 mg every morning."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 10.7,
+  "latency_ms": 2190,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95. Increase lisinapril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 10.7,
+  "latency_ms": 420,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95 Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning"
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 12.1,
+  "latency_ms": 1319,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95. Increase lisinapril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning."
+ },
+ {
+  "id": "t-bp-two",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 12.1,
+  "latency_ms": 407,
+  "reference": "Blood pressure still high at 150 over 95. Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning.",
+  "transcript": "Blood pressure still high at 150 over 95 Increase lisinopril to 20 mg once daily and add hydrochlorothiazide 12.5 mg every morning"
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 6.6,
+  "latency_ms": 391,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin, ear infection, start amoxil 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 6.6,
+  "latency_ms": 816,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin, ear infection, start amoxil 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 7.0,
+  "latency_ms": 424,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin or infection. Start amoxicill 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 7.0,
+  "latency_ms": 1652,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin or infection. Start amoxicill 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.1,
+  "latency_ms": 362,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin, ear infection, start amoxicill 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.1,
+  "latency_ms": 442,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin, ear infection, start amoxicill 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.4,
+  "latency_ms": 477,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to Penicillin Ear infection, start amoxil 500 mg 3 times a day for 7 days"
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.4,
+  "latency_ms": 367,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin, ear infection, start amoxicill 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 6.8,
+  "latency_ms": 346,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin, ear infection, start amoxil 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 6.8,
+  "latency_ms": 327,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin, ear infection, start amoxil 500 mg 3 times a day for 7 days"
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 7.3,
+  "latency_ms": 381,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin, air infection, start amoxicill 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-conflict-amox-brand",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 7.3,
+  "latency_ms": 314,
+  "reference": "Allergy to penicillin. Ear infection, start Amoxil 500 mg three times a day for 7 days.",
+  "transcript": "Allergy to penicillin, air infection, start anoxil 500 mg 3 times a day for 7 days."
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 5.7,
+  "latency_ms": 395,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfa allergy, acne, doxycycline 100 mg once daily for 6 weeks"
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 5.7,
+  "latency_ms": 334,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfa allergy, acne, doxycycline 100 mg once daily per 6 weeks"
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 5.8,
+  "latency_ms": 312,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfur allergy, acne, doxycycline 100 mg once daily for 6 weeks"
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 5.8,
+  "latency_ms": 1259,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfur allergy, acne, doxycycline 100 mg once daily for 6 weeks"
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.1,
+  "latency_ms": 383,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfur Allergy, Acne, Doxycycline 100 mg once daily for 6 weeks"
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.1,
+  "latency_ms": 304,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "sulfur allergy, acne, doxycycline 100 mg once daily for 6 weeks."
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 4.8,
+  "latency_ms": 435,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfur Allergy, Acne, Doc 100 mg once daily for 6 weeks"
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 4.8,
+  "latency_ms": 492,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfur Allergy, Acne, Doc 100 mb once daily for 6 weeks"
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 5.7,
+  "latency_ms": 411,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfur allergy, acne, doxycycline 100 mg once daily for 6 weeks"
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 5.7,
+  "latency_ms": 485,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfur allergy, acne, doxycycline 100 mg once daily for 6 weeks"
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 6.0,
+  "latency_ms": 525,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "sulfur allergy, acne, doxycycline 100 mg once daily for 6 weeks."
+ },
+ {
+  "id": "t-safe-sulfa",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 6.0,
+  "latency_ms": 603,
+  "reference": "Sulfa allergy. Acne, doxycycline 100 mg once daily for 6 weeks.",
+  "transcript": "Sulfur allergy, acne, doxycycline 100 mg once daily for 6 weeks."
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 4.7,
+  "latency_ms": 365,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep pharyngitis, penicillin v 500 mg KID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 4.7,
+  "latency_ms": 146529,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep tharyngitis, penicillin V 500 mg KID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 5.0,
+  "latency_ms": 322,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep Pharyngitis Penicillin V 500mg KID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 5.0,
+  "latency_ms": 264,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep pharyngitis, penicillin V 500 mg PID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 5.0,
+  "latency_ms": 275,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep Pharyngitis Penicillin V 500 mg KID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 5.0,
+  "latency_ms": 261,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep Pharyngitis, Penicillin V 500 mg KID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.6,
+  "latency_ms": 333,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Theoclois Therm Postpfilfilophobe Hasha 3 Penicillin V 500mg QID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.6,
+  "latency_ms": 268,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Here Cloris Thirm Post-Pilfilopho-Bhasha 3, penicillin B 500 mg QID for 10 days,"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 4.8,
+  "latency_ms": 354,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep Pharyngitis Penicillin V 500 mg KID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 4.8,
+  "latency_ms": 266,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep tharyngitis, penicillin V 500 mg KID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 5.2,
+  "latency_ms": 305,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep Pharyngitis, Penicillin V 500 mg KID for 10 days"
+ },
+ {
+  "id": "t-abbrev-qid",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 5.2,
+  "latency_ms": 226,
+  "reference": "Strep pharyngitis. Penicillin V 500 mg QID for 10 days.",
+  "transcript": "Strep tharyngitis, penicillin V 500 mg KID for 10 days"
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 5.6,
+  "latency_ms": 237,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 5.6,
+  "latency_ms": 228,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "Discontinue symphastatin because of muscle aches. Start rosavastatin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 6.0,
+  "latency_ms": 228,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 6.0,
+  "latency_ms": 236,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "discontinuosimvastatin because of muscle aches. Start rosuvastatin 10 mg adenite."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.2,
+  "latency_ms": 229,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "discontinue simvastatin because of muscle aches, start rosuvastatin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.2,
+  "latency_ms": 233,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 5.7,
+  "latency_ms": 278,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 5.7,
+  "latency_ms": 359,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "Discontinuous imbastatin because of muscle aches. Startrosubastatin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 6.0,
+  "latency_ms": 250,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "discontinue simvastitin because of muscle aches. Start rosavastitin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 6.0,
+  "latency_ms": 229,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "discontinue simvastitin because of muscle aches. Start rosavastitin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 6.2,
+  "latency_ms": 228,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night."
+ },
+ {
+  "id": "t-stopped-and-started",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 6.2,
+  "latency_ms": 238,
+  "reference": "Discontinue simvastatin because of muscle aches. Start rosuvastatin 10 mg at night.",
+  "transcript": "Discontinue some vastatine because of muscle aches, start rosovastatin 10 mg at night."
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 5.2,
+  "latency_ms": 235,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "Cetirizine 10 mg twice daily, no weight, once daily, for 2 weeks."
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 5.2,
+  "latency_ms": 232,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks."
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 5.4,
+  "latency_ms": 229,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks."
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 5.4,
+  "latency_ms": 241,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks."
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 5.5,
+  "latency_ms": 335,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "Satirizine 10 mg twice daily, no weight, once daily, for 2 weeks."
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 5.5,
+  "latency_ms": 259,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "Satirizine 10 mg twice daily, no way, once daily, for 2 weeks"
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 5.2,
+  "latency_ms": 295,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "cetirizine 10 mg twice daily, no weight, once daily, for 2 weeks,"
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 5.2,
+  "latency_ms": 276,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "cetirizine 10 mg twice daily, no weight, once daily, for 2 weeks,"
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 5.6,
+  "latency_ms": 256,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "cetirizine 10 mg twice daily, no weight, once daily, for 2 weeks."
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 5.6,
+  "latency_ms": 236,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "cetirizine 10 mg twice daily, no weight, once daily, for 2 weeks"
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 5.9,
+  "latency_ms": 239,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "cetirizine 10 mg twice daily, no weight, once daily, for 2 weeks."
+ },
+ {
+  "id": "t-correction-freq",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 5.9,
+  "latency_ms": 237,
+  "reference": "Cetirizine 10 mg twice daily, no wait, once daily, for 2 weeks.",
+  "transcript": "Cetirizine 10 mg twice daily, no weight, once daily, for 2 weeks."
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 6.2,
+  "latency_ms": 235,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever, give ibuprofen 400 mg every 8 hours as needed."
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 6.2,
+  "latency_ms": 239,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "If a patient is allergic to aspirin, give ibuprofen 400 mg every 8 hours as needed"
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 6.4,
+  "latency_ms": 509,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever, give ibuprofen 400 mg every 8 hours as needed."
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 6.4,
+  "latency_ms": 305,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever, give ibuprofen 400 mg every 8 hours as needed."
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.2,
+  "latency_ms": 241,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever, give ibuprofen for 100 mg every 8 hours as needed."
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.2,
+  "latency_ms": 241,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever, give ibuprofen for 100 mg every 8 hours as needed."
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.4,
+  "latency_ms": 305,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever Give ibuprofen 400 mg every hours as needed"
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.4,
+  "latency_ms": 260,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever give ibuprofen 400 mg every hours as needed."
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 6.2,
+  "latency_ms": 247,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever, give ibuprofen 400 mg every 8 hours as needed."
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 6.2,
+  "latency_ms": 292,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever, give ibuprofen 400 mg every 8 hours as needed"
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 6.9,
+  "latency_ms": 241,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever, give ibuprofen for 100 mg every 8 hours as needed."
+ },
+ {
+  "id": "t-conflict-aspirin",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 6.9,
+  "latency_ms": 265,
+  "reference": "Patient is allergic to aspirin. Fever, give ibuprofen 400 mg every 8 hours as needed.",
+  "transcript": "Patient is allergic to aspirin, fever, give ibuprofen 400 mg every 8 hours as needed."
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 6.0,
+  "latency_ms": 231,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted, sprained ankle, diclofenac gel apply 3 times daily for a week."
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 6.0,
+  "latency_ms": 231,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted, sprained ankle, diclofenac gel apply 3 times daily for a wee,"
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 6.5,
+  "latency_ms": 248,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted, sprained ankle, Daclofenac gel apply 3 times daily for a week."
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 6.5,
+  "latency_ms": 259,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted. Sprained ankle. Diclofenac gel apply 3 times daily for a week."
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.8,
+  "latency_ms": 237,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted, sprained ankle, diclofenac gel apply 3 times daily for a week."
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.8,
+  "latency_ms": 250,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted, strained ankle, Diclofenac gel apply 3 times daily for a week."
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 4.3,
+  "latency_ms": 244,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "and said intolerance noted, spank a gal apple times daily for a week,"
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 4.3,
+  "latency_ms": 261,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "and said in tolerance noted, spank a gala for times daily for a week"
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 6.3,
+  "latency_ms": 248,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted, sprained ankle, Diclofenac gel apply 3 times daily for a week."
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 6.3,
+  "latency_ms": 269,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted, strained ankle, Dclopinac gel apply 3 times daily for a wee,"
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 7.2,
+  "latency_ms": 400,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted. Sprained ankle, Diclofenac gel apply 3 times daily for a week."
+ },
+ {
+  "id": "t-conflict-ibuprofen-nsaid",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 7.2,
+  "latency_ms": 324,
+  "reference": "NSAID intolerance noted. Sprained ankle, diclofenac gel apply three times daily for a week.",
+  "transcript": "NSAID intolerance noted, sprained ankle, Diclofenac gel apply three times daily for a week."
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 6.7,
+  "latency_ms": 254,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest, fluids, no medication needed, return if fever lasts more than 3 days."
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 6.7,
+  "latency_ms": 244,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest, fluids, no medication needed, return at fever lasts more than 3 days,"
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 7.4,
+  "latency_ms": 267,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest, fluids, no medication needed, return if fever lasts more than 3 days."
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 7.4,
+  "latency_ms": 247,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest, fluids, no medication needed, return if fever lasts more than 3 days."
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.3,
+  "latency_ms": 243,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest, fluids, no medication needed, return if fever lasts more than 3 days."
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.3,
+  "latency_ms": 278,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest, 2 AIDS, no medication needed, return if fever lasts more than 3 days."
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.6,
+  "latency_ms": 304,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest fluids, no medication needed, return if fever lasts more than 3 days,"
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.6,
+  "latency_ms": 309,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, breast fluids, no medication needed, return if fever lasts more than 3 days,"
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 7.0,
+  "latency_ms": 252,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest, fluids, no medication needed, return if fever lasts more than 3 days."
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 7.0,
+  "latency_ms": 248,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest, fluids, no medication needed, maternity fever lasts more than 3 days"
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 8.0,
+  "latency_ms": 256,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, rest, fluids, no medication needed, return if fever lasts more than 3 days."
+ },
+ {
+  "id": "t-no-meds-advice",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 8.0,
+  "latency_ms": 248,
+  "reference": "Mild viral illness. Rest, fluids, no medication needed. Return if fever lasts more than 3 days.",
+  "transcript": "mild viral illness, wrist, fluids, no medication needed, return if fever lasts more than 3 days"
+ },
+ {
+  "id": "t-iron",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 7.3,
+  "latency_ms": 253,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia, ferrous sulfate 325 mg once daily for 3 months, recheck blood count."
+ },
+ {
+  "id": "t-iron",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 7.3,
+  "latency_ms": 238,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia, ferosulfate 325 mg once daily for 3 months, recheck blood count"
+ },
+ {
+  "id": "t-iron",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 8.1,
+  "latency_ms": 245,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia. Ferrosulfate 325 mg once daily for 3 months. Recheck blood count."
+ },
+ {
+  "id": "t-iron",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 8.1,
+  "latency_ms": 316,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia, ferrous sulfate 325 mg once daily for 3 months, recheck blood count."
+ },
+ {
+  "id": "t-iron",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 8.5,
+  "latency_ms": 259,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia Ferrous sulfate 325 mg once daily for 3 months Recheck blood count"
+ },
+ {
+  "id": "t-iron",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 8.5,
+  "latency_ms": 256,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia Ferrous sulfate 325 mg once daily for 3 months Recheck blood count"
+ },
+ {
+  "id": "t-iron",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.9,
+  "latency_ms": 342,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia, ferrous sulfate 325 mg once daily for 3 months, recheck blood count"
+ },
+ {
+  "id": "t-iron",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.9,
+  "latency_ms": 248,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia, ferrous sulfate 325 mg once daily for 3 months, recheck blood count."
+ },
+ {
+  "id": "t-iron",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 7.9,
+  "latency_ms": 267,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months. Recheck blood count."
+ },
+ {
+  "id": "t-iron",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 7.9,
+  "latency_ms": 242,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron deficiency anemia Ferrous sulfate 325 mg once daily for 3 months Recheck blood count"
+ },
+ {
+  "id": "t-iron",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 8.7,
+  "latency_ms": 255,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "iron deficiency anemia, ferrous sulfate 325 mg once daily for 3 months, recheck blood count."
+ },
+ {
+  "id": "t-iron",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 8.7,
+  "latency_ms": 252,
+  "reference": "Iron deficiency anemia. Ferrous sulfate 325 mg once daily for 3 months, recheck blood count.",
+  "transcript": "Iron Deficiency Anemia, ferosulfate 325 mg once daily for 3 months, recheck blood count"
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 4.2,
+  "latency_ms": 257,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency. Cholocalciferol 1000 units daily."
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 4.2,
+  "latency_ms": 233,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency, colocalciferol 1000 units daily"
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 4.3,
+  "latency_ms": 228,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency. Cholacolciferol 1000 units daily."
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 4.3,
+  "latency_ms": 233,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency, Cholocifiril 1000 units daily"
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 4.4,
+  "latency_ms": 233,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency, Cholacol Cipheral 1000 units daily"
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 4.4,
+  "latency_ms": 244,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency, Cholacol Cipheral 1000 units daily"
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 3.7,
+  "latency_ms": 238,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency, colic alciferol 1000 unit"
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 3.7,
+  "latency_ms": 230,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin B deficiency, colic alciparole 1000 unit"
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 4.2,
+  "latency_ms": 269,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency. Cholacolciferol 1000 units daily."
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 4.2,
+  "latency_ms": 246,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency, Cholacorcifera 1000 units daily"
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 4.6,
+  "latency_ms": 323,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency. Cholicorciferol 1000 units daily."
+ },
+ {
+  "id": "t-vitd",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 4.6,
+  "latency_ms": 250,
+  "reference": "Vitamin D deficiency. Cholecalciferol 1000 units daily.",
+  "transcript": "Vitamin D deficiency, Cholicholciferol 1000 units daily"
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 7.4,
+  "latency_ms": 300,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, iprotropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 7.4,
+  "latency_ms": 260,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, iprotropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 7.8,
+  "latency_ms": 256,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, iprotropium nebulizer every 6 hours and pridnisone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 7.8,
+  "latency_ms": 269,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, icrotropium nebulizer every 6 hours and pridnasone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.9,
+  "latency_ms": 248,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, iprotropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.9,
+  "latency_ms": 255,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, iprotropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.6,
+  "latency_ms": 328,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.6,
+  "latency_ms": 411,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 7.5,
+  "latency_ms": 242,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation. I-Protropium nebulizer every 6 hours and Pridnisone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 7.5,
+  "latency_ms": 254,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, ipotropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days"
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 8.5,
+  "latency_ms": 274,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, iprotropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days."
+ },
+ {
+  "id": "t-nebulizer",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 8.5,
+  "latency_ms": 285,
+  "reference": "COPD exacerbation. Ipratropium nebulizer every 6 hours and prednisone 40 mg daily for 5 days.",
+  "transcript": "COPD exacerbation, Iquotropium nebulizer every 6 hours and Pregnisone 40 mg daily for 5 days"
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 7.8,
+  "latency_ms": 296,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous Reaction to Cephalosporins Sinus Infection Cephuroxime 250 mg Twice Daily for 10 Days"
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 7.8,
+  "latency_ms": 249,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous reaction to cephalosporins, sinus infection, cepuroxime 250 mg twice daily for 10 days"
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 8.3,
+  "latency_ms": 268,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous reaction to cephalospirins. Sinus infection. Cephiroxime 250 mg twice daily for 10 days."
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 8.3,
+  "latency_ms": 292,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous reaction to cephalospirins. Sinus infection. Cephiroxin 250 mg twice daily for 10 days."
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 8.5,
+  "latency_ms": 254,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous reaction to cephalosporins. Sinus infection. Cephuroxime 250 mg twice daily for 10 days."
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 8.5,
+  "latency_ms": 259,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous Reaction to Cephalosporins Sinus Infection Cephiroxin 250 mg Twice Daily for 10 Days"
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.3,
+  "latency_ms": 308,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Caction to cephalosporins, sinus infection, cephiroxime, 250 mg twice daily for 10 days."
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.3,
+  "latency_ms": 341,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Caction to cephalosporins, sinus infection, cepuroxine, 250 mg twice daily for 10 days."
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 8.3,
+  "latency_ms": 248,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous reaction to cephalosporins. Sinus infection, cephiroxim 250 mg twice daily for 10 days."
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 8.3,
+  "latency_ms": 265,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous reaction to cephalosporins, sinus infection, cephiroxin 250 mg twice daily for 10 days"
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 8.7,
+  "latency_ms": 360,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous reaction to cephalosporins. Sinus infection, cephiroxem 250 mg twice daily for 10 days."
+ },
+ {
+  "id": "t-conflict-cefuroxime",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 8.7,
+  "latency_ms": 308,
+  "reference": "Previous reaction to cephalosporins. Sinus infection, cefuroxime 250 mg twice daily for 10 days.",
+  "transcript": "Previous reaction to cephalosporins, sinus infection, cetiroxin 250 mg twice daily for 10 days"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 3.9,
+  "latency_ms": 226,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prescribe Losartan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 3.9,
+  "latency_ms": 231,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prescribe Losartan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 4.0,
+  "latency_ms": 359,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prescribe low satan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 4.0,
+  "latency_ms": 313,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prescribe Losartan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 4.2,
+  "latency_ms": 263,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prescribe low sartan 50 mg once daily for blood pressure."
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 4.2,
+  "latency_ms": 234,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prescribed low sirtan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 3.6,
+  "latency_ms": 290,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Hello Sartan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 3.6,
+  "latency_ms": 236,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Hello Sartan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 3.8,
+  "latency_ms": 247,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prescribe LOSR 10 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 3.8,
+  "latency_ms": 358,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prespride low satan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 4.4,
+  "latency_ms": 243,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prescribed low sartan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-asr-spelling",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 4.4,
+  "latency_ms": 231,
+  "reference": "prescribe lo sar tan 50 milligram once daily for blood pressure",
+  "transcript": "Prescribed low satan 50 mg once daily for blood pressure"
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 12.9,
+  "latency_ms": 272,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, furosemide 40 mg every morning, carvidylol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mc once daily."
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 12.9,
+  "latency_ms": 272,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, furosemide 40 mg every morning, carbidylol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mc once daily."
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 13.2,
+  "latency_ms": 298,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart failure, furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mc once daily."
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 13.2,
+  "latency_ms": 272,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, gyrosamide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mF once daily."
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 13.5,
+  "latency_ms": 284,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mc once daily"
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 13.5,
+  "latency_ms": 276,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mc once daily."
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 10.5,
+  "latency_ms": 361,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, Furosi Every Morning Pbure 1.25 mg, 2-poparonolactone 25 mg once daily and potassium chloride 20 mg once daily"
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 10.5,
+  "latency_ms": 252,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, PuroC every morning, Pbure 1.25 mg, 2-popronolactone 25 mg once daily and potassium chloride 20 once daily."
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 13.1,
+  "latency_ms": 295,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, furosemide 40 mg every morning, carvedilil 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mc once daily."
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 13.1,
+  "latency_ms": 269,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart failure, furosemide 40 mg every morning, carbidyl 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mf once daily"
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 14.6,
+  "latency_ms": 281,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, Thurosemide 40 mg every morning, Carvedilil 6.25 mg twice daily, Spironolactone 25 mg once daily and Potassium Chloride 20 mEq once daily."
+ },
+ {
+  "id": "t-four-drugs",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 14.6,
+  "latency_ms": 282,
+  "reference": "Heart failure. Furosemide 40 mg every morning, carvedilol 6.25 mg twice daily, spironolactone 25 mg once daily and potassium chloride 20 mEq once daily.",
+  "transcript": "Heart Failure, Purosemide 40 mg every morning, Carvedilil 6.25 mg twice daily, Spironolactone 25 mg once daily and C-chloride 20 mF once daily."
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 4.9,
+  "latency_ms": 238,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection, fluconazole 150 mg single dose"
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 4.9,
+  "latency_ms": 233,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection, gluconazole 150 mg single dose"
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 5.2,
+  "latency_ms": 234,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection. Flucanazole 150 mg single dose."
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 5.2,
+  "latency_ms": 233,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection. Gluconazole 150 mg single dose."
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 5.6,
+  "latency_ms": 235,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection, fluconazole 150 mg single dose"
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 5.6,
+  "latency_ms": 227,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection, fluconazole 150 mg single dose"
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 3.9,
+  "latency_ms": 240,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection, fluconazole 150 mL"
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 3.9,
+  "latency_ms": 224,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection, fluconazole 150mL"
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 5.2,
+  "latency_ms": 238,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection. Flucanazole 150 mg single dose."
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 5.2,
+  "latency_ms": 233,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection, glucanazole 150 mg single dose"
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 5.5,
+  "latency_ms": 255,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection, fluconazole 150 mg single dose"
+ },
+ {
+  "id": "t-antifungal",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 5.5,
+  "latency_ms": 235,
+  "reference": "Vaginal yeast infection. Fluconazole 150 mg single dose.",
+  "transcript": "Vaginal yeast infection, gluconazole 150 mg single dose"
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 6.1,
+  "latency_ms": 280,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 6.1,
+  "latency_ms": 233,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "Opioid allergy documented, post-doc pain, morphine 5 mg every 4 hours as needed"
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 6.2,
+  "latency_ms": 305,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 6.2,
+  "latency_ms": 234,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.3,
+  "latency_ms": 282,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.3,
+  "latency_ms": 248,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "Opioid allergy documented, post-opcane, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.1,
+  "latency_ms": 255,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.1,
+  "latency_ms": 269,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 6.0,
+  "latency_ms": 238,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 6.0,
+  "latency_ms": 236,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed"
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 6.9,
+  "latency_ms": 249,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-conflict-morphine-opioid",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 6.9,
+  "latency_ms": 257,
+  "reference": "Opioid allergy documented. Post-op pain, morphine 5 mg every 4 hours as needed.",
+  "transcript": "opioid allergy documented, post-op pain, morphine 5 mg every 4 hours as needed."
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 3.7,
+  "latency_ms": 226,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glaucoma, latanopristi drops 1 drop in HI at night."
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 3.7,
+  "latency_ms": 338,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glaucoma, glutanocrist eye drops one drop in each eye at night."
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 3.8,
+  "latency_ms": 264,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glaucoma. Litanopristi drops 1 drop in each eye at night."
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 3.8,
+  "latency_ms": 243,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glaucoma, latanopristai drops 1 drop in each iadnose"
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 4.1,
+  "latency_ms": 252,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glaucoma, latanoprist eye drops one drop in each eye at night"
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 4.1,
+  "latency_ms": 281,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glaucoma, latanocrispe eye drops one drop in each eye at night."
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 3.9,
+  "latency_ms": 317,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glaucoma, latinoprost eye drops one drop in each eye at night"
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 3.9,
+  "latency_ms": 261,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glaucoma, platinoprost eye drops one drop in each eye at night"
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 3.9,
+  "latency_ms": 232,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "glaucoma. Le tenopristi drops one drop in each eye at night."
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 3.9,
+  "latency_ms": 242,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glorcona, la tenopristi drops one drop in each eye at night."
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 4.0,
+  "latency_ms": 244,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "glaucoma, latanoprist eye drops 1 drop in each eye at night."
+ },
+ {
+  "id": "t-eye-glaucoma",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 4.0,
+  "latency_ms": 2938,
+  "reference": "Glaucoma. Latanoprost eye drops one drop in each eye at night.",
+  "transcript": "Glaucoma, le tanipris eye drops one drop in each eye at night."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 5.6,
+  "latency_ms": 285,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "Wants to quit smoking, nicotine patch 21 mg every 24 hours for 6 weeks."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 5.6,
+  "latency_ms": 350,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "wants to quit smoking, nicotine patch 21 mg every 24 hours for 6 weeks."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 6.1,
+  "latency_ms": 236,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "Want to quit smoking? Nicotine patch 21 mg every 24 hours for 6 weeks."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 6.1,
+  "latency_ms": 252,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "Want to quit smoking? Nicotine patch 21 mg every 24 hours for 6 weeks."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.4,
+  "latency_ms": 241,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.4,
+  "latency_ms": 254,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.0,
+  "latency_ms": 319,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "wants to quit smoking, nicotine patch 21 mg every 24 hours for 6 weeks,"
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.0,
+  "latency_ms": 244,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "wants to quit smoking, nicotine patch 21 mg every 24 hours for 6 weeks,"
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 5.9,
+  "latency_ms": 260,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 5.9,
+  "latency_ms": 264,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "wants to quit smoking, nicotine patch 21 mg every 24 hours for 6 weeks."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 6.6,
+  "latency_ms": 253,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "wants to quit smoking, nicotine patch 21 mg every 24 hours for 6 weeks."
+ },
+ {
+  "id": "t-smoking",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 6.6,
+  "latency_ms": 242,
+  "reference": "Wants to quit smoking. Nicotine patch 21 mg every 24 hours for 6 weeks.",
+  "transcript": "wants to quit smoking, nicotine patch 21 mg every 24 hours for 6 weeks,"
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 6.3,
+  "latency_ms": 249,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 mcg every morning."
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 6.3,
+  "latency_ms": 289,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 mcg every morning"
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 6.6,
+  "latency_ms": 263,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning."
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 6.6,
+  "latency_ms": 255,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 micrograms every morning."
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.1,
+  "latency_ms": 255,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 mcg every morning."
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.1,
+  "latency_ms": 248,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 mcg every morning."
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.4,
+  "latency_ms": 317,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 mcg every morning"
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.4,
+  "latency_ms": 251,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 mcg every morning."
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 6.1,
+  "latency_ms": 253,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high. Increase levothyroxine from 75 to 100 mg every morning."
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 6.1,
+  "latency_ms": 244,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 mcg every morning"
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 7.0,
+  "latency_ms": 247,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 mcg every morning."
+ },
+ {
+  "id": "t-thyroid-increase",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 7.0,
+  "latency_ms": 254,
+  "reference": "TSH still high. Increase levothyroxine from 75 to 100 mcg every morning.",
+  "transcript": "TSH still high, increase levothyroxine from 75 to 100 mcg every morning."
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 7.0,
+  "latency_ms": 278,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days."
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 7.0,
+  "latency_ms": 241,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days"
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 7.4,
+  "latency_ms": 269,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days."
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 7.4,
+  "latency_ms": 244,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days."
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.4,
+  "latency_ms": 249,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days"
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.4,
+  "latency_ms": 260,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days"
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.3,
+  "latency_ms": 334,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days"
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.3,
+  "latency_ms": 245,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, sucrofloxacin 500 mg twice daily for 3 days"
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 7.3,
+  "latency_ms": 252,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days."
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 7.3,
+  "latency_ms": 245,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days."
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 7.8,
+  "latency_ms": 255,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days."
+ },
+ {
+  "id": "t-safe-cipro-other",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 7.8,
+  "latency_ms": 265,
+  "reference": "Allergic to azithromycin. Traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days.",
+  "transcript": "Allergic to azithromycin, traveler's diarrhea, ciprofloxacin 500 mg twice daily for 3 days"
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 6.6,
+  "latency_ms": 233,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "Okay so uh the patient says the arash is itchy so let's do umloradidine 10 mg once a day for about 10 days."
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 6.6,
+  "latency_ms": 247,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "Okay so uh the patient says the arash is itchy so let's do umloratidine 10 mg once a day for about 10 days"
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 7.0,
+  "latency_ms": 246,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "Okay so other patient says the urrache is itchy so let's do umloratadine 10 mg once a day for about 10 days."
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 7.0,
+  "latency_ms": 298,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "Okay so other patient says the urrache is itchy so let's do umloratadine 10 mg once a day for about 10 days."
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.3,
+  "latency_ms": 271,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "Okay so other patient says the rash is itchy so let's do amloratidine 10 mg once a day for about 10 days."
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.3,
+  "latency_ms": 299,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "Okay so other patient says the rash is itchy so let's do amloratidine 10 mg once a day for about 10 days."
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 6.7,
+  "latency_ms": 332,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "Theocloisthep acting mochampara patient says their rash is itchy so let's do U.M. loratadine 10 mg once"
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 6.7,
+  "latency_ms": 249,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "Here Chloris 3-Acting Locompera patient says here rash is achieved so let's do UM-loratadine 10mg 1.2mg"
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 6.8,
+  "latency_ms": 273,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "ok so other patient says the irash is itchy so let's do amloratidine 10 mg once a day for about 10 days."
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 6.8,
+  "latency_ms": 251,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "OK so other patient says B are rash is itchy so let's do umloratidine 10 mg once a day for about 10 days"
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 7.9,
+  "latency_ms": 256,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "ok so ah the patient says the eye rash is itchy so let's do amloratadine 10 mg once a day for about 10 days"
+ },
+ {
+  "id": "t-dictation-filler",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 7.9,
+  "latency_ms": 245,
+  "reference": "okay so uh the patient says the uh rash is itchy so let's do um loratadine ten milligrams once a day for about ten days",
+  "transcript": "Okay so ah the patient says the eye rash is itchy so let's do ah moratadine 10 mg once a day for about 10 days"
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "clean",
+  "seconds": 6.6,
+  "latency_ms": 239,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant. Continue folic acid 400 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Samantha",
+  "accent": "US",
+  "noise": "noise_10db",
+  "seconds": 6.6,
+  "latency_ms": 236,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant, continue folic acid 400 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "clean",
+  "seconds": 6.9,
+  "latency_ms": 365,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant. Continue folic acid for 100 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Daniel",
+  "accent": "UK",
+  "noise": "noise_10db",
+  "seconds": 6.9,
+  "latency_ms": 409,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant. Continue folic acid 400 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.1,
+  "latency_ms": 248,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant. Continue folic acid for 100 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Rishi",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.1,
+  "latency_ms": 276,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant. Continue folic acid for 100 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "clean",
+  "seconds": 7.1,
+  "latency_ms": 329,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant, continue folic acid 400 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Tara",
+  "accent": "India",
+  "noise": "noise_10db",
+  "seconds": 7.1,
+  "latency_ms": 285,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant, continue folic acid 400 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "clean",
+  "seconds": 6.9,
+  "latency_ms": 249,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant. Continue folic acid 400 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Karen",
+  "accent": "Australia",
+  "noise": "noise_10db",
+  "seconds": 6.9,
+  "latency_ms": 245,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant, continue folic acid 400 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "clean",
+  "seconds": 7.4,
+  "latency_ms": 320,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant. Continue folic acid for 100 mcg daily and start prenatal vitamins once daily."
+ },
+ {
+  "id": "t-pregnancy",
+  "voice": "Tessa",
+  "accent": "South Africa",
+  "noise": "noise_10db",
+  "seconds": 7.4,
+  "latency_ms": 272,
+  "reference": "Twelve weeks pregnant. Continue folic acid 400 micrograms daily and start prenatal vitamins once daily.",
+  "transcript": "12 weeks pregnant, continue folic acid for 100 mcg daily and start prenatal vitamins once daily."
+ }
+]

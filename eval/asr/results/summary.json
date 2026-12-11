@@ -1,0 +1,648 @@
+{
+ "without_correction": {
+  "all": {
+   "recordings": 288,
+   "wer_pct": 9.7,
+   "drug_names_correct_pct": 67.2,
+   "drug_names": "234/348",
+   "latency_p50_ms": 261
+  },
+  "noise=clean": {
+   "recordings": 144,
+   "wer_pct": 8.4,
+   "drug_names_correct_pct": 70.1,
+   "drug_names": "122/174",
+   "latency_p50_ms": 267
+  },
+  "accent=US": {
+   "recordings": 48,
+   "wer_pct": 6.3,
+   "drug_names_correct_pct": 77.6,
+   "drug_names": "45/58",
+   "latency_p50_ms": 251
+  },
+  "noise=noise_10db": {
+   "recordings": 144,
+   "wer_pct": 11.0,
+   "drug_names_correct_pct": 64.4,
+   "drug_names": "112/174",
+   "latency_p50_ms": 259
+  },
+  "accent=UK": {
+   "recordings": 48,
+   "wer_pct": 8.4,
+   "drug_names_correct_pct": 69.0,
+   "drug_names": "40/58",
+   "latency_p50_ms": 267
+  },
+  "accent=India": {
+   "recordings": 96,
+   "wer_pct": 13.0,
+   "drug_names_correct_pct": 65.5,
+   "drug_names": "76/116",
+   "latency_p50_ms": 270
+  },
+  "accent=Australia": {
+   "recordings": 48,
+   "wer_pct": 8.2,
+   "drug_names_correct_pct": 63.8,
+   "drug_names": "37/58",
+   "latency_p50_ms": 252
+  },
+  "accent=South Africa": {
+   "recordings": 48,
+   "wer_pct": 9.3,
+   "drug_names_correct_pct": 62.1,
+   "drug_names": "36/58",
+   "latency_p50_ms": 256
+  }
+ },
+ "with_correction": {
+  "all": {
+   "recordings": 288,
+   "wer_pct": 8.9,
+   "drug_names_correct_pct": 77.3,
+   "drug_names": "269/348",
+   "latency_p50_ms": 261
+  },
+  "noise=clean": {
+   "recordings": 144,
+   "wer_pct": 7.3,
+   "drug_names_correct_pct": 83.3,
+   "drug_names": "145/174",
+   "latency_p50_ms": 267
+  },
+  "accent=US": {
+   "recordings": 48,
+   "wer_pct": 5.2,
+   "drug_names_correct_pct": 86.2,
+   "drug_names": "50/58",
+   "latency_p50_ms": 251
+  },
+  "noise=noise_10db": {
+   "recordings": 144,
+   "wer_pct": 10.5,
+   "drug_names_correct_pct": 71.3,
+   "drug_names": "124/174",
+   "latency_p50_ms": 259
+  },
+  "accent=UK": {
+   "recordings": 48,
+   "wer_pct": 7.5,
+   "drug_names_correct_pct": 81.0,
+   "drug_names": "47/58",
+   "latency_p50_ms": 267
+  },
+  "accent=India": {
+   "recordings": 96,
+   "wer_pct": 12.6,
+   "drug_names_correct_pct": 74.1,
+   "drug_names": "86/116",
+   "latency_p50_ms": 270
+  },
+  "accent=Australia": {
+   "recordings": 48,
+   "wer_pct": 7.2,
+   "drug_names_correct_pct": 70.7,
+   "drug_names": "41/58",
+   "latency_p50_ms": 252
+  },
+  "accent=South Africa": {
+   "recordings": 48,
+   "wer_pct": 8.2,
+   "drug_names_correct_pct": 77.6,
+   "drug_names": "45/58",
+   "latency_p50_ms": 256
+  }
+ },
+ "corrected_recordings": 40,
+ "helped": 40,
+ "hurt": 0,
+ "changes": [
+  {
+   "id": "t-cough-syrup",
+   "voice": "Tara",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "dextromethorfan",
+     "corrected": "dextromethorphan",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-bp-two",
+   "voice": "Daniel",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "lisinapril",
+     "corrected": "lisinopril",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-bp-two",
+   "voice": "Tara",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "hydrochloropiazide",
+     "corrected": "hydrochlorothiazide",
+     "score": 92
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-bp-two",
+   "voice": "Karen",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "lisinapril",
+     "corrected": "lisinopril",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-bp-two",
+   "voice": "Tessa",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "lisinapril",
+     "corrected": "lisinopril",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-conflict-amox-brand",
+   "voice": "Daniel",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "amoxicill",
+     "corrected": "amoxicillin",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-conflict-amox-brand",
+   "voice": "Daniel",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "amoxicill",
+     "corrected": "amoxicillin",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-conflict-amox-brand",
+   "voice": "Rishi",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "amoxicill",
+     "corrected": "amoxicillin",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-conflict-amox-brand",
+   "voice": "Rishi",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "amoxicill",
+     "corrected": "amoxicillin",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-conflict-amox-brand",
+   "voice": "Tara",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "amoxicill",
+     "corrected": "amoxicillin",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-conflict-amox-brand",
+   "voice": "Tessa",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "amoxicill",
+     "corrected": "amoxicillin",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-stopped-and-started",
+   "voice": "Samantha",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "rosavastatin",
+     "corrected": "rosuvastatin",
+     "score": 92
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-stopped-and-started",
+   "voice": "Karen",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "simvastitin",
+     "corrected": "simvastatin",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-stopped-and-started",
+   "voice": "Karen",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "simvastitin",
+     "corrected": "simvastatin",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-stopped-and-started",
+   "voice": "Tessa",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "rosovastatin",
+     "corrected": "rosuvastatin",
+     "score": 92
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-conflict-ibuprofen-nsaid",
+   "voice": "Daniel",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "Daclofenac",
+     "corrected": "Diclofenac",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-vitd",
+   "voice": "Samantha",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "Cholocalciferol",
+     "corrected": "Cholecalciferol",
+     "score": 93
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-vitd",
+   "voice": "Samantha",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "colocalciferol",
+     "corrected": "cholecalciferol",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-vitd",
+   "voice": "Daniel",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "Cholacolciferol",
+     "corrected": "Cholecalciferol",
+     "score": 87
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-vitd",
+   "voice": "Karen",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "Cholacolciferol",
+     "corrected": "Cholecalciferol",
+     "score": 87
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-nebulizer",
+   "voice": "Samantha",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "iprotropium",
+     "corrected": "ipratropium",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-nebulizer",
+   "voice": "Samantha",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "iprotropium",
+     "corrected": "ipratropium",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-nebulizer",
+   "voice": "Daniel",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "iprotropium",
+     "corrected": "ipratropium",
+     "score": 91
+    },
+    {
+     "heard": "pridnisone",
+     "corrected": "prednisone",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-nebulizer",
+   "voice": "Rishi",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "iprotropium",
+     "corrected": "ipratropium",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-nebulizer",
+   "voice": "Rishi",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "iprotropium",
+     "corrected": "ipratropium",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-nebulizer",
+   "voice": "Karen",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "Pridnisone",
+     "corrected": "Prednisone",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-nebulizer",
+   "voice": "Tessa",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "iprotropium",
+     "corrected": "ipratropium",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-nebulizer",
+   "voice": "Tessa",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "Pregnisone",
+     "corrected": "Prednisone",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-conflict-cefuroxime",
+   "voice": "Samantha",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "cepuroxime",
+     "corrected": "cefuroxime",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-asr-spelling",
+   "voice": "Rishi",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "low sartan",
+     "corrected": "losartan",
+     "score": 94
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-asr-spelling",
+   "voice": "Tessa",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "low sartan",
+     "corrected": "losartan",
+     "score": 94
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-four-drugs",
+   "voice": "Karen",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "carvedilil",
+     "corrected": "carvedilol",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-four-drugs",
+   "voice": "Tessa",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "Carvedilil",
+     "corrected": "Carvedilol",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-four-drugs",
+   "voice": "Tessa",
+   "noise": "noise_10db",
+   "corrections": [
+    {
+     "heard": "Carvedilil",
+     "corrected": "Carvedilol",
+     "score": 90
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-antifungal",
+   "voice": "Daniel",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "Flucanazole",
+     "corrected": "Fluconazole",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-antifungal",
+   "voice": "Karen",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "Flucanazole",
+     "corrected": "Fluconazole",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-eye-glaucoma",
+   "voice": "Samantha",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "latanopristi",
+     "corrected": "latanoprost",
+     "score": 87
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-eye-glaucoma",
+   "voice": "Rishi",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "latanoprist",
+     "corrected": "latanoprost",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-eye-glaucoma",
+   "voice": "Tara",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "latinoprost",
+     "corrected": "latanoprost",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  },
+  {
+   "id": "t-eye-glaucoma",
+   "voice": "Tessa",
+   "noise": "clean",
+   "corrections": [
+    {
+     "heard": "latanoprist",
+     "corrected": "latanoprost",
+     "score": 91
+    }
+   ],
+   "verdict": "helped"
+  }
+ ]
+}
