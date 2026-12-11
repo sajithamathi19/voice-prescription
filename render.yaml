@@ -1,0 +1,58 @@
+# Render Blueprint: the three backend services on the free plan.
+# Postgres lives on Neon (free) and the frontend on Vercel (free).
+# Values marked sync: false are entered once in the Render dashboard when the Blueprint is created.
+envVarGroups:
+  - name: scriptmd-shared
+    envVars:
+      - key: INTERNAL_SERVICE_TOKEN
+        generateValue: true
+
+services:
+  - type: web
+    name: scriptmd-api
+    runtime: docker
+    plan: free
+    rootDir: backend/api-gateway
+    healthCheckPath: /health
+    envVars:
+      - fromGroup: scriptmd-shared
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DOCTOR_ACCESS_CODE
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: NLP_SERVICE_URL
+        value: https://scriptmd-nlp.onrender.com
+      - key: PRESCRIPTION_SERVICE_URL
+        value: https://scriptmd-prescriptions.onrender.com
+      - key: ALLOWED_ORIGINS
+        sync: false
+
+  - type: web
+    name: scriptmd-nlp
+    runtime: docker
+    plan: free
+    rootDir: backend/nlp-service
+    healthCheckPath: /health
+    envVars:
+      - fromGroup: scriptmd-shared
+      - key: GROQ_API_KEY
+        sync: false
+
+  - type: web
+    name: scriptmd-prescriptions
+    runtime: docker
+    plan: free
+    rootDir: backend/prescription-service
+    healthCheckPath: /api/prescriptions/health
+    envVars:
+      - fromGroup: scriptmd-shared
+      - key: SPRING_DATASOURCE_URL
+        sync: false
+      - key: SPRING_DATASOURCE_USERNAME
+        sync: false
+      - key: SPRING_DATASOURCE_PASSWORD
+        sync: false

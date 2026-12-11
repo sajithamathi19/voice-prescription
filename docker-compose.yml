@@ -1,7 +1,7 @@
-version: '3.8'
-
+# Local stack: docker compose up --build, then open http://localhost:5173
+# Needs GROQ_API_KEY in a .env file next to this one (free key from console.groq.com).
+# Optional analytics containers (Airflow, Superset): docker compose --profile analytics up
 services:
-
   postgres:
     image: postgres:16
     container_name: scriptmd-postgres
@@ -9,59 +9,61 @@ services:
       POSTGRES_DB: scriptmd
       POSTGRES_USER: scriptmd_user
       POSTGRES_PASSWORD: scriptmd123
-    ports:
-      - "5432:5432"
+    ports: ["5432:5432"]
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scriptmd_user -d scriptmd"]
+      interval: 3s
+      retries: 20
 
   api-gateway:
     build: ./backend/api-gateway
     container_name: scriptmd-api-gateway
-    ports:
-      - "3000:3000"
+    ports: ["3000:3000"]
     environment:
+      NODE_ENV: development
       PORT: 3000
-      JWT_SECRET: scriptmd-secret-key
-      DOCTOR_ACCESS_CODE: SCRIPTMD2026
+      JWT_SECRET: local-dev-jwt-secret
+      DOCTOR_ACCESS_CODE: SCRIPTMD-DEV
+      INTERNAL_SERVICE_TOKEN: local-dev-internal-token
       DB_HOST: postgres
-      DB_PORT: 5432
-      DB_NAME: scriptmd
-      DB_USER: scriptmd_user
       DB_PASSWORD: scriptmd123
+      NLP_SERVICE_URL: http://nlp-service:8000
+      PRESCRIPTION_SERVICE_URL: http://prescription-service:8080
+      ALLOWED_ORIGINS: http://localhost:5173
     depends_on:
-      - postgres
+      postgres: { condition: service_healthy }
 
   nlp-service:
     build: ./backend/nlp-service
     container_name: scriptmd-nlp-service
-    ports:
-      - "8000:8000"
     environment:
-      GROQ_API_KEY: ${GROQ_API_KEY}
+      GROQ_API_KEY: ${GROQ_API_KEY:?Set GROQ_API_KEY in .env}
+      INTERNAL_SERVICE_TOKEN: local-dev-internal-token
 
   prescription-service:
     build: ./backend/prescription-service
     container_name: scriptmd-prescription-service
-    ports:
-      - "8080:8080"
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/scriptmd
       SPRING_DATASOURCE_USERNAME: scriptmd_user
       SPRING_DATASOURCE_PASSWORD: scriptmd123
-      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+      INTERNAL_SERVICE_TOKEN: local-dev-internal-token
     depends_on:
-      - postgres
+      postgres: { condition: service_healthy }
 
   frontend:
-    build: ./frontend
+    build:
+      context: ./frontend
+      args: { VITE_API_URL: "http://localhost:3000" }
     container_name: scriptmd-frontend
-    ports:
-      - "5173:5173"
-    depends_on:
-      - api-gateway
+    ports: ["5173:80"]
+    depends_on: [api-gateway]
 
   airflow:
+    profiles: ["analytics"]
     image: apache/airflow:2.8.0
     container_name: scriptmd-airflow
     environment:
@@ -70,24 +72,21 @@ services:
       AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
     volumes:
       - ./airflow/dags:/opt/airflow/dags
-    ports:
-      - "8081:8080"
-    depends_on:
-      - postgres
+    ports: ["8081:8080"]
+    depends_on: [postgres]
     command: >
       bash -c "airflow db init &&
                airflow users create --username admin --password admin --firstname Admin --lastname User --role Admin --email admin@scriptmd.com &&
                airflow webserver & airflow scheduler"
 
   superset:
+    profiles: ["analytics"]
     build: ./docker/superset
     container_name: scriptmd-superset
-    ports:
-      - "8088:8088"
+    ports: ["8088:8088"]
     environment:
       SUPERSET_SECRET_KEY: scriptmd-superset-secret
-    depends_on:
-      - postgres
+    depends_on: [postgres]
 
 volumes:
   postgres_data:
