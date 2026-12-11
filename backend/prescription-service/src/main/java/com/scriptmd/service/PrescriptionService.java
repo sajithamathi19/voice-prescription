@@ -1,48 +1,47 @@
 package com.scriptmd.service;
+
 import com.itextpdf.text.*;
 import com.itextpdf.text.pdf.*;
 import com.itextpdf.text.pdf.draw.LineSeparator;
 import com.scriptmd.model.Prescription;
 import com.scriptmd.repository.PrescriptionRepository;
-import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
+
 import java.io.ByteArrayOutputStream;
+import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 
 @Service
 public class PrescriptionService {
 
-    @Autowired
-    private PrescriptionRepository repository;
+    private final PrescriptionRepository repository;
 
-    // Save prescription to database
-    public Prescription save(Prescription prescription) {
-        return repository.save(prescription);
+    public PrescriptionService(PrescriptionRepository repository) {
+        this.repository = repository;
     }
 
-    // Get all prescriptions newest first
-    public List<Prescription> getAll() {
-        return repository.findAllByOrderByCreatedAtDesc();
+    public Prescription save(Prescription p) {
+        if (p.getPatientId() == null) throw new IllegalArgumentException("patientId is required");
+        if (p.getMedicine() == null || p.getMedicine().isBlank()) throw new IllegalArgumentException("medicine is required");
+        return repository.save(p);
     }
 
-    // Get one prescription by its ID
     public Prescription getById(Long id) {
         return repository.findById(id).orElse(null);
     }
 
-    // Get all prescriptions for one patient using ID
     public List<Prescription> getByPatientId(Long patientId) {
-        return repository.findByPatientId(patientId);
+        return repository.findByPatientIdOrderByCreatedAtDesc(patientId);
     }
 
-    // Search prescriptions by patient name
-    public List<Prescription> searchByPatientName(String name) {
-        return repository.findByPatientNameContaining(name);
+    public List<Prescription> getRecentForDoctor(Long doctorId, int limit) {
+        int size = Math.max(1, Math.min(limit, 100));
+        return repository.findByDoctorIdOrderByCreatedAtDesc(doctorId, PageRequest.of(0, size));
     }
 
-    // Generate PDF for a prescription
-    public byte[] generatePdf(Prescription p) throws Exception {
+    public byte[] generatePdf(Prescription p) throws DocumentException {
         ByteArrayOutputStream out = new ByteArrayOutputStream();
         Document document = new Document(PageSize.A4);
         PdfWriter.getInstance(document, out);
@@ -54,46 +53,55 @@ public class PrescriptionService {
         Font smallFont  = new Font(Font.FontFamily.HELVETICA, 9,  Font.ITALIC);
 
         DateTimeFormatter fmt = DateTimeFormatter.ofPattern("MMMM dd, yyyy HH:mm");
+        LocalDateTime created = p.getCreatedAt() != null ? p.getCreatedAt() : LocalDateTime.now();
 
         Paragraph title = new Paragraph("ScriptMD Medical Prescription", titleFont);
         title.setAlignment(Element.ALIGN_CENTER);
         document.add(title);
-        document.add(new Paragraph("Generated: " + p.getCreatedAt().format(fmt), smallFont));
-        document.add(Chunk.NEWLINE);
+        document.add(new Paragraph("Generated: " + created.format(fmt), smallFont));
         document.add(new Chunk(new LineSeparator()));
         document.add(Chunk.NEWLINE);
 
-        document.add(new Paragraph("Patient: " + p.getPatientName(), headerFont));
-        document.add(new Paragraph("Patient ID: " + p.getPatientId(), headerFont));
-        document.add(new Paragraph("Doctor: "  + p.getDoctorName(),  headerFont));
+        document.add(new Paragraph("Patient: " + orDash(p.getPatientName()) + "   (ID " + p.getPatientId() + ")", headerFont));
+        document.add(new Paragraph("Doctor: " + orDash(p.getDoctorName()), headerFont));
         document.add(Chunk.NEWLINE);
 
-        document.add(new Paragraph("Symptoms", headerFont));
-        document.add(new Paragraph(p.getSymptoms() != null ? p.getSymptoms() : "Not specified", normalFont));
-        document.add(Chunk.NEWLINE);
-
-        document.add(new Paragraph("Medicine Prescribed", headerFont));
-        document.add(new Paragraph(p.getMedicine(), normalFont));
-        document.add(Chunk.NEWLINE);
+        section(document, "Diagnosis", p.getDiagnosis(), headerFont, normalFont);
+        section(document, "Symptoms", p.getSymptoms(), headerFont, normalFont);
+        section(document, "Known allergies", p.getAllergies(), headerFont, normalFont);
+        section(document, "Medicine prescribed", p.getMedicine(), headerFont, normalFont);
 
         PdfPTable table = new PdfPTable(3);
         table.setWidthPercentage(100);
         BaseColor lightBlue = new BaseColor(173, 216, 230);
-
-        addCell(table, "Dosage",    headerFont, lightBlue);
+        addCell(table, "Dosage", headerFont, lightBlue);
         addCell(table, "Frequency", headerFont, lightBlue);
-        addCell(table, "Duration",  headerFont, lightBlue);
-        addCell(table, p.getDosage()    != null ? p.getDosage()    : "-", normalFont, BaseColor.WHITE);
-        addCell(table, p.getFrequency() != null ? p.getFrequency() : "-", normalFont, BaseColor.WHITE);
-        addCell(table, p.getDuration()  != null ? p.getDuration()  : "-", normalFont, BaseColor.WHITE);
+        addCell(table, "Duration", headerFont, lightBlue);
+        addCell(table, orDash(p.getDosage()), normalFont, BaseColor.WHITE);
+        addCell(table, orDash(p.getFrequency()), normalFont, BaseColor.WHITE);
+        addCell(table, orDash(p.getDuration()), normalFont, BaseColor.WHITE);
         document.add(table);
         document.add(Chunk.NEWLINE);
 
-        document.add(new Chunk(new LineSeparator()));
-        document.add(new Paragraph("Generated by ScriptMD AI System | Prescription ID: #" + p.getId(), smallFont));
+        section(document, "Follow up", p.getFollowUp(), headerFont, normalFont);
+        section(document, "Doctor notes", p.getDoctorNotes(), headerFont, normalFont);
 
+        document.add(new Chunk(new LineSeparator()));
+        document.add(new Paragraph("Generated by ScriptMD | Prescription ID #" + p.getId()
+                + " | AI-assisted draft, reviewed and confirmed by the prescribing doctor", smallFont));
         document.close();
         return out.toByteArray();
+    }
+
+    private static String orDash(String s) {
+        return s == null || s.isBlank() ? "-" : s;
+    }
+
+    private void section(Document doc, String label, String value, Font h, Font n) throws DocumentException {
+        if (value == null || value.isBlank()) return;
+        doc.add(new Paragraph(label, h));
+        doc.add(new Paragraph(value, n));
+        doc.add(Chunk.NEWLINE);
     }
 
     private void addCell(PdfPTable table, String text, Font font, BaseColor bg) {

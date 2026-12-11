@@ -1,42 +1,15 @@
-# Step 1 — Use a 2-stage build
-# Stage 1: BUILD stage — compiles the Java code
-# Stage 2: RUN stage — runs the compiled code
-# Why 2 stages? The build stage needs Maven + JDK (big)
-# The run stage only needs JRE (small)
-# Final container is much smaller this way
-
-# ── STAGE 1: BUILD ──
-# eclipse-temurin = official Java distribution
-# 17-jdk = Java 17 with full development kit
-FROM eclipse-temurin:17-jdk AS build
-
-# Create /app folder
+# Build with Maven, run on a small JRE image.
+FROM maven:3.9-eclipse-temurin-17 AS build
 WORKDIR /app
-
-# Copy Maven wrapper and pom.xml first
 COPY pom.xml .
-
-# Copy source code
+RUN mvn -q dependency:go-offline
 COPY src ./src
+RUN mvn -q package -DskipTests
 
-# Build the app — creates a .jar file in target/ folder
-# -DskipTests = don't run tests during build (saves time)
-RUN apt-get update && apt-get install -y maven && \
-    mvn package -DskipTests
-
-# ── STAGE 2: RUN ──
-# Only needs JRE (Java Runtime) — much smaller than JDK
 FROM eclipse-temurin:17-jre
-
 WORKDIR /app
-
-# Copy ONLY the built .jar file from Stage 1
-# Everything else (Maven, source code) is left behind
 COPY --from=build /app/target/*.jar app.jar
-
-# Tell Docker this container uses port 8080
 EXPOSE 8080
-
-# Start Spring Boot
-# Same as "java -jar app.jar" in your terminal
-CMD ["java", "-jar", "app.jar"]
+# Render's free instances have 512 MB; keep the heap well under that.
+ENV JAVA_OPTS="-Xmx300m -XX:+UseSerialGC -XX:TieredStopAtLevel=1"
+CMD ["sh", "-c", "java $JAVA_OPTS -jar app.jar"]
