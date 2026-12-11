@@ -7,6 +7,8 @@ the patient can view it and download a PDF.
 
 **Live demo:** https://scriptmd.onrender.com (free hosting: the first request after a quiet period takes about a minute while the services wake up; see [DEPLOY.md](DEPLOY.md))
 
+Your doctor access code is MD-165D3B3A
+
 ## How it works
 
 ```
