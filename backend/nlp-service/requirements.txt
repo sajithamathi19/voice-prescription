@@ -1,6 +1,7 @@
-fastapi
-uvicorn
-groq
-python-dotenv
-requests
-pydantic
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+groq==0.13.1
+python-dotenv==1.0.1
+requests==2.32.3
+pydantic==2.10.4
+python-multipart==0.0.20
