@@ -254,8 +254,8 @@ function createApp({ db, fetchImpl = fetch, config }) {
     try {
       const r = await callService(`${nlpUrl}/transcribe`, { method: 'POST', headers: internalHeaders(), body: form }, nlpTimeoutMs);
       if (r.status !== 200) return res.status(502).json({ message: r.body?.detail || 'Transcription failed' });
-      const { text, no_speech, low_confidence, latency_ms } = r.body;
-      return res.json({ text, no_speech, low_confidence, latency_ms });
+      const { text, no_speech, low_confidence, corrections = [], latency_ms } = r.body;
+      return res.json({ text, no_speech, low_confidence, corrections, latency_ms });
     } catch (err) {
       const timeout = err.name === 'TimeoutError' || err.name === 'AbortError';
       return res.status(timeout ? 504 : 502).json({ message: timeout ? 'Transcription timed out' : 'Speech service unreachable' });

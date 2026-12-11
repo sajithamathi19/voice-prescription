@@ -12,3 +12,4 @@ target/
 .DS_Store
 *.pem
 backend/api-gateway/temp_audio.wav
+eval/asr/audio/

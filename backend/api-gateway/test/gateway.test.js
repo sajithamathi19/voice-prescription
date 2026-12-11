@@ -166,12 +166,13 @@ describe('AI routes', () => {
     const app = build([], [['http://nlp/transcribe', async (u, o) => {
       const file = o.body.get('audio');
       assert.equal(file.size, 4);
-      return json(200, { text: 'patient has fever', latency_ms: 500 });
+      return json(200, { text: 'patient has fever', latency_ms: 500, corrections: [{ heard: 'lo sar tan', corrected: 'losartan' }] });
     }]]);
     const res = await request(app).post('/transcribe').set('Authorization', DOCTOR)
       .attach('audio', Buffer.from('abcd'), { filename: 'd.webm', contentType: 'audio/webm' });
     assert.equal(res.status, 200);
     assert.equal(res.body.text, 'patient has fever');
+    assert.equal(res.body.corrections[0].corrected, 'losartan');
   });
 
   test('transcribe without audio is a 400', async () => {

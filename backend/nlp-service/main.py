@@ -335,6 +335,81 @@ def clean_transcript(result) -> tuple[str, int, bool]:
     return text, dropped, low_confidence
 
 
+# ── Drug-name correction for speech-recognition slips ("azithro my sin" -> "azithromycin") ──
+# Word lists are built from RxNorm by scripts/build_drug_vocab.py.
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DRUG_CORRECTION = os.getenv("DRUG_NAME_CORRECTION", "on") != "off"
+SINGLE_WORD_CUTOFF = 86  # one misheard word, e.g. "amoxicilin"
+SPLIT_WORD_CUTOFF = 90   # a drug heard as 2-3 words, e.g. "lo sar tan"
+_WORD_RE = re.compile(r"[A-Za-z]+")
+_SAME_SOUND = {"c": "k", "k": "k", "s": "k", "z": "k"}  # "seti rizine" -> cetirizine
+
+
+def _first_sound(word: str) -> str:
+    return _SAME_SOUND.get(word[:1], word[:1])
+
+
+@lru_cache(maxsize=1)
+def _word_lists() -> tuple[list[str], frozenset, frozenset]:
+    def load(name):
+        path = os.path.join(HERE, name)
+        if not os.path.exists(path):
+            return []
+        with open(path) as f:
+            return [w.strip() for w in f if w.strip()]
+
+    vocab = load("drug_vocab.txt")
+    return vocab, frozenset(vocab), frozenset(load("english_guard.txt"))
+
+
+def correct_drug_names(text: str) -> tuple[str, list[dict]]:
+    """Replace words that are near-misses of an RxNorm drug name. Returns (text, corrections)."""
+    if not DRUG_CORRECTION or not text:
+        return text, []
+    from rapidfuzz import fuzz, process
+
+    vocab, vocab_set, guard = _word_lists()
+    if not vocab:
+        return text, []
+    words = list(_WORD_RE.finditer(text))
+    out, corrections, last, i = [], [], 0, 0
+    while i < len(words):
+        replaced = False
+        for span in (3, 2, 1):
+            group = words[i:i + span]
+            if len(group) < span:
+                continue
+            # the words of a split drug name must sit next to each other (only spaces or hyphens between)
+            if span > 1 and any(text[a.end():b.start()].strip(" -") for a, b in zip(group, group[1:])):
+                continue
+            pieces = [g.group().lower() for g in group]
+            joined = "".join(pieces)
+            if len(joined) < 6 or joined in vocab_set and span == 1:
+                continue
+            if span == 1 and (joined in guard):
+                continue
+            if span > 1 and any(p in vocab_set for p in pieces):
+                continue  # already contains a real drug word; leave it
+            cutoff = SINGLE_WORD_CUTOFF if span == 1 else SPLIT_WORD_CUTOFF
+            hit = process.extractOne(joined, vocab, scorer=fuzz.ratio, score_cutoff=cutoff)
+            if not hit or _first_sound(hit[0]) != _first_sound(joined):
+                continue  # speech errors rarely change the first sound; this blocks many false matches
+            original = text[group[0].start():group[-1].end()]
+            fixed = hit[0].capitalize() if original[:1].isupper() else hit[0]
+            if fixed.lower() == original.lower():
+                continue
+            out.append(text[last:group[0].start()])
+            out.append(fixed)
+            corrections.append({"heard": original, "corrected": fixed, "score": round(hit[1])})
+            last, i, replaced = group[-1].end(), i + span, True
+            break
+        if not replaced:
+            i += 1
+    out.append(text[last:])
+    return "".join(out), corrections
+
+
 @app.post("/transcribe", dependencies=[Depends(require_internal_token)])
 async def transcribe(audio: UploadFile = File(...)):
     started = time.perf_counter()
@@ -358,8 +433,10 @@ async def transcribe(audio: UploadFile = File(...)):
     except Exception as err:  # Groq SDK raises several types; surface one clear error
         raise HTTPException(502, f"transcription failed: {str(err)[:200]}")
     text, dropped, low_confidence = clean_transcript(result)
+    text, corrections = correct_drug_names(text)
     return {
         "text": text,
+        "corrections": corrections,
         "no_speech": not text,
         "low_confidence": low_confidence,
         "dropped_segments": dropped,

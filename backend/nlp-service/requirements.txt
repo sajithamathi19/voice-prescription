@@ -5,3 +5,4 @@ python-dotenv==1.0.1
 requests==2.32.3
 pydantic==2.10.4
 python-multipart==0.0.20
+rapidfuzz==3.11.0

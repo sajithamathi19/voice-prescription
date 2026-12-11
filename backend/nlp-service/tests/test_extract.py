@@ -227,3 +227,35 @@ def test_low_confidence_is_flagged():
     mumbled = SimpleNamespace(text="", segments=[{"text": " PEN", "no_speech_prob": 0.0, "avg_logprob": -1.33}])
     assert main.clean_transcript(clear)[2] is False
     assert main.clean_transcript(mumbled)[2] is True
+
+
+@pytest.mark.parametrize("heard, expected", [
+    ("prescribe azithro my sin 500 mg", "prescribe azithromycin 500 mg"),
+    ("prescribe lo sar tan 50 mg", "prescribe losartan 50 mg"),
+    ("start amoxicilin 500 mg", "start amoxicillin 500 mg"),
+    ("Metforman 500 mg", "Metformin 500 mg"),
+    ("give seti rizine 10 mg at night", "give cetirizine 10 mg at night"),
+])
+def test_misheard_drug_names_are_corrected(heard, expected):
+    assert main.correct_drug_names(heard)[0] == expected
+
+
+@pytest.mark.parametrize("text", [
+    "Patient has fever and sore throat, prescribe paracetamol twice daily for five days",
+    "the patient is pregnant and has a rash on the chest",
+    "Continue sertraline 50 mg, follow up in four weeks",
+    "Stop ibuprofen because of stomach pain",
+])
+def test_correct_text_is_left_alone(text):
+    assert main.correct_drug_names(text) == (text, [])
+
+
+def test_corrections_are_reported_with_transcripts(monkeypatch):
+    class FakeTranscriptions:
+        def create(self, **kw):
+            return SimpleNamespace(text="", segments=[{"text": " prescribe lo sar tan 50 mg", "no_speech_prob": 0.0, "avg_logprob": -0.2}])
+
+    monkeypatch.setattr(main, "get_client", lambda: SimpleNamespace(audio=SimpleNamespace(transcriptions=FakeTranscriptions())))
+    r = client.post("/transcribe", files={"audio": ("d.webm", b"audio", "audio/webm")}).json()
+    assert r["text"] == "prescribe losartan 50 mg"
+    assert r["corrections"] == [{"heard": "lo sar tan", "corrected": "losartan", "score": 100}]

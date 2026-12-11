@@ -277,9 +277,10 @@ function App() {
       if (!res.ok) { setStatus('Transcription failed: ' + data.message); return; }
       if (data.no_speech || !data.text) { setStatus('No clear speech was found in the recording. Please try again.'); return; }
       setTranscription((prev) => (prev ? prev + ' ' : '') + data.text);
+      const fixes = (data.corrections || []).map((c) => `"${c.heard}" → ${c.corrected}`).join(', ');
       setStatus(data.low_confidence
         ? '⚠️ Transcribed, but parts were unclear. Read the text carefully and correct it before pressing Extract.'
-        : `Transcribed in ${(data.latency_ms / 1000).toFixed(1)} s. Check the text, then press Extract.`);
+        : `Transcribed in ${(data.latency_ms / 1000).toFixed(1)} s.${fixes ? ' Drug names fixed: ' + fixes + '.' : ''} Check the text, then press Extract.`);
     } catch {
       setStatus('Could not reach the server for transcription.');
     } finally { setIsBusy(false); }

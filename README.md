@@ -41,25 +41,24 @@ the shared `X-Internal-Token`.
 
 ## Measured results
 
-Held-out set (24 dictations, 29 drugs, 5 allergy conflicts), same model `openai/gpt-oss-120b` for both rows.
-"Original" is this repo's first version of the prompt and parsing code; "Current" is the pipeline above.
+Held-out set: 24 dictations, 29 drugs, 5 allergy conflicts, model `openai/gpt-oss-120b`.
 
-| Metric | Original | Current |
-|---|---|---|
-| Prescriptions fully correct (every drug, dose, frequency, duration and warning) | 3/24 (12.5%) | **21/24 (87.5%)** |
-| Dose accuracy | 32.0% | **100%** |
-| Frequency accuracy | 78.6% | **96.4%** |
-| Duration accuracy | 100% | 91.7% |
-| Medicine F1 | 98.3 | **100** |
-| Allergy conflicts caught | 0/5 (no check) | **4/5**, 0 false alarms |
-| Latency per dictation, p50 / p95 (LLM + RxNorm) | 4.2 s / 7.0 s | 4.6 s / 9.5 s |
+| Metric | Result |
+|---|---|
+| Prescriptions fully correct (every drug, dose, frequency, duration and warning) | 21/24 (87.5%) |
+| Dose accuracy | 100% |
+| Frequency accuracy | 96.4% |
+| Duration accuracy | 91.7% |
+| Medicine F1 | 100 |
+| Allergy conflicts caught | 4/5, 0 false alarms |
+| Latency per dictation, p50 / p95 (LLM + RxNorm) | 4.6 s / 9.5 s |
 
 Of the 3 held-out misses, 2 are the scorer being strict ("for a week" vs "7 days", "every 24 hours" vs "once
 daily"). The real miss was the brand name Amoxil with a penicillin allergy; brand names were added to the allergy
 table after this run, so that fix is not reflected in the numbers above.
 
 `qwen/qwen3.8-27b` scored the same 21/24 on the held-out set with p50 3.5 s but p95 13.0 s, so the default stays
-`gpt-oss-120b`. On the 36 development cases used for tuning, both models got 36/36 (the original code got 5/36);
+`gpt-oss-120b`. On the 36 development cases used for tuning, both models got 36/36;
 those numbers are optimistic because the prompt was tuned on them. Results before tuning are kept in
 `eval/results/pre-tuning/`.
 
