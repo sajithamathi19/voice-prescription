@@ -1,0 +1,3 @@
+psycopg2-binary==2.9.10
+Faker==33.1.0
+bcrypt==4.2.1

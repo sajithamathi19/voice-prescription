@@ -7,6 +7,8 @@ from datetime import datetime, timedelta
 from faker import Faker
 
 fake = Faker()
+Faker.seed(42)
+random.seed(42)
 
 # ── 50 REALISTIC CONDITIONS WITH MEDICINES ──
 CONDITIONS = {
@@ -97,21 +99,43 @@ def get_seasonal_condition(month):
     return random.choice(list(CONDITIONS.keys()))
 
 # ── CONNECT TO POSTGRESQL ──
+# DATABASE_URL (e.g. Neon) wins; otherwise the docker-compose database on localhost.
+import os
+import sys
 print("Connecting to PostgreSQL...")
 try:
-    conn = psycopg2.connect(
-        host='localhost',
-        port=5432,
-        database='scriptmd',
-        user='scriptmd_user',
-        password='scriptmd123'
-    )
+    if os.getenv("DATABASE_URL"):
+        conn = psycopg2.connect(os.environ["DATABASE_URL"])
+    else:
+        conn = psycopg2.connect(host='localhost', port=int(os.getenv('DB_PORT', 5432)), database='scriptmd',
+                                user='scriptmd_user', password=os.getenv('DB_PASSWORD', 'scriptmd123'))
     cursor = conn.cursor()
     print("Connected!")
 except Exception as e:
     print(f"Connection failed: {e}")
-    print("Make sure Docker is running with docker-compose up")
-    exit(1)
+    sys.exit(1)
+
+cursor.execute("SELECT COUNT(*) FROM prescriptions")
+if cursor.fetchone()[0] >= 10000 and "--force" not in sys.argv:
+    print("Already seeded (10,000+ prescriptions). Pass --force to add another batch.")
+    sys.exit(0)
+
+# ── DEMO LOGINS for the live site (passwords come from env, never from the repo) ──
+import bcrypt
+for role, table, email, env_name, name in [
+    ("doctor", "doctors", "demo.doctor@scriptmd.dev", "DEMO_DOCTOR_PASSWORD", "Dr. Demo"),
+    ("patient", "patients", "demo.patient@scriptmd.dev", "DEMO_PATIENT_PASSWORD", "Demo Patient"),
+]:
+    pw = os.getenv(env_name)
+    if not pw:
+        continue
+    pw_hash = bcrypt.hashpw(pw.encode(), bcrypt.gensalt(12)).decode()
+    cursor.execute(
+        f"INSERT INTO {table} (name, email, password_hash) VALUES (%s, %s, %s) "
+        f"ON CONFLICT (email) DO UPDATE SET password_hash = EXCLUDED.password_hash",
+        (name, email, pw_hash))
+    print(f"Demo {role} login ready: {email}")
+conn.commit()
 
 # ── GENERATE 10 DOCTORS ──
 print("Generating doctors...")

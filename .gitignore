@@ -1,11 +1,14 @@
 node_modules/
 .env
+.env.*
 venv/
+.venv/
 __pycache__/
+.pytest_cache/
 dist/
 build/
+target/
 *.log
-.DS_Storescriptmd-key.pem
-scriptmd-key.pem
-scriptmd-key.pem
+.DS_Store
+*.pem
 backend/api-gateway/temp_audio.wav

@@ -102,17 +102,18 @@ LIMIT 20;
 -- ── BONUS QUERY 4: Top medicines by condition ──
 -- What it does: for each condition, what is the most prescribed medicine?
 
-SELECT
-  symptoms as condition,
-  medicine,
-  COUNT(*) as times_prescribed,
-  -- RANK() assigns rank 1 to most prescribed within each condition
-  RANK() OVER (
-    PARTITION BY symptoms
-    ORDER BY COUNT(*) DESC
-  ) as rank_within_condition
-FROM prescriptions
-GROUP BY symptoms, medicine
--- Only show rank 1 = most prescribed per condition
-HAVING RANK() OVER (PARTITION BY symptoms ORDER BY COUNT(*) DESC) = 1
+-- Window functions can't be filtered in HAVING, so rank inside a CTE and filter outside it.
+WITH ranked AS (
+  SELECT
+    symptoms AS condition,
+    medicine,
+    COUNT(*) AS times_prescribed,
+    -- RANK() assigns rank 1 to the most prescribed medicine within each condition
+    RANK() OVER (PARTITION BY symptoms ORDER BY COUNT(*) DESC) AS rank_within_condition
+  FROM prescriptions
+  GROUP BY symptoms, medicine
+)
+SELECT condition, medicine, times_prescribed
+FROM ranked
+WHERE rank_within_condition = 1
 ORDER BY times_prescribed DESC;
